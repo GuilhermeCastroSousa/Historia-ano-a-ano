@@ -78,7 +78,11 @@ linha antiga.
 
 - **Dois canais foram marcados `encerrado` sem estarem esgotados, e o acervo
   antigo deles segue fora do catálogo:** Invicta (**1009** vídeos catalogáveis
-  de 2013-2019 nunca coletados) e Kings and Generals (**204**, de 2017-2019).
+  de 2013-2019 nunca coletados) e Kings and Generals (**209**, de 2017-2019 —
+  auditado de novo em 28/11/2026; o número antigo aqui era 204). A mesma
+  auditoria achou **4 vídeos novos** do K&G, publicados depois do corte de
+  17/11/2026, então esse canal **não está mais em dia** (os outros 19 não foram
+  reconferidos nessa passada).
   Conferido por título: não são reupload. A causa é estrutural — ver a armadilha
   "esgotamento que se auto-confirma" no `protocolo.md`. Os outros 18 canais
   foram auditados com varredura completa e estão íntegros. Reabrir esse acervo é
@@ -179,6 +183,18 @@ linha antiga.
   `liveStreamingDetails` da API — nunca `snippet.liveBroadcastContent` nem
   heurística de duração/título. Descoberto tarde no Thersites the Historian (202
   linhas de live entraram nos lotes 40-56; os buracos são permanentes).
+- **Vídeo de membro/apoiador: a API não tem campo que diga isso.** O
+  `privacyStatus` deles é `public`, e a única defesa do `coletar.py` é o
+  `RE_EXCLUSIVO`, uma regex de **título** que exige a frase literal "members
+  exclusive" / "patrons exclusive". Na prática não é o que protege: o uploads
+  público simplesmente não serve esses vídeos. Conferido no Kings and Generals
+  em 28/11/2026 — `statistics.videoCount` 2312 contra 1851 no uploads, uma
+  diferença de 461 que é a biblioteca de membros que as descrições dele
+  anunciam ("300+ exclusive videos"), e nos 1851 títulos que a coleta vê não há
+  **nenhuma** menção a member, patron, exclusive, early access ou bonus. O
+  `RE_EXCLUSIVO`/`RE_TEASER` pega 8, e os 8 são trailer e teaser. **Não conte
+  com a regex**: se o YouTube passar a servir exclusivo no uploads, um título
+  sem rótulo entra e não há como detectar.
 - **Olhe uma amostra crua antes de classificar 25 linhas de um canal novo.** Os
   filtros que bastam para um canal podem deixar passar metade de outro.
 - **Conteúdo biográfico/conceitual sem evento datável vai para a linha do tempo**
