@@ -32,6 +32,15 @@ seguintes. O corte por data desliga essa parada e, em troca, encerra a
 varredura quando aparece uma página só com vídeos anteriores ao corte —
 assim um acervo antigo nunca coletado não entra de carona. Ver buscar_lote.)
 
+Catalogar vídeo de membro/apoiador (só se você assina o canal):
+    python coletar.py --playlist ID_DA_PLAYLIST --incluir-exclusivos
+(Desliga o RE_EXCLUSIVO e nada mais: trailer e teaser continuam fora, e Short
+e live também. A API oficial devolve metadado completo desses vídeos — o
+privacyStatus deles é 'public' —, então não há contorno nenhum envolvido.
+SEM a bandeira, coletar uma playlist de exclusivos manda os ids para
+descartados.txt, e id em descartados.txt é barrado pelo verificar.py: o
+bloqueio é permanente. Ver buscar_lote.)
+
 Inserir um vídeo avulso, sem paginar o canal inteiro:
     python coletar.py --video ID_OU_LINK --canal @Handle
 (--canal é a chave exata que já existe em canais.json — @Handle ou
@@ -293,11 +302,20 @@ def detalhes(ids):
     return saida
 
 
-def buscar_lote(playlist, conhecidos, quantos, incremental=False, desde=None):
+def buscar_lote(playlist, conhecidos, quantos, incremental=False, desde=None,
+                incluir_exclusivos=False):
     """Percorre os uploads do mais recente ao mais antigo.
 
     Ignora o que ja esta na planilha, descarta Shorts/lives/exclusivos e para
     quando juntar 'quantos' videos longos. Devolve (aprovados, ids_descartados).
+
+    `incluir_exclusivos=True` (bandeira --incluir-exclusivos) desliga so o
+    RE_EXCLUSIVO, nunca o RE_TEASER: trailer continua fora. Existe porque a
+    API oficial devolve metadado completo de video de membro (privacyStatus
+    'public') e o humano pode ser assinante do canal. SEM essa bandeira,
+    coletar a playlist 'Members-only videos' do Kings and Generals mandaria
+    433 ids para descartados.txt — e id em descartados.txt e' barrado pelo
+    verificar.py, entao o bloqueio seria permanente.
 
     `incremental=True` liga a parada antecipada: a varredura para na primeira
     pagina inteiramente ja conhecida. So e' seguro em canal ENCERRADO, porque
@@ -342,7 +360,9 @@ def buscar_lote(playlist, conhecidos, quantos, incremental=False, desde=None):
                     antigos += 1
                     continue
                 so_antigos = False
-                if RE_EXCLUSIVO.search(v["titulo"]) or RE_TEASER.search(v["titulo"]):
+                barra_exclusivo = (not incluir_exclusivos
+                                   and RE_EXCLUSIVO.search(v["titulo"]))
+                if barra_exclusivo or RE_TEASER.search(v["titulo"]):
                     exclusivos.append(v["id"])
                     descartados.append(v["id"])
                 elif v.get("live"):
@@ -589,10 +609,14 @@ if __name__ == "__main__":
                      f"(channelId {v['canal_id']}), não a {CHAVE_CANAL} "
                      f"({canal_id_esperado}). Confira o link antes de tentar de novo.")
 
-        if RE_EXCLUSIVO.search(v["titulo"]) or RE_TEASER.search(v["titulo"]):
+        barra_exclusivo = ("--incluir-exclusivos" not in sys.argv
+                           and RE_EXCLUSIVO.search(v["titulo"]))
+        if barra_exclusivo or RE_TEASER.search(v["titulo"]):
             gravar_descartados([video_id])
             erro(f"'{v['titulo']}' parece exclusivo de membros/teaser pelo título — "
-                 f"descartado, não entraria no catálogo nem num lote normal.")
+                 f"descartado, não entraria no catálogo nem num lote normal. "
+                 f"Se você é assinante do canal e quer catalogá-lo, repita com "
+                 f"--incluir-exclusivos.")
         if v.get("live"):
             gravar_descartados([video_id])
             erro(f"'{v['titulo']}' foi (ou será) transmissão ao vivo — descartado, live não entra no catálogo.")
@@ -657,6 +681,12 @@ if __name__ == "__main__":
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", DESDE):
             erro(f"--desde espera AAAA-MM-DD, veio {DESDE!r}.")
 
+    # --incluir-exclusivos: aceita video de membro/apoiador. Ver buscar_lote.
+    INCLUIR_EXCLUSIVOS = "--incluir-exclusivos" in sys.argv
+    if INCLUIR_EXCLUSIVOS:
+        print("\n--incluir-exclusivos: vídeo de membro ENTRA no lote "
+              "(trailer e teaser continuam fora).")
+
     CHAVE = ler_chave()
 
     estado = estado_do_canal(ler_canais(), CHAVE_CANAL)
@@ -702,7 +732,7 @@ if __name__ == "__main__":
     videos, descartados = buscar_lote(
         playlist, conhecidos, TAMANHO_LOTE,
         incremental=(encerrado and not modo_playlist and not DESDE),
-        desde=DESDE)
+        desde=DESDE, incluir_exclusivos=INCLUIR_EXCLUSIVOS)
     if descartados:
         gravar_descartados(descartados)
 
