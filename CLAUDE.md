@@ -17,12 +17,13 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: vinte canais adotados, todos encerrados e **todos em dia**
+## Estado: 21 canais, e um **em andamento**
 
-`verificar.py` (sem `--anterior`) confere limpo nesse estado: **5567 linhas, 0
-`revisar`, checklist ok**. **Nenhum canal está `em andamento`** — a próxima
-sessão precisa adotar um canal novo ou reabrir um dos vinte antes de rodar
-`/lote` ou `/rodada`.
+`verificar.py` passa com **5592 linhas e 18 `revisar`** (as do lote 250). O
+canal `Kings and Generals (Membros)` está **em andamento**: lote 250 gravado,
+**mais 17 lotes pela frente** (424 dos 449 catalogáveis ainda não coletados).
+A parada de revisão cai no lote 253. Os outros vinte canais estão encerrados;
+o K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
@@ -46,6 +47,7 @@ sessão precisa adotar um canal novo ou reabrir um dos vinte antes de rodar
 | Invicta | 172-183, 247 | `@invictahistory` |
 | History of Philosophy Without Any Gaps | 184-214, 248 | `@HistoryofPhilosophywithoutGaps` |
 | ESOTERICA | 215-230, 249 | `@TheEsotericaChannel` |
+| Kings and Generals (Membros) | 250- | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
 
 Detalhe de cada canal — séries longas, buracos de lote, temas introduzidos,
 correções de aprovação, o relato da reabertura — em `canais.json`.
@@ -183,18 +185,35 @@ linha antiga.
   `liveStreamingDetails` da API — nunca `snippet.liveBroadcastContent` nem
   heurística de duração/título. Descoberto tarde no Thersites the Historian (202
   linhas de live entraram nos lotes 40-56; os buracos são permanentes).
-- **Vídeo de membro/apoiador: a API não tem campo que diga isso.** O
-  `privacyStatus` deles é `public`, e a única defesa do `coletar.py` é o
-  `RE_EXCLUSIVO`, uma regex de **título** que exige a frase literal "members
-  exclusive" / "patrons exclusive". Na prática não é o que protege: o uploads
-  público simplesmente não serve esses vídeos. Conferido no Kings and Generals
-  em 28/11/2026 — `statistics.videoCount` 2312 contra 1851 no uploads, uma
-  diferença de 461 que é a biblioteca de membros que as descrições dele
-  anunciam ("300+ exclusive videos"), e nos 1851 títulos que a coleta vê não há
-  **nenhuma** menção a member, patron, exclusive, early access ou bonus. O
-  `RE_EXCLUSIVO`/`RE_TEASER` pega 8, e os 8 são trailer e teaser. **Não conte
-  com a regex**: se o YouTube passar a servir exclusivo no uploads, um título
-  sem rótulo entra e não há como detectar.
+- **Vídeo de membro/apoiador entra, com `--incluir-exclusivos`.** A API oficial
+  devolve metadado completo deles (o `privacyStatus` é `public`), então não há
+  contorno nenhum — mas o uploads **não** os serve: eles vivem em playlist
+  própria do canal. No K&G é a `Members-only videos`
+  (`PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS`), 451 itens, que fecha a conta de
+  `statistics.videoCount` 2312 contra 1851 no uploads. Sem a bandeira, coletar
+  essa playlist manda **433 ids para `descartados.txt`**, e id em descartados é
+  barrado pelo `verificar.py`: o bloqueio seria permanente. A bandeira desliga
+  só o `RE_EXCLUSIVO`; trailer, teaser, Short e live continuam fora.
+- **A biblioteca de membros é, em parte, ACESSO ANTECIPADO — e o duplicado foi
+  aceito de propósito.** Provado em 28/11/2026: membro `Eastern Front #0.4 Rise
+  of Hitler` (13/03/2025) é o público `Prelude #4` (29/04/2025, lote 6), e o
+  mesmo vale para `#0.7`/`#7` e `#0.9`/`#9`; as 4 partes de `Fall of Sparta`
+  (jan-mar/2024) são o compilado público de 1h47 do lote 10. **O público sai com
+  o título reescrito** (`#0.2 Soviet Military in the 1920s` virou `Rise of the
+  Red Army`), então nem o dedup por `video_id` nem comparação de título detecta.
+  Um casamento por assunto a 85% achou zero pares. O humano decidiu **deixar
+  duplicado mesmo se estiver nos dois** — então não gaste tempo procurando a
+  gêmea pública; anote a suspeita em `notas` e siga. Onde comprovadamente não
+  duplica: `Pacific War` de membro é `#88`-`#199` e o catálogo público tem
+  `#0`-`#87`, zero em comum.
+- **Série semana-a-semana do K&G: o canal publica cada episódio exatamente 84
+  anos depois da semana que trata.** Conferido na série pública (Barbarossa
+  publicado em 24/06/2025 para 22/06/1941) e no conteúdo (`Eastern Front #77 -
+  Uranus` saiu em 16/11/2026; a Operação Urano começou em 19/11/1942). É a única
+  âncora de data decente nesses vídeos, porque eles **não têm tag nenhuma, não
+  têm capítulo e a descrição vira "Previous episode:"** depois de limpar os
+  links. Use a convenção para o `Mês` e deixe `alta` só quando o título nomear
+  um evento datável por fora.
 - **Olhe uma amostra crua antes de classificar 25 linhas de um canal novo.** Os
   filtros que bastam para um canal podem deixar passar metade de outro.
 - **Conteúdo biográfico/conceitual sem evento datável vai para a linha do tempo**
