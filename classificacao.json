@@ -1,259 +1,261 @@
 [
   {
-    "video_id": "ZviN0QgQfHY",
-    "Ano": "1122 - 1143",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Dinastia Comnena",
-    "confianca": "chute",
-    "status": "revisar",
-    "notas": "Evidência só no título ('MOAR NORMANS'), sem data. A posição na série é a única âncora: #5 é Beroia 1122, então este vem depois de 1122, e a questão normanda que volta na era Comnena é a de Rogério II da Sicília, no reinado de João II. Faixa = reinado de João II (1122-1143). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "vOUgblj6czk",
+    "video_id": "ax4AAMo0AXU",
     "Ano": "1942",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Semana de 20/11/1942 pela convenção semana-a-semana do canal, que publica cada episódio exatamente 84 anos depois (conferido na série pública: Barbarossa publicado em 24/06/2025 para 22/06/1941). O assunto confirma: Paulus foi cercado em Stalingrado em 23/11/1942. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "j9cBtKKxt8M",
-    "Ano": "1122",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Dinastia Comnena",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Batalha de Beroia, 1122, vitória de João II Comneno sobre os pechenegues. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wV3hf6aaplE",
-    "Ano": "1942",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Operação Urano, a contraofensiva soviética em Stalingrado, começou em 19/11/1942 — e o episódio saiu em 16/11/2026, batendo com a convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "sxV3VJXb2Uc",
-    "Ano": "1116",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Dinastia Comnena",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Batalha de Filomélio, 1116, campanha de Aleixo I contra os seljúcidas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "vN7DOVpHydU",
-    "Ano": "1942",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O último assalto alemão a Stalingrado começou em 11/11/1942, e o episódio saiu em 09/11/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "qf2MKkEFdbo",
-    "Ano": "1096 - 1097",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Dinastia Comnena",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. 'Crusaders arrive' numa série sobre a restauração comnena é a chegada da Primeira Cruzada a Constantinopla (1096-1097), entre o #2 normando (1081-1085) e o #4 Filomélio (1116), que é a ordem da série. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "S6QrwF9D4O4",
-    "Ano": "1942",
-    "Mes": "11",
+    "Mes": "9",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 02/11/1942 pela convenção de 84 anos do canal. O assunto (Kleist esticando a frente) é a ofensiva do Grupo de Exércitos A no Cáucaso, mas o título não dá data — o mês vem da convenção, não da evidência. Vídeo exclusivo de membro."
+    "notas": "Semana de 14/09/1942 pela convenção semana-a-semana do canal (publica 84 anos depois; ver canais.json). Título sem data e sem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "bmGMhkJp5PA",
-    "Ano": "1081 - 1085",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Dinastia Comnena",
+    "video_id": "ZazJAiGtLLo",
+    "Ano": "49 - 54",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Império Romano",
+    "Subtema": "Dinastia júlio-claudiana",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. Primeiro episódio narrativo da série: a guerra normanda de Roberto Guiscardo contra Aleixo I, de Dirráquio (1081) à morte de Guiscardo (1085). Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência — a descrição é só bibliografia (Levick e Osgood sobre Cláudio, Champlin e Drinkwater sobre Nero, Southon sobre Agripina). 'Rise of Nero' cobre da manobra de Agripina, que casa com Cláudio em 49 d.C., à ascensão de Nero em 54. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "u9Gn4GQi_CE",
+    "video_id": "Ad7XLzDisYM",
     "Ano": "1942",
+    "Mes": "9",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Hitler demitiu List e assumiu o comando direto do Grupo de Exércitos A em 10/09/1942, e o episódio saiu em 07/09/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "rP27mHekgXI",
+    "Ano": "1756",
     "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 26/10/1942 pela convenção de 84 anos do canal. Título sem data e sem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "x_qGT0sasrE",
-    "Ano": "1757",
-    "Mes": "6",
-    "Dias": "18",
+    "Dias": "01",
     "Regiao": "Leste Europeu",
     "Tema": "Guerra dos Sete Anos",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Batalha de Kolin, 18/06/1757, na Boêmia — a primeira derrota campal de Frederico II. Região 'Leste Europeu' pela Boêmia, que a ponte da v3 manda para Europa Central. Vídeo exclusivo de membro."
+    "notas": "Data no título: Batalha de Lobositz, 01/10/1756, na Boêmia — o primeiro combate campal da guerra. Região 'Leste Europeu' pela Boêmia, que a ponte da v3 manda para Europa Central, igual ao Kolin do lote 250. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "rOFbBy3Degc",
-    "Ano": "60 - 61",
-    "Regiao": "Inglaterra",
-    "Tema": "Império Romano",
-    "Subtema": "Dinastia júlio-claudiana",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Revolta de Boudica na Britânia, 60-61 d.C., no reinado de Nero. O catálogo já tem o filme de 2023 sobre ela em 'História na cultura popular > Cinema'; esta é a linha do evento. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "UQ_h6urscP8",
+    "video_id": "5SiUq2-Sg-w",
     "Ano": "1942",
-    "Mes": "10",
+    "Mes": "8",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 19/10/1942 pela convenção de 84 anos do canal. Título evocativo, sem data nem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
+    "notas": "Semana de 27/08/1942 pela convenção de 84 anos do canal. Os alemães chegaram aos arredores de Stalingrado entre 23/08 e o início de setembro de 1942, sem um evento único que feche a semana — daí 'média' e não 'alta'. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "xqa8W2ytiuc",
-    "Ano": "477 a.C.",
+    "video_id": "dFvMlKjhx-k",
+    "Ano": "1078",
+    "Regiao": "Turquia",
+    "Tema": "Império Bizantino",
+    "Subtema": "Dinastia Comnena",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Batalha de Kalavrye, 1078, em que Aleixo Comneno derrota Nicéforo Briênio — o episódio de abertura da série, três anos antes de Aleixo tomar o trono. A descrição é só um aviso do canal sobre atraso de cronograma. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "OWMYo2WDJe4",
+    "Ano": "493 a.C. - 488 a.C.",
     "Regiao": "Itália",
     "Tema": "República Romana",
     "Subtema": "Conquista romana da Itália",
     "confianca": "média",
     "status": "revisar",
-    "notas": "O título diz 475 a.C.; a datação de Lívio para o desastre do Crémera, em que os Fábios foram destruídos pelos veientes, é 477 a.C., e o fato ganha da fonte. Divergência registrada aqui. SUBTEMA NOVO 'Conquista romana da Itália' (revisar) — forma padrão conferida em busca; não havia subtema para a expansão da República primitiva na Itália além de 'Guerra contra Veios', que é o cerco de 406-396. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. Caio Márcio Coriolano: da tomada de Corioli (493 a.C.) ao exílio e à marcha contra Roma com os volscos (488 a.C.). A posição na série confirma — vem depois do Secessio plebis (494) e antes das guerras volscas do #6. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "HE_M8sgsnMo",
+    "video_id": "mi3sqm0V9RY",
     "Ano": "1942",
-    "Mes": "10",
+    "Mes": "8",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 11/10/1942 pela convenção de 84 anos do canal. O título ('fim da ofensiva de verão, mais ou menos') não dá data — o mês vem da convenção. Vídeo exclusivo de membro."
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O 6º Exército alcançou o Volga ao norte de Stalingrado em 23/08/1942, e o episódio saiu em 22/08/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "aB0C4OemqHo",
-    "Ano": "1135 - 1154",
-    "Regiao": "Inglaterra",
-    "Tema": "Anarquia Inglesa",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "TEMA-RAIZ NOVO 'Anarquia Inglesa' (revisar). A forma usada em português é 'A Anarquia' ou 'Anarquia inglesa'; escolhi o qualificador porque 'Anarquia' sozinho colidiria com o subtema 'Justiniano II e a Anarquia' do Império Bizantino, que é a armadilha de nome repetido registrada no protocolo. Compilação de 1h58 sem data na evidência: faixa = da morte de Henrique I (1135) à ascensão de Henrique II (1154), que engloba a guerra civil de 1138-1153. A descrição diz que este NÃO vai sair público ('release it for the members and not publicly'). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "L51_khsWhME",
-    "Ano": "106 a.C. - 83 a.C.",
+    "video_id": "cH5XDlF-PWc",
+    "Ano": "494 a.C.",
     "Regiao": "Itália",
     "Tema": "República Romana",
-    "Subtema": "Crise da República tardia",
+    "Subtema": "Conquista romana da Itália",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência — a descrição é só bibliografia. '#1 - Beginning' cobre do nascimento de Pompeu (106 a.C.) até ele levantar legiões para Sula (83 a.C.), que é onde a linha já existente 'How Pompey Became Great' (83-81 a.C.) começa. A bibliografia cita Sula, Lúculo e as Guerras Mitridáticas, coerente com o recorte. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A primeira secessão da plebe, que criou o tribunato, é datada de 494 a.C. Entra na 'Conquista romana da Itália' por ser o episódio da série, embora seja conflito interno e não expansão — a série do canal trata a formação da República e a expansão como um arco só. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "zYz_67QMPas",
+    "video_id": "dxI4XLpQUck",
     "Ano": "1942",
-    "Mes": "10",
+    "Mes": "8",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 05/10/1942 pela convenção de 84 anos do canal. Título sem data nem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
+    "notas": "Semana de 17/08/1942 pela convenção de 84 anos do canal. As cabeças de ponte do Don são um processo de semanas, sem data única — o mês vem da convenção. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "JYxHUXs_o2w",
-    "Ano": "1812 - 1815",
+    "video_id": "iSiq2T2bkOA",
+    "Ano": "1755",
     "Regiao": "Estados Unidos",
-    "Tema": "Guerra Anglo-Americana de 1812",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Episódio de balanço ('Who Won'), sem evento datável próprio: entra pela faixa da guerra inteira, 1812-1815, pela convenção de que conteúdo conceitual sem evento vai para a linha do tempo e não para Extra. Vídeo exclusivo de membro."
+    "Tema": "Guerra dos Sete Anos",
+    "Subtema": "Guerra Franco-Indígena",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Ano no título: a campanha de 1755 na América do Norte (derrota de Braddock no Monongahela, Lago George). Reaproveita o subtema 'Guerra Franco-Indígena', que o catálogo já usa para o teatro americano desta guerra. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "Ej10MCnZpss",
+    "video_id": "SCHDsGE5HRw",
     "Ano": "1942",
-    "Mes": "9",
+    "Mes": "8",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Maikop caiu em 09/08/1942, com as instalações petrolíferas destruídas pelos soviéticos antes da retirada — o que o título registra ('secured but charred'). Episódio publicado em 10/08/2026, convenção de 84 anos. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "6yu-Ok3-oxM",
+    "Ano": "496 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Conquista romana da Itália",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Batalha do Lago Régilo, de Roma contra a Liga Latina, é datada tradicionalmente de 496 a.C. (algumas fontes dão 499). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "KX91OHFtPPA",
+    "Ano": "1942",
+    "Mes": "8",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 28/09/1942 pela convenção de 84 anos do canal. O título nomeia a Operação Winkelried, ataque alemão no setor de Rjev, mas não dá data e eu não a confirmei de forma independente — o mês vem da convenção. Vídeo exclusivo de membro."
+    "notas": "Semana de 03/08/1942 pela convenção de 84 anos do canal. O 'moedor de Rjev' é uma campanha de meses, não um evento — o mês vem da convenção. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "I_Iaejk_3PI",
-    "Ano": "495 a.C. - 480 a.C.",
+    "video_id": "MXSkssWu9kc",
+    "Ano": "509 a.C. - 507 a.C.",
     "Regiao": "Itália",
     "Tema": "República Romana",
     "Subtema": "Conquista romana da Itália",
     "confianca": "chute",
     "status": "revisar",
-    "notas": "Sem data na evidência. As guerras volscas inteiras vão de cerca de 495 a 343 a.C., mas a posição na série limita: o #7 é o Crémera (477 a.C.), então o #6 cobre a fase inicial. Faixa 495-480 a.C. é o recorte mais defensável, e é palpite. Vídeo exclusivo de membro."
+    "notas": "Evidência só no título, e 'Battle of Rome' é vago. A posição na série limita: vem antes do Lago Régilo (496 a.C.) do #3, então é o primeiro combate da República — a Silva Ársia (509 a.C.) ou o cerco de Lars Porsena (508-507 a.C.), as duas ações travadas às portas de Roma. Faixa 509-507 a.C. cobre as duas, e é palpite. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "C9sRUgBvN1k",
-    "Ano": "58 - 63",
-    "Regiao": "Cáucaso",
-    "Tema": "Império Romano",
-    "Subtema": "Dinastia júlio-claudiana",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. 'Another Parthian War' na dinastia júlio-claudiana é a guerra romano-pártica de 58-63 d.C. pela Armênia, a campanha de Corbulão, fechada pelo acordo de Randeia. Região 'Cáucaso' pela Armênia, não 'Oriente Médio'. Vídeo exclusivo de membro."
+    "video_id": "VqhDBNGkX0A",
+    "Ano": "1814",
+    "Mes": "8",
+    "Dias": "24",
+    "Regiao": "Estados Unidos",
+    "Tema": "Guerra Anglo-Americana de 1812",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O incêndio de Washington pelos britânicos, depois de Bladensburg, foi em 24/08/1814. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "JfTZTIH03eQ",
+    "video_id": "wjJDNENd-kU",
     "Ano": "1942",
-    "Mes": "9",
+    "Mes": "7",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Ordem nº 227 de Stálin ('nem um passo atrás') é de 28/07/1942, e o episódio saiu em 27/07/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "jmTuYDcONXo",
+    "Ano": "1756",
+    "Regiao": "Europa",
+    "Tema": "Guerra dos Sete Anos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Ano no título: a Revolução Diplomática de 1756, a troca de alianças selada pelo Tratado de Westminster (janeiro) e o de Versalhes (maio). Região 'Europa' porque o episódio é diplomacia entre Áustria, França, Prússia, Grã-Bretanha e Rússia, sem recorte num país — pela regra da Lista B de subir um nível quando cobre vários. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "_l0vUATnBYU",
+    "Ano": "1942",
+    "Mes": "7",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 21/09/1942 pela convenção de 84 anos do canal. Título sem data nem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
+    "notas": "Semana de 20/07/1942 pela convenção de 84 anos do canal. Título evocativo, sem data nem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "kOMdfNIGtWg",
-    "Ano": "1814 - 1815",
+    "video_id": "_N_2sxDzm4E",
+    "Ano": "1813 - 1814",
     "Regiao": "Estados Unidos",
     "Tema": "Guerra Anglo-Americana de 1812",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. '#8 - The End' cobre o fim da guerra: Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans (08/01/1815), travada depois da assinatura. A descrição é só um aviso do canal sobre um erro de publicação. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A Guerra Creek, dos Bastões Vermelhos contra os Estados Unidos no Alabama e na Geórgia, vai do massacre de Fort Mims (agosto de 1813) ao Tratado de Fort Jackson (agosto de 1814). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "v0UGdFXvLvY",
-    "Ano": "480 a.C. - 289 a.C.",
-    "Regiao": "Itália",
-    "Tema": "Guerras Greco-Púnicas na Sicília",
+    "video_id": "FKsXLCV67fE",
+    "Ano": "1180 - 1945",
+    "Regiao": "Japão",
+    "Tema": "Cultura material samurai",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "A evidência mais pobre do lote: título de uma palavra, SEM DESCRIÇÃO NENHUMA, sem tag e sem capítulo. 'Harakiri' é o seppuku, e entra pela faixa ampla da prática — das primeiras mortes rituais documentadas no fim do período Heian/início do Kamakura (c. 1180) aos suicídios de oficiais em 1945 —, pela convenção de que conteúdo conceitual sem evento datável vai para a linha do tempo e não para Extra. RESSALVA: não dá para descartar que o vídeo seja sobre o filme 'Harakiri' (1962); se for, a linha vira 'História na cultura popular > Cinema'. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "qNCxQsyfu4k",
+    "Ano": "1942",
+    "Mes": "7",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Os dois eventos do título são datáveis e caem na mesma semana: Vlasov foi capturado em 12/07/1942 e Bock foi demitido em 15/07/1942. Episódio publicado em 13/07/2026, convenção de 84 anos. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "dyGgXKopNTQ",
+    "Ano": "1700 - 1714",
+    "Regiao": "Europa",
+    "Tema": "Guerra de Sucessão Espanhola",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Compilação de 2h32 sem data na evidência — a descrição é só bibliografia (Diodoro, Plutarco, Heródoto, Caven sobre Dionísio I, Freeman sobre a Sicília). Faixa igual à da compilação pública que o catálogo já tem no lote 232 (480-289 a.C.), de Himera à morte de Agátocles. ATENÇÃO: o conteúdo provavelmente duplica essa linha pública — mantido por decisão explícita do humano de aceitar duplicata. Vídeo exclusivo de membro."
+    "notas": "Compilação de 4h45 sem descrição nenhuma. Faixa da guerra inteira, da morte de Carlos II (1700) aos tratados de Utrecht e Rastatt (1713-1714), igual à da compilação pública que o catálogo tem no lote 233. Região 'Europa' e não 'Península Ibérica' porque a guerra se trava também na Itália, nos Países Baixos e na Alemanha. ATENÇÃO: o conteúdo provavelmente duplica essa linha pública — mantido por decisão explícita do humano de aceitar duplicata. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "leKisGRf_dc",
+    "Ano": "43",
+    "Regiao": "Inglaterra",
+    "Tema": "Império Romano",
+    "Subtema": "Dinastia júlio-claudiana",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A invasão da Britânia por Cláudio é de 43 d.C. A bibliografia confirma o recorte (Creighton sobre a criação da província, Hingley sobre a invasão, Levick e Osgood sobre Cláudio). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "cTf5EfN-ybs",
+    "Ano": "1942",
+    "Mes": "7",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Semana de 06/07/1942 pela convenção de 84 anos do canal. A Operação Clausewitz é a segunda fase do Caso Azul, e a ordem é de meados de julho — o título nomeia a operação mas não a data, e eu não casei as duas de forma firme, daí 'média'. Vídeo exclusivo de membro."
   }
 ]
