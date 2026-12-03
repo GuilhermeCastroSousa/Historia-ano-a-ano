@@ -1,264 +1,269 @@
 [
   {
-    "video_id": "MGhTyaVVR44",
-    "Ano": "61 - 68",
-    "Regiao": "Itália",
-    "Tema": "Império Romano",
-    "Subtema": "Dinastia júlio-claudiana",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Vem depois do #17 (Boudica, 60-61), então cobre a parte final do reinado de Nero, do pós-Boudica ao suicídio em 68. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "qlmxzGRfwoU",
+    "video_id": "djKFARxiH8A",
     "Ano": "1942",
-    "Mes": "11",
+    "Mes": "4",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 30/11/1942 pela convenção de 84 anos do canal. A Operação Marte, a segunda ofensiva de Rjev, começou em 25/11/1942, mas o título fala de campanha que 'segue moendo', sem evento próprio. Vídeo exclusivo de membro."
+    "notas": "Semana de 27/04/1942 pela convenção de 84 anos do canal. O cerco de Kholm durou de 21/01 a 05/05/1942 — processo de meses, sem data única na semana. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "G0Cj9vAOzZo",
-    "Ano": "338 a.C. - 336 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Macedônia Antiga",
-    "Subtema": "Filipe II",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. '#5 - The End' fecha a série: de Queroneia (338 a.C.) e da Liga de Corinto ao assassinato de Filipe em Egas, em 336 a.C. SUBTEMA NOVO 'Filipe II' sob 'Macedônia Antiga' (revisar) — o tema já existe com 8 linhas e cobre até 359 a.C., e preferi subtema a tema-raiz novo para não criar por simetria com 'Alexandre, o Grande'. Vídeo exclusivo de membro."
+    "video_id": "zleyKAEz-Qs",
+    "Ano": "1746",
+    "Mes": "4",
+    "Dias": "16",
+    "Regiao": "Escócia",
+    "Tema": "Guerras Jacobitas",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Culloden, 16/04/1746. TEMA pelo ASSUNTO, não pela embalagem: o canal empacota este episódio na série da Sucessão Austríaca, mas o assunto é o levante jacobita de 1745-46, e o catálogo já tem 'Guerras Jacobitas' (Escócia). Mesmo princípio da correção dos lotes 234-235. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "lMFnIkNX6j0",
+    "video_id": "M9Ps_zVGes0",
     "Ano": "1942",
-    "Mes": "6",
+    "Mes": "4",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O Caso Azul (Fall Blau), a ofensiva alemã de verão de 1942, começou em 28/06/1942 — e o episódio saiu em 29/06/2026, convenção de 84 anos do canal. Vídeo exclusivo de membro."
+    "notas": "A ofensiva de inverno soviética (Rjev-Viazma) foi encerrada oficialmente em 20/04/1942, e o episódio saiu em 20/04/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "W2lgjc2U6H0",
-    "Ano": "338 a.C.",
+    "video_id": "cyzrkZT2y2E",
+    "Ano": "1745",
+    "Mes": "12",
+    "Dias": "15",
+    "Regiao": "Alemanha",
+    "Tema": "Guerra de Sucessão Austríaca",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Batalha de Kesselsdorf, 15/12/1745, na Saxônia — a vitória prussiana que leva à Paz de Dresden. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "JssSUWNdLKY",
+    "Ano": "1942",
+    "Mes": "4",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Semana de 06/04/1942 pela convenção de 84 anos do canal. 'End of the 33rd' é a destruição do 33º Exército soviético no cerco de Viazma, com a morte de Iefremov em 19/04/1942 — o episódio cobre o processo. Título marcado 'UPDATED': é uma versão rerrenderizada pelo canal, com video_id próprio. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "n94WTeMxSOU",
+    "Ano": "1153",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cerco de Wallingford e o tratado homônimo, 1153, que encerra a guerra civil reconhecendo Estêvão como rei e Henrique Plantageneta como herdeiro. Primeiro episódio a entrar no tema-raiz 'Anarquia Inglesa', criado no lote 250 pela compilação. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "NbBt7TegK_4",
+    "Ano": "1942",
+    "Mes": "4",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Semana de 06/04/1942 pela convenção de 84 anos do canal. Título sem data; não confirmei por fora a data em que Timoshenko assumiu o comando direto. Marcado 'UPDATED' — versão rerrenderizada pelo canal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "PTRY7dZdU_0",
+    "Ano": "1942",
+    "Mes": "3",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Raubtier ('fera'), no Volkhov, foi travada entre 15 e 31/03/1942 — e o episódio saiu em 17/03/2026, convenção de 84 anos do canal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "UIIQcPEDxXM",
+    "Ano": "1142",
+    "Mes": "9 - 12",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cerco de Oxford por Estêvão, de setembro a dezembro de 1142, que termina com a fuga da imperatriz Matilde do castelo. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "pDkRmXp24yU",
+    "Ano": "1942",
+    "Mes": "3",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Semana de 30/03/1942 pela convenção de 84 anos do canal. Título evocativo, sem evento nomeado. Marcado 'UPDATED' — versão rerrenderizada pelo canal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "gwT_j9zYW3o",
+    "Ano": "1918",
+    "Mes": "12",
+    "Regiao": "Rússia",
+    "Tema": "Guerra Civil Russa",
+    "Subtema": "Alexander Kolchak",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A ofensiva de Perm, de Kolchak, tomou a cidade em 25/12/1918. Reaproveita o subtema 'Alexander Kolchak', que o catálogo já usa para 1918-1920. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "XC_-zMFVwXA",
+    "Ano": "1141",
+    "Mes": "9",
+    "Dias": "14",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a Derrota de Winchester, 14/09/1141, em que Roberto de Gloucester é capturado cobrindo a fuga de Matilde — o que leva à troca de prisioneiros por Estêvão. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Q1mSWaVbbKU",
+    "Ano": "1942",
+    "Mes": "3",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Brückenschlag, que rompeu o cerco de Demiansk, começou em 21/03/1942 — e o episódio saiu em 25/03/2026, convenção de 84 anos do canal. Marcado 'UPDATED' — versão rerrenderizada. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "FK8ciCXYkjg",
+    "Ano": "1141",
+    "Mes": "2",
+    "Dias": "02",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a Batalha de Lincoln, 02/02/1141, em que o rei Estêvão é capturado — o ponto mais alto da causa de Matilde. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Al_9fmORMj8",
+    "Ano": "1138",
     "Mes": "8",
-    "Dias": "02",
-    "Regiao": "Grécia",
-    "Tema": "Macedônia Antiga",
-    "Subtema": "Filipe II",
+    "Dias": "22",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Batalha de Queroneia, 02/08/338 a.C., em que Filipe II e Alexandre derrotam Atenas e Tebas. O catálogo já tem uma linha de 338 a.C. em 'Alexandre, o Grande'; esta é a do lado macedônio da série de Filipe. Vídeo exclusivo de membro."
+    "notas": "Data no título: a Batalha do Estandarte, 22/08/1138, perto de Northallerton, em que os ingleses detêm a invasão escocesa de Davi I. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "sRM6iI6gcgU",
+    "video_id": "DwsbDooKGOg",
     "Ano": "1942",
-    "Mes": "6",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Fridericus II foi travada entre 22 e 26/06/1942, e o episódio saiu em 22/06/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "-WPrFS9FqSM",
-    "Ano": "349 a.C. - 348 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Macedônia Antiga",
-    "Subtema": "Filipe II",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A Guerra Olíntia, de Filipe II contra a Liga Calcídica, vai de 349 a.C. à destruição de Olinto em 348 a.C. — o episódio que gerou as Olíntiacas de Demóstenes. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "mlgvWBMypW8",
-    "Ano": "1814",
-    "Regiao": "América do Norte",
-    "Tema": "Guerra Anglo-Americana de 1812",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Ano no título: a campanha naval no Lago Ontário em 1814, a corrida de construção de navios entre Chauncey e Yeo que nunca virou batalha decisiva. Região 'América do Norte' e não 'Estados Unidos' porque o lago é a fronteira com o Canadá e a campanha é das duas margens. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "Iu4F-p2gAmU",
-    "Ano": "1942",
-    "Mes": "6",
+    "Mes": "3",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 14/06/1942 pela convenção de 84 anos do canal. O cerco de Sebastopol cai em 04/07/1942; este episódio é o processo, sem evento próprio. Vídeo exclusivo de membro."
+    "notas": "Semana de 09/03/1942 pela convenção de 84 anos do canal. Título sem data nem evento nomeado. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "U3OWSt8z3rM",
-    "Ano": "356 a.C. - 346 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Macedônia Antiga",
-    "Subtema": "Filipe II",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A Terceira Guerra Sagrada vai de 356 a.C. à Paz de Filócrates em 346 a.C., e é por ela que Filipe II entra na política grega central, ganhando o assento fócio no conselho de Delfos. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "aXj7y7xprog",
-    "Ano": "41",
-    "Regiao": "Itália",
-    "Tema": "Império Romano",
-    "Subtema": "Dinastia júlio-claudiana",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "O título não diz o assunto — só o número. **A bibliografia resolve**: é a única evidência, e ela junta Calígula (Barrett, Winterling, Sidwell) a Cláudio (Levick, Osgood), o que situa o episódio na transição — o assassinato de Calígula e a aclamação de Cláudio pela guarda pretoriana, em janeiro de 41 d.C. O #12 tem bibliografia só de Calígula e o #14 já é a invasão da Britânia (43). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "_vbhtgi2E0Y",
-    "Ano": "1942",
-    "Mes": "6",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Wilhelm, ao norte de Carcóvia, foi travada entre 10 e 15/06/1942 — e o episódio saiu em 07/06/2026, convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "JiSKpR-UZ2A",
-    "Ano": "1920 - 1922",
-    "Regiao": "Rússia",
+    "video_id": "1kYF6WsabNM",
+    "Ano": "1918 - 1920",
+    "Regiao": "Cáucaso",
     "Tema": "Guerra Civil Russa",
+    "Subtema": "Frente do Cáucaso",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. '#12 - The end' fecha a série: da derrota de Wrangel na Crimeia (novembro de 1920) à tomada de Vladivostok em 1922, que encerra a guerra. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A campanha do Cáucaso na guerra civil vai da independência das repúblicas transcaucasianas em 1918 à reconquista soviética do Azerbaijão e da Armênia em 1920. SUBTEMA NOVO 'Frente do Cáucaso' (revisar), na forma que o catálogo já usa em 'Frente Ucraniana'. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "dJh265VDFzQ",
+    "video_id": "HYTFFEUWZeo",
     "Ano": "1942",
-    "Mes": "6",
+    "Mes": "3",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O bombardeio de artilharia que abriu o assalto final a Sebastopol foi de 02 a 07/06/1942. O episódio saiu em 31/05/2026 e a semana da convenção de 84 anos atravessa a virada do mês — aqui o evento nomeado no título decide o mês, não a data de publicação. Vídeo exclusivo de membro."
+    "notas": "Yukhnov foi retomada pelos soviéticos em 05/03/1942, e o episódio saiu em 01/03/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "WKQbLBQuOsE",
-    "Ano": "1747",
-    "Mes": "7 - 9",
-    "Regiao": "Países Baixos",
+    "video_id": "xov2rklRWfs",
+    "Ano": "1745",
+    "Mes": "6",
+    "Dias": "04",
+    "Regiao": "Leste Europeu",
     "Tema": "Guerra de Sucessão Austríaca",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Ano no título: o cerco de Bergen op Zoom, de julho a 16/09/1747, quando os franceses de Lowendal tomam a fortaleza tida por inexpugnável. TEMA-RAIZ NOVO 'Guerra de Sucessão Austríaca' — não havia nada no catálogo para a guerra de 1740-1748. Grafia 'de Sucessão' para bater com 'Guerra de Sucessão Espanhola', que já existe. Vídeo exclusivo de membro."
+    "notas": "Data no título: Batalha de Hohenfriedberg, 04/06/1745, na Baixa Silésia. Região 'Leste Europeu' pela Silésia, que a ponte da v3 manda para Europa Central — mesmo critério usado para a Boêmia em Kolin e Lobositz. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "FGj7N-K130k",
+    "video_id": "2Lug6SNBhU4",
     "Ano": "1942",
-    "Mes": "5",
+    "Mes": "2",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 25/05/1942 pela convenção de 84 anos do canal. Título sem data nem evento nomeado — o mês vem da convenção. Vídeo exclusivo de membro."
+    "notas": "Semana de 22/02/1942 pela convenção de 84 anos do canal. Título em pergunta, sem evento datável. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "WKO1f9wNyEI",
-    "Ano": "1918 - 1922",
+    "video_id": "oF5HD2791hA",
+    "Ano": "1918 - 1920",
     "Regiao": "Rússia",
     "Tema": "Guerra Civil Russa",
-    "Subtema": "Intervenção na Sibéria",
+    "Subtema": "Frente Norte",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. A intervenção aliada na Sibéria vai do desembarque em Vladivostok em 1918 à saída japonesa em 1922 — a mais longa das intervenções estrangeiras. SUBTEMA NOVO 'Intervenção na Sibéria' (revisar): o catálogo já tem 'Alexander Kolchak' e 'Derrota dos Brancos', mas nenhum cobre a intervenção estrangeira em si. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A guerra no norte é a intervenção aliada em Arcangel e Murmansk, do desembarque em 1918 à evacuação e ao colapso do governo do Norte em 1920. SUBTEMA NOVO 'Frente Norte' (revisar), na forma de 'Frente Ucraniana'. Fica ao lado de 'Intervenção na Sibéria', criado no lote 252 — vale conferir na parada se os dois deveriam ser um só. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "DRm1tE-EqCs",
+    "video_id": "BR0UW9LWVxU",
     "Ano": "1942",
-    "Mes": "5",
+    "Mes": "2",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 18/05/1942 pela convenção de 84 anos do canal. O desastre no Donets é o cerco de Barvenkovo, de 17 a 28/05/1942 — processo de semanas, sem data única, daí 'média'. Vídeo exclusivo de membro."
+    "notas": "Semana de 16/02/1942 pela convenção de 84 anos do canal. Título sem data nem evento nomeado. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "9EC5tw04hOU",
-    "Ano": "1747",
-    "Mes": "7",
-    "Dias": "02",
-    "Regiao": "Países Baixos",
-    "Tema": "Guerra de Sucessão Austríaca",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Ano no título: Batalha de Lauffeld, 02/07/1747, nos Países Baixos austríacos — vitória de Saxe sobre Cumberland. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "D8-wdX_TcKU",
-    "Ano": "1919",
-    "Regiao": "Rússia",
-    "Tema": "Guerra Civil Russa",
-    "Subtema": "Derrota dos Brancos",
+    "video_id": "uOEUjTm1_lM",
+    "Ano": "359 a.C. - 356 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Macedônia Antiga",
+    "Subtema": "Filipe II",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. A contraofensiva vermelha de 1919, que quebra Kolchak no leste e Denikin no sul. Reaproveita o subtema 'Derrota dos Brancos', que o catálogo já usa para 1919. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência — a descrição é bibliografia (Buckley sobre a história grega, Gabriel sobre Filipe II). Episódio de abertura da série: da ascensão de Filipe II em 359 a.C., depois da morte de Perdicas III, à véspera da Terceira Guerra Sagrada, que é o #2 (356 a.C.). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "xkvM64pj96o",
+    "video_id": "xdqfZYZ1Aq4",
     "Ano": "1942",
-    "Mes": "5",
+    "Mes": "2",
     "Regiao": "Leste Europeu",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A segunda batalha de Carcóvia começou em 12/05/1942 com a ofensiva soviética de Timoshenko, e o episódio saiu em 11/05/2026 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Semana de 09/02/1942 pela convenção de 84 anos do canal. O caos em torno de Viazma é o desdobramento do desembarque aerotransportado e do cerco do 33º Exército — processo de semanas. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "gPwfQhdYOfk",
-    "Ano": "1747",
-    "Mes": "7",
-    "Dias": "19",
+    "video_id": "RgnO4nEInTA",
+    "Ano": "317 a.C. - 289 a.C.",
     "Regiao": "Itália",
-    "Tema": "Guerra de Sucessão Austríaca",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Ano no título: Batalha de Assietta, 19/07/1747, nos Alpes piemonteses — derrota francesa diante dos piemonteses entrincheirados. Região 'Itália' porque este é o teatro italiano da guerra, não o flamengo das outras duas linhas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "xeFmlFhVnUs",
-    "Ano": "37 - 40",
-    "Regiao": "Itália",
-    "Tema": "Império Romano",
-    "Subtema": "Dinastia júlio-claudiana",
+    "Tema": "Guerras Greco-Púnicas na Sicília",
     "confianca": "média",
     "status": "revisar",
-    "notas": "O título não diz o assunto — só o número. A bibliografia é a única evidência e é inteiramente sobre Calígula (Barrett duas vezes, Sidwell sobre a doença mental, Winterling), sem nenhuma entrada de Cláudio, ao contrário do #13. Logo: o reinado de Calígula da ascensão em 37 d.C. até antes do assassinato, que é o #13. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "7sbaaADZ8lc",
-    "Ano": "1942",
-    "Mes": "5",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Trappenjagd ('caça à abetarda'), de Manstein na península de Kerch, começou em 08/05/1942 — e o episódio saiu em 04/05/2026, convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "iYXq7w-DvhI",
-    "Ano": "218 a.C. - 201 a.C.",
-    "Regiao": "Mediterrâneo",
-    "Tema": "República Romana",
-    "Subtema": "Segunda Guerra Púnica",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Compilação de 6h31, a maior do acervo de membros, sem descrição nenhuma. Faixa da guerra inteira: da travessia do Ebro por Aníbal (218 a.C.) à paz depois de Zama (201 a.C.). Reaproveita o subtema que o catálogo já usa em 68 linhas. ATENÇÃO: o conteúdo provavelmente duplica a compilação pública 'Second Punic War - Full Story, Every Battle' do lote 0 — mantido por decisão explícita do humano de aceitar duplicata. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. 'Finale' fecha a série: o período de Agátocles de Siracusa, da tomada do poder em 317 a.C. — com a invasão da África em 310-307 e a paz com Cartago em 306 — à sua morte em 289 a.C., que é onde a compilação do lote 250 termina. Vídeo exclusivo de membro."
   }
 ]
