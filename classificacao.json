@@ -1,266 +1,245 @@
 [
   {
-    "video_id": "f-QHvFb6Cmc",
-    "Ano": "1213",
-    "Mes": "9",
-    "Dias": "12",
-    "Regiao": "França",
-    "Tema": "Cruzadas",
-    "Subtema": "Cruzada Albigense",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Muret, 12/09/1213 — Simão de Montfort derrota Pedro II de Aragão, que morre em combate. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "F5rBLj99eQ4",
-    "Ano": "1210",
-    "Mes": "6 - 7",
-    "Regiao": "França",
-    "Tema": "Cruzadas",
-    "Subtema": "Cruzada Albigense",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o cerco de Minerve, de junho a julho de 1210, que terminou com a fogueira de 140 cátaros. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "I3Cx4CZFuxQ",
-    "Ano": "1209",
-    "Mes": "7",
-    "Dias": "22",
-    "Regiao": "França",
-    "Tema": "Cruzadas",
-    "Subtema": "Cruzada Albigense",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o massacre de Béziers, 22/07/1209 — a abertura da cruzada, de onde vem o 'matai-os todos, Deus reconhecerá os seus'. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "W4i5SadcSL4",
+    "video_id": "2urpm4NRzl4",
     "Ano": "1943",
-    "Mes": "11",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O contra-ataque japonês em Bougainville, contra a cabeça de praia do cabo Torokina, foi em novembro de 1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "IP0wDDdV6NM",
-    "Ano": "1943",
-    "Mes": "11",
-    "Dias": "02",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha da baía da Imperatriz Augusta foi em 02/11/1943, cobrindo o desembarque em Bougainville. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "rUUd9x4tRQ8",
-    "Ano": "100 - 1000",
-    "Regiao": "Sudeste Asiático",
-    "Tema": "Indianização do Sudeste Asiático",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência — a descrição é bibliografia (Bronkhorst sobre budismo). A indianização do Sudeste Asiático, a difusão do sânscrito, do hinduísmo e do budismo por Funan, Champa, Srivijaya e os khmers, vai do século I ao X. TEMA-RAIZ NOVO 'Indianização do Sudeste Asiático' (revisar): o catálogo só tinha `Império Khmer` (802-1431), que é um dos resultados do processo, não o processo. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wziKrf5NS4k",
-    "Ano": "1943",
-    "Mes": "10",
-    "Dias": "27",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque nas ilhas Treasury foi em 27/10/1943, preparando Bougainville. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "dqoLW__rims",
-    "Ano": "1904",
-    "Mes": "5",
-    "Regiao": "China",
-    "Tema": "Guerra Russo-Japonesa",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque em Liaodong e a batalha de Nanshan (25-26/05/1904) isolam Port Arthur, cujo cerco é o #5 (lote 264). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "VxqVQgOSpDY",
-    "Ano": "1943",
-    "Mes": "10",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A defesa australiana de Finschhafen, na Nova Guiné, contra o contra-ataque japonês, foi em outubro de 1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "F6tG3rrv8vc",
-    "Ano": "1100 - 1400",
-    "Regiao": "Itália",
-    "Tema": "Vida urbana",
-    "Subtema": "Comunas italianas",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. As comunas italianas, com seus consulados, podestades e conselhos, vão do século XII à consolidação das senhorias no XIV. SUBTEMA NOVO 'Comunas italianas' (revisar) sob `Vida urbana`, o tema transversal que o catálogo já usa para Quioto e para Roma — preferi subtema a tema-raiz, e evitei o nome 'Comuna' sozinho porque colidiria com `Comuna de Paris`, que existe com 10 linhas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "cXhR3f8WHfU",
-    "Ano": "1943",
-    "Mes": "10 - 12",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. O avanço australiano no vale do Ramu rumo a Shaggy Ridge é de outubro a dezembro de 1943; a batalha pela crista é o #113 (lote 263). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "i4Mj3vPbXHY",
-    "Ano": "1943",
-    "Mes": "10",
-    "Dias": "06",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha naval de Vella Lavella foi em 06/10/1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "NQCnW6i9GFE",
-    "Ano": "400 a.C. - 399 a.C.",
-    "Regiao": "Turquia",
-    "Tema": "Anábase dos Dez Mil",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência — a descrição é bibliografia (Flower sobre a Anábase). 'Back Home' fecha a marcha: da chegada ao Mar Negro em Trebizonda à dissolução dos Dez Mil em Pérgamo, 400-399 a.C. Região 'Turquia' pela Anatólia, onde a última etapa se dá; a linha pública do catálogo usa 'Oriente Médio' porque cobre a marcha inteira. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "lABf3hilCk8",
-    "Ano": "400 a.C.",
-    "Regiao": "Turquia",
-    "Tema": "Anábase dos Dez Mil",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência além da bibliografia. A travessia da Anatólia pelos Dez Mil, da Armênia ao Mar Negro, é de 400 a.C. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "o-M_SksSjus",
-    "Ano": "401 a.C.",
-    "Regiao": "Oriente Médio",
-    "Tema": "Anábase dos Dez Mil",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Cunaxa, 401 a.C., perto da Babilônia, onde Ciro o Jovem morre e os gregos ficam sem causa. Região 'Oriente Médio', igual à linha pública que o catálogo já tem para a Anábase. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "6Ev6VzqCkwg",
-    "Ano": "1943",
-    "Mes": "9 - 10",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O avanço para Finschhafen, com o desembarque em Scarlet Beach em 22/09/1943, vai até a tomada em 02/10. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "XdI_C81W-pU",
-    "Ano": "*",
-    "periodo": "Extra",
-    "Regiao": "Global",
-    "Tema": "Avisos do canal",
-    "confianca": "n/a",
-    "status": "ok",
-    "notas": "Administrivia do canal: apresentação de um membro da equipe (Leo Stone). É o único vídeo dos 11 lotes que vira `Extra` — a convenção do projeto manda que conteúdo conceitual sem evento datável vá para a linha do tempo, e só aviso de canal de verdade entre em `Avisos do canal`. Este é aviso de canal de verdade. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "LJx4blTDEzc",
-    "Ano": "1943 - 1944",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A ofensiva da península de Huon, na Nova Guiné, vai de setembro de 1943 a março de 1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "_2LYtjSVKo0",
-    "Ano": "1943",
-    "Mes": "9",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Salamaua caiu em 11/09/1943 e Lae em 16/09/1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "Cfaz__SqDew",
-    "Ano": "1904",
-    "Mes": "5",
-    "Dias": "01",
-    "Regiao": "China",
-    "Tema": "Guerra Russo-Japonesa",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha do rio Yalu, em 01/05/1904, foi o primeiro grande combate terrestre da guerra e a primeira vitória asiática sobre uma potência europeia em campo aberto. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "c7ysCF7mByo",
-    "Ano": "1943",
-    "Mes": "9",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Postern, o desembarque e o salto aeroterrestre sobre Lae, começou em 04/09/1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "VJaUbjAY4X8",
-    "Ano": "1943",
-    "Mes": "8 - 10",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A limpeza de Nova Geórgia, nas Salomão, foi de agosto a outubro de 1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "n6bbwitNORk",
-    "Ano": "1943",
+    "Mes": "8",
+    "Dias": "15",
     "Regiao": "Pacífico",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio de virada estratégica: a abertura da ofensiva no Pacífico central em 1943, que levaria às Gilbert em novembro. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "eJIXhKPOWnU",
-    "Ano": "1904",
-    "Mes": "2",
-    "Regiao": "China",
-    "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A guerra começou com o ataque japonês a Port Arthur na noite de 08-09/02/1904. O catálogo já tem uma linha pública do K&G sobre a abertura da guerra (lote 9, 1904) — possível par de acesso antecipado, mas os títulos não casam o suficiente para eu afirmar. Vídeo exclusivo de membro."
+    "notas": "O desembarque em Kiska, nas Aleutas, foi em 15/08/1943 — e a ilha estava vazia: os japoneses a tinham evacuado em 28/07. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "AMI6iIdvCBU",
-    "Ano": "2013 - 2014",
-    "Regiao": "Ucrânia",
-    "Tema": "Guerra Russo-Ucraniana",
+    "video_id": "HHBikM6UE9I",
+    "Ano": "1943",
+    "Mes": "7 - 8",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A ofensiva de Komiatum, na Nova Guiné, foi de julho a agosto de 1943, abrindo caminho para Salamaua. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "wEbjgCecB_w",
+    "Ano": "1943",
+    "Mes": "8",
+    "Dias": "05",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O campo de aviação de Munda, em Nova Geórgia, caiu em 05/08/1943. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "L3f3xkyO7AY",
+    "Ano": "1943",
+    "Mes": "7",
+    "Dias": "26",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A 'batalha dos Pips' foi em 26/07/1943: a frota americana bombardeou ecos de radar falsos ao largo de Kiska, sem nenhum navio japonês presente. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "a3TXQw961cI",
+    "Ano": "241 a.C. - 237 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Guerra dos Mercenários (ou Guerra Inexpiável), dos mercenários de Cartago contra a própria cidade, foi de 241 a 237 a.C. — o rescaldo imediato da Primeira Guerra Púnica. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Ud8gk-HqxwY",
+    "Ano": "250 a.C. - 241 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O cerco de Lilibeu, na Sicília, durou de 250 a.C. ao fim da guerra em 241 — nunca foi tomada. Região 'Itália' pela Sicília, igual às outras linhas sicilianas. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "UCnTP5SGvdQ",
+    "Ano": "255 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o rio Bagradas (batalha de Túnis), 255 a.C., em que Xantipo e os elefantes destroem o exército de Régulo. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "DCIM5XCk-yo",
+    "Ano": "256 a.C.",
+    "Regiao": "Mediterrâneo",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cabo Ecnomo, 256 a.C. — possivelmente a maior batalha naval da Antiguidade em número de combatentes. Região 'Mediterrâneo' por ser ação de alto-mar. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "LrPqyGRWCZk",
+    "Ano": "260 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Mile, 260 a.C. — a primeira vitória naval romana, com o corvo de abordagem. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "wCxkNk1tjNw",
+    "Ano": "264 a.C. - 261 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Primeira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Messana (264 a.C.), o episódio dos mamertinos que abre a guerra, e o cerco de Agrigento (262-261 a.C.). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "JvFR8wzR0YM",
+    "Ano": "1864 - 1871",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A unificação alemã pelas três guerras de Bismarck: Dinamarca (1864), Áustria (1866) e França (1870-71), fechando com a proclamação do império em Versalhes, em 18/01/1871 — que é onde a faixa de `História da Prússia` do catálogo termina. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "cn8JNM4ROR8",
+    "Ano": "1815 - 1862",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O Euromaidan vai dos protestos de novembro de 2013 à fuga de Yanukovych em 22/02/2014, que precede imediatamente a anexação da Crimeia. Entra em `Guerra Russo-Ucraniana`, o tema que o catálogo já tem com 98 linhas, como o gatilho dela — e com Região 'Ucrânia', não a 'Rússia' que aquelas linhas usam, porque o evento é ucraniano. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A era do liberalismo e do nacionalismo na Prússia vai do Congresso de Viena (1815) à nomeação de Bismarck (1862), passando por 1848. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "WikVPqqy56k",
+    "Ano": "1792 - 1815",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Prússia nas guerras revolucionárias e napoleônicas: de Valmy (1792) a Jena-Auerstedt (1806), às reformas de Stein e Scharnhorst e a Waterloo (1815). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "XUw47x0I-0Y",
+    "Ano": "1756 - 1786",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O zênite de Frederico II: da Guerra dos Sete Anos (1756-63) à morte dele em 1786, com a primeira partição da Polônia pelo meio. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "xO5JhdwHqgk",
+    "Ano": "1740 - 1748",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A ascensão de Frederico II: da subida ao trono e da invasão da Silésia em 1740 à Paz de Aachen em 1748 — a Guerra de Sucessão Austríaca vista do lado prussiano, que o catálogo tem pelo outro lado em `Guerra de Sucessão Austríaca`. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "4ctQQSI2R4E",
+    "Ano": "1618 - 1660",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A independência prussiana da Polônia vai da união com Brandemburgo (1618) ao Tratado de Wehlau (1657) e à Paz de Oliva (1660), que acabam com a suserania polonesa. Coincide com o início da faixa de `História da Prússia` no catálogo. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "r48thWs_G5I",
+    "Ano": "1226 - 1525",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'De ordem cruzada a ducado' vai da Bula de Rimini (1226), que entrega a Prússia aos teutônicos, à secularização de 1525, que cria o Ducado da Prússia. Fica em `História da Prússia` e não em `Ordem Teutônica` (que o catálogo tem com 1190-1450) porque o assunto é a gênese da Prússia, não a cruzada báltica — e porque manter os sete episódios num tema só é o que serve a quem assiste a série em sequência. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "uS70cIBBKvs",
+    "Ano": "1184 - 1213",
+    "Regiao": "Cáucaso",
+    "Tema": "Reino da Geórgia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O reinado da rainha Tamar, de 1184 a 1213, é a Era de Ouro georgiana. TEMA-RAIZ NOVO 'Reino da Geórgia' (revisar): o catálogo só tinha `Guerra Georgiano-Seljúcida` (Cáucaso, 1121), que é um evento e não o reino. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "gmrpaaFhBLg",
+    "Ano": "1000 a.C. - 400",
+    "Regiao": "Índia",
+    "Tema": "Historiografia",
+    "Subtema": "Mahābhārata",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Pergunta de historicidade, não narrativa: segue o padrão que o catálogo já usa em `Historiografia > Guerra de Troia` para 'Did the Trojan War Really Happen?'. Faixa do debate: da janela em que os estudiosos situam um possível conflito de Kurukshetra (c. séc. X a.C.) à forma final do texto (c. 400 d.C.). É palpite — as datações propostas vão de 3100 a.C. a 900 a.C. SUBTEMA NOVO 'Mahābhārata' sob Historiografia; note que `Filosofia Indiana` já tem 'Mahābhārata: Dharma e Ética', que é sobre a ética do poema e não sobre a historicidade dele. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "WrzG40kZ6d4",
+    "Ano": "405 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Egospótamos, 405 a.C. — Lisandro destrói a frota ateniense e decide a guerra. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "4WDcylFTwsQ",
+    "Ano": "406 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "As Arginusas, 406 a.C. — vitória ateniense seguida do julgamento e da execução dos próprios generais. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "D_4StGtBJ7c",
+    "Ano": "412 a.C. - 411 a.C.",
+    "Regiao": "Turquia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O 'gambito persa' são os tratados de Esparta com Tissafernes, de 412-411 a.C., que trocam ouro persa pelas cidades gregas da Ásia. Região 'Turquia' porque a negociação e o teatro são na Jônia. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Un1d4_J0ocQ",
+    "Ano": "415 a.C. - 413 a.C.",
+    "Regiao": "Itália",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A expedição ateniense à Sicília foi de 415 a 413 a.C. e terminou na destruição completa da força em Siracusa. Região 'Itália' pela Sicília. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "BgEHihwkJfE",
+    "Ano": "418 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Mantineia, 418 a.C. **DUPLICATA CONFIRMADA:** o público é 'Battle of Mantinea 418 BC - Peloponnesian War 4K' (`8YxcWZCs9JY`, lote 17), publicado em 03/08/2023 — 145 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "ibsTS3Oh21Y",
+    "Ano": "422 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Anfípolis, 422 a.C., onde Brásidas e Cléon morrem — o que abre a Paz de Nícias. **DUPLICATA CONFIRMADA:** o público é 'Battle of Amphipolis 422 BC - Peloponnesian War 4K History' (`zWIfw5kzpBE`, lote 17), publicado em 30/07/2023 — 156 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
   }
 ]
