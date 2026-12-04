@@ -1,261 +1,266 @@
 [
   {
-    "video_id": "yDQ2tPvlPVs",
-    "Ano": "1665 - 1701",
-    "Regiao": "Península Ibérica",
-    "Tema": "Guerra de Sucessão Espanhola",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "**DUPLICATA CONFIRMADA:** o público é 'Origins and Set-up of World War 0 - Spanish Succession' (`EMt65cnau1M`, lote 7), publicado em 02/02/2025 — exatamente **366 dias** depois deste. Faixa (1665-1701, do reinado de Carlos II ao testamento) e região copiadas da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "GDeMi38hHVI",
-    "Ano": "1944",
-    "Mes": "1 - 2",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A invasão das Marshall (Operação Flintlock) começou em 31/01/1944, com Kwajalein caindo em 04/02 (#116, lote 263). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "yEPePLPG8Rw",
-    "Ano": "1243 - 1244",
+    "video_id": "f-QHvFb6Cmc",
+    "Ano": "1213",
+    "Mes": "9",
+    "Dias": "12",
     "Regiao": "França",
     "Tema": "Cruzadas",
     "Subtema": "Cruzada Albigense",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O cerco de Montségur foi de maio de 1243 a março de 1244, quando os cátaros se renderam e cerca de 200 foram queimados — o fim da resistência organizada. Reaproveita `Cruzadas > Cruzada Albigense`, que o catálogo já tem com a faixa 1208-1244. Vídeo exclusivo de membro."
+    "notas": "Data no título: Muret, 12/09/1213 — Simão de Montfort derrota Pedro II de Aragão, que morre em combate. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "7z9JbLHUoEw",
-    "Ano": "1944",
-    "Mes": "1",
+    "video_id": "F5rBLj99eQ4",
+    "Ano": "1210",
+    "Mes": "6 - 7",
+    "Regiao": "França",
+    "Tema": "Cruzadas",
+    "Subtema": "Cruzada Albigense",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cerco de Minerve, de junho a julho de 1210, que terminou com a fogueira de 140 cátaros. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "I3Cx4CZFuxQ",
+    "Ano": "1209",
+    "Mes": "7",
+    "Dias": "22",
+    "Regiao": "França",
+    "Tema": "Cruzadas",
+    "Subtema": "Cruzada Albigense",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o massacre de Béziers, 22/07/1209 — a abertura da cruzada, de onde vem o 'matai-os todos, Deus reconhecerá os seus'. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "W4i5SadcSL4",
+    "Ano": "1943",
+    "Mes": "11",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Shaggy Ridge, na Nova Guiné, caiu para os australianos em janeiro de 1944. Vídeo exclusivo de membro."
+    "notas": "O contra-ataque japonês em Bougainville, contra a cabeça de praia do cabo Torokina, foi em novembro de 1943. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "jhifYx5iVAU",
-    "Ano": "395 a.C. - 338 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Grécia antiga",
-    "Subtema": "Esparta",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio de abertura da série: do começo da Guerra de Corinto (395 a.C.), onde a faixa do compilado público começa, a Queroneia (338 a.C.), onde o #2 pega. **DUPLICATA:** parte do compilado público 'Fall of Sparta' de 1h47 (`P3JTaPyY7Ok`, lote 10, 395-222 a.C.), publicado 220 dias depois desta parte. Tema e subtema copiados da linha pública. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "3LVmXM-9QqQ",
-    "Ano": "1943 - 1944",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha por Shaggy Ridge foi de dezembro de 1943 a janeiro de 1944, quando a crista caiu (#114). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "iR6UoKbbEZ4",
-    "Ano": "1904 - 1905",
-    "Regiao": "China",
-    "Tema": "Guerra Russo-Japonesa",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O cerco de Port Arthur foi de 01/08/1904 à rendição em 02/01/1905. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "tv7arhYhGAE",
-    "Ano": "1944",
-    "Mes": "1",
+    "video_id": "IP0wDDdV6NM",
+    "Ano": "1943",
+    "Mes": "11",
     "Dias": "02",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O desembarque em Saidor, na Nova Guiné, foi em 02/01/1944. Vídeo exclusivo de membro."
+    "notas": "A batalha da baía da Imperatriz Augusta foi em 02/11/1943, cobrindo o desembarque em Bougainville. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "bjiKkbYywcw",
-    "Ano": "1300 - 1500",
-    "Regiao": "Europa",
-    "Tema": "Guerra Medieval",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. O debate da 'revolução da infantaria' trata dos séculos XIV e XV — Courtrai, Bannockburn, Crécy, os suíços —, e o episódio contesta a tese. Entra pela faixa ampla do conceito, no tema transversal `Guerra Medieval` que o catálogo já usa com Europa 1000-1500. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "eFg-Gf6X0Ec",
-    "Ano": "1943 - 1944",
+    "video_id": "rUUd9x4tRQ8",
+    "Ano": "100 - 1000",
     "Regiao": "Sudeste Asiático",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
+    "Tema": "Indianização do Sudeste Asiático",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. A ofensiva da Estrada de Ledo, para reabrir a ligação terrestre com a China, vai do fim de 1943 a 1944. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência — a descrição é bibliografia (Bronkhorst sobre budismo). A indianização do Sudeste Asiático, a difusão do sânscrito, do hinduísmo e do budismo por Funan, Champa, Srivijaya e os khmers, vai do século I ao X. TEMA-RAIZ NOVO 'Indianização do Sudeste Asiático' (revisar): o catálogo só tinha `Império Khmer` (802-1431), que é um dos resultados do processo, não o processo. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "jAKYGCeHnCI",
-    "Ano": "1206 - 1368",
-    "Regiao": "Global",
-    "Tema": "Império Mongol",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio temático sobre o papel do álcool entre os mongóis: entra pela faixa do império, 1206-1368, igual ao 'Mongol Heavy Cavalry' do lote 263. Região 'Global', que as 43 linhas de `Império Mongol` já usam. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "kDW32tGvr24",
+    "video_id": "wziKrf5NS4k",
     "Ano": "1943",
-    "Mes": "12",
-    "Dias": "26",
+    "Mes": "10",
+    "Dias": "27",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O desembarque no cabo Gloucester, na Nova Bretanha, foi em 26/12/1943. Vídeo exclusivo de membro."
+    "notas": "O desembarque nas ilhas Treasury foi em 27/10/1943, preparando Bougainville. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "ZBspDxg2tBk",
-    "Ano": "100 - 641",
-    "Regiao": "Egito",
-    "Tema": "Cristianismo Primitivo",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. História dos coptas, os cristãos do Egito: entra pela faixa da igreja egípcia antiga, da cristianização no século II ao Concílio de Calcedônia (451), que a separa, e à conquista árabe de 641. O catálogo já tem `Cristianismo Primitivo` com Região Egito. RESSALVA: se o vídeo seguir até os coptas de hoje, a ponta final está curta. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "9pEcw5Wliuw",
-    "Ano": "1943 - 1944",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. O avanço australiano sobre Sio, na Nova Guiné, é de dezembro de 1943 a janeiro de 1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "R6IlfNtr8r8",
-    "Ano": "1226 - 1229",
-    "Regiao": "França",
-    "Tema": "Cruzadas",
-    "Subtema": "Cruzada Albigense",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A conquista do sul da França é a cruzada real de Luís VIII e Luís IX, de 1226 ao Tratado de Paris de 1229, que anexa o Languedoc à coroa — o #5 (Montségur, 1243-44) é o rescaldo. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "elsrIEBl_x8",
-    "Ano": "1943",
-    "Mes": "12",
-    "Dias": "15",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque em Arawe, na Nova Bretanha, foi em 15/12/1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "Ryb6tVPmyyQ",
+    "video_id": "dqoLW__rims",
     "Ano": "1904",
-    "Mes": "2 - 5",
+    "Mes": "5",
     "Regiao": "China",
     "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A invasão japonesa da Manchúria, pelos desembarques na Coreia e na península de Liaodong, vai de fevereiro a maio de 1904, fechando com o Yalu e Nanshan. Vídeo exclusivo de membro."
+    "notas": "O desembarque em Liaodong e a batalha de Nanshan (25-26/05/1904) isolam Port Arthur, cujo cerco é o #5 (lote 264). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "q7FfyvNmQNQ",
+    "video_id": "VxqVQgOSpDY",
     "Ano": "1943",
-    "Mes": "12",
+    "Mes": "10",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Wareo, na Nova Guiné, caiu para os australianos em dezembro de 1943, depois de Sattelberg. Vídeo exclusivo de membro."
+    "notas": "A defesa australiana de Finschhafen, na Nova Guiné, contra o contra-ataque japonês, foi em outubro de 1943. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "jOl0qvualkE",
-    "Ano": "83 a.C. - 82 a.C.",
+    "video_id": "F6tG3rrv8vc",
+    "Ano": "1100 - 1400",
     "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Crise da República tardia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A segunda marcha de Sula sobre Roma é a guerra civil de 83-82 a.C., fechada na Porta Colina em 01/11/82. Usei `Crise da República tardia`, que é o subtema das linhas da guerra civil de Sula no catálogo (Porta Colina, Faventia) — e não `Sula`, que o catálogo reserva à trajetória dele. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "f_m_NHjBumU",
-    "Ano": "87 a.C. - 83 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Sula",
+    "Tema": "Vida urbana",
+    "Subtema": "Comunas italianas",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. Pela posição na série — entre a Guerra Mitridática (#2) e a marcha sobre Roma (#4) —, 'Politics in Rome' é o período cinano, de 87 a 83 a.C., com Sula ausente no Oriente. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. As comunas italianas, com seus consulados, podestades e conselhos, vão do século XII à consolidação das senhorias no XIV. SUBTEMA NOVO 'Comunas italianas' (revisar) sob `Vida urbana`, o tema transversal que o catálogo já usa para Quioto e para Roma — preferi subtema a tema-raiz, e evitei o nome 'Comuna' sozinho porque colidiria com `Comuna de Paris`, que existe com 10 linhas. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "0pP0LWbpQ3Q",
-    "Ano": "88 a.C. - 85 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "República Romana",
-    "Subtema": "Sula",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Primeira Guerra Mitridática, do comando de Sula em 88 a.C. à Paz de Dárdanos em 85 — com Queroneia e Orcômeno em 86-85. Região 'Grécia' porque é lá que Sula combate, não na Anatólia de Mitrídates. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "oof4-EdfEpc",
-    "Ano": "107 a.C. - 91 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Sula",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A carreira inicial de Sula vai de questor de Mário na Numídia (107 a.C.), onde captura Jugurta, à véspera da Guerra Social (91 a.C.). O catálogo já tem o subtema `Sula` com faixas de 135-88 e 135-78 a.C. para a trajetória dele. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "4_srz1fTL-I",
+    "video_id": "cXhR3f8WHfU",
     "Ano": "1943",
-    "Mes": "11",
-    "Dias": "25",
+    "Mes": "10 - 12",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O avanço australiano no vale do Ramu rumo a Shaggy Ridge é de outubro a dezembro de 1943; a batalha pela crista é o #113 (lote 263). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "i4Mj3vPbXHY",
+    "Ano": "1943",
+    "Mes": "10",
+    "Dias": "06",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A batalha do cabo São Jorge foi em 25/11/1943 — a última ação de superfície da campanha das Salomão. Vídeo exclusivo de membro."
+    "notas": "A batalha naval de Vella Lavella foi em 06/10/1943. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "Z-cuc1UyuJI",
+    "video_id": "NQCnW6i9GFE",
+    "Ano": "400 a.C. - 399 a.C.",
+    "Regiao": "Turquia",
+    "Tema": "Anábase dos Dez Mil",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência — a descrição é bibliografia (Flower sobre a Anábase). 'Back Home' fecha a marcha: da chegada ao Mar Negro em Trebizonda à dissolução dos Dez Mil em Pérgamo, 400-399 a.C. Região 'Turquia' pela Anatólia, onde a última etapa se dá; a linha pública do catálogo usa 'Oriente Médio' porque cobre a marcha inteira. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "lABf3hilCk8",
+    "Ano": "400 a.C.",
+    "Regiao": "Turquia",
+    "Tema": "Anábase dos Dez Mil",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência além da bibliografia. A travessia da Anatólia pelos Dez Mil, da Armênia ao Mar Negro, é de 400 a.C. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "o-M_SksSjus",
+    "Ano": "401 a.C.",
+    "Regiao": "Oriente Médio",
+    "Tema": "Anábase dos Dez Mil",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Cunaxa, 401 a.C., perto da Babilônia, onde Ciro o Jovem morre e os gregos ficam sem causa. Região 'Oriente Médio', igual à linha pública que o catálogo já tem para a Anábase. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "6Ev6VzqCkwg",
     "Ano": "1943",
-    "Mes": "11",
-    "Dias": "20",
+    "Mes": "9 - 10",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O avanço para Finschhafen, com o desembarque em Scarlet Beach em 22/09/1943, vai até a tomada em 02/10. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "XdI_C81W-pU",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Administrivia do canal: apresentação de um membro da equipe (Leo Stone). É o único vídeo dos 11 lotes que vira `Extra` — a convenção do projeto manda que conteúdo conceitual sem evento datável vá para a linha do tempo, e só aviso de canal de verdade entre em `Avisos do canal`. Este é aviso de canal de verdade. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "LJx4blTDEzc",
+    "Ano": "1943 - 1944",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A ofensiva da península de Huon, na Nova Guiné, vai de setembro de 1943 a março de 1944. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "_2LYtjSVKo0",
+    "Ano": "1943",
+    "Mes": "9",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Salamaua caiu em 11/09/1943 e Lae em 16/09/1943. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Cfaz__SqDew",
+    "Ano": "1904",
+    "Mes": "5",
+    "Dias": "01",
+    "Regiao": "China",
+    "Tema": "Guerra Russo-Japonesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A batalha do rio Yalu, em 01/05/1904, foi o primeiro grande combate terrestre da guerra e a primeira vitória asiática sobre uma potência europeia em campo aberto. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "c7ysCF7mByo",
+    "Ano": "1943",
+    "Mes": "9",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Postern, o desembarque e o salto aeroterrestre sobre Lae, começou em 04/09/1943. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "VJaUbjAY4X8",
+    "Ano": "1943",
+    "Mes": "8 - 10",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A limpeza de Nova Geórgia, nas Salomão, foi de agosto a outubro de 1943. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "n6bbwitNORk",
+    "Ano": "1943",
     "Regiao": "Pacífico",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A invasão das Gilbert (Tarawa e Makin) começou em 20/11/1943. Vídeo exclusivo de membro."
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio de virada estratégica: a abertura da ofensiva no Pacífico central em 1943, que levaria às Gilbert em novembro. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "C0vhoHvL4Fc",
-    "Ano": "1943",
-    "Mes": "11",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
+    "video_id": "eJIXhKPOWnU",
+    "Ano": "1904",
+    "Mes": "2",
+    "Regiao": "China",
+    "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A batalha de Sattelberg, na Nova Guiné, foi de 17 a 25/11/1943 — vitória australiana com apoio de blindados Matilda. Vídeo exclusivo de membro."
+    "notas": "A guerra começou com o ataque japonês a Port Arthur na noite de 08-09/02/1904. O catálogo já tem uma linha pública do K&G sobre a abertura da guerra (lote 9, 1904) — possível par de acesso antecipado, mas os títulos não casam o suficiente para eu afirmar. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "AMI6iIdvCBU",
+    "Ano": "2013 - 2014",
+    "Regiao": "Ucrânia",
+    "Tema": "Guerra Russo-Ucraniana",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Euromaidan vai dos protestos de novembro de 2013 à fuga de Yanukovych em 22/02/2014, que precede imediatamente a anexação da Crimeia. Entra em `Guerra Russo-Ucraniana`, o tema que o catálogo já tem com 98 linhas, como o gatilho dela — e com Região 'Ucrânia', não a 'Rússia' que aquelas linhas usam, porque o evento é ucraniano. Vídeo exclusivo de membro."
   }
 ]

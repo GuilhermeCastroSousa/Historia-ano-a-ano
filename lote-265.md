@@ -1,0 +1,173 @@
+# Lote 265 — Kings and Generals (Membros)
+
+lote: 265
+coletado em: 2026-12-03
+25 videos · 21 sem nenhuma data na evidencia · 0 descartados
+
+---
+
+### f-QHvFb6Cmc · Albigensian Crusade #3 - Muret 1213 - 4k Member Exclusive DOCUMENTARY
+publicado: 2023-11-06 · duracao: PT20M48S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### F5rBLj99eQ4 · Albigensian Crusade #2 - Minerve 1210 - 4k Member Exclusive DOCUMENTARY
+publicado: 2023-09-22 · duracao: PT17M51S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### I3Cx4CZFuxQ · Albigensian Crusade #1 - Béziers 1209 4k Member Exclusive DOCUMENTARY
+publicado: 2023-08-24 · duracao: PT18M
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### W4i5SadcSL4 · Pacific War #103 - Counterattack on Bougainville - YouTube Member Exclusive
+publicado: 2023-11-03 · duracao: PT21M17S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### IP0wDDdV6NM · Pacific War #102 Battle of Empress Augusta Bay - YouTube Member Exclusive
+publicado: 2023-10-30 · duracao: PT21M56S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### rUUd9x4tRQ8 · Sanskrit and Indianization of Southeast Asia - Youtube Member Exclusive
+publicado: 2023-10-21 · duracao: PT16M43S
+descricao: ● BIBLIOGRAPHY: 1. Bronkhorst, 2011, Buddhism in the Shadow of Brahmanism, Brill. 2. Bronkhorst, 2016, How the Brahmins Won – From Alexander to the Guptas, Brill. 3. Bronkhorst, J. (2011). Language and Reality: On an episode in Indian thought. Leiden - Boston: Brill. 4. Bronkhorst, J. (2019). A Śabda Reader: Language in Classical Indian Thought. New York Chichester, West Sussex: Columbia University Press. 5. Pollock S. 1996. ‘The Sanskrit Cosmopolis, 300-13000: Transculturation, Vernacularization, and the question of Ideology’, in Houben, J.E.M. (ed.), Ideology and Status of Sanskrit: Contributions to the History of the Sanskrit Language. Leiden: Leiden New York 6. Pollock, S. 2006, The Language of the Gods in the World of Men: Sanskrit, Culture, and Power in Premodern India, UC Press. 7. Pollock, S. ed. (2005), Literary Cultures in History: Reconstructions from South Asia. Berkeley, CA: University of California Press, 2003. Reprint, Delhi: Oxford U. Press. 8. Smith, M.L. 1999. ‘Indianization’ from the Indian Point of View: Trade and Cultural Contacts with Southeast Asia in the Early First Millennium C. E’. Journal of the Economic and Social History of the Orient 42(1): 1-26. 9. Mabbett, I. W. 1977. ‘The 'Indianization' of Southeast Asia: Reflections on the Historical Sources’, Journal of Southeast Asian Studies 8 (2): 143-61. 10. Coedes, G. 1968. The Indianized States of Southeast Asia. Honolulu: University of Hawaiíi Press. 11. Manguin, P., Mani, A. and Wade, G. 2011. Early Interactions between South and Southeast Asia. Singapore: ISEAS Publishing. 12. Acri (ed., 2016), Esoteric Buddhism in Mediaeval Maritime
+datas citadas:
+  - …● BIBLIOGRAPHY: 1. Bronkhorst, 2011, Buddhism in the Shadow of Brahmanism, Brill. 2.…
+  - …in the Shadow of Brahmanism, Brill. 2. Bronkhorst, 2016, How the Brahmins Won – From Alexander to…
+  - …thought. Leiden - Boston: Brill. 4. Bronkhorst, J. (2019). A Śabda Reader: Language in Classical Indian Thought.…
+  - …West Sussex: Columbia University Press. 5. Pollock S. 1996. ‘The Sanskrit Cosmopolis, 300-13000: Transculturation, Vernacularization, and the…
+  - …Language. Leiden: Leiden New York 6. Pollock, S. 2006, The Language of the Gods in the World…
+  - …Premodern India, UC Press. 7. Pollock, S. ed. (2005), Literary Cultures in History: Reconstructions from South Asia.…
+  - …South Asia. Berkeley, CA: University of California Press, 2003. Reprint, Delhi: Oxford U. Press. 8. Smith, M.L.…
+  - …Reprint, Delhi: Oxford U. Press. 8. Smith, M.L. 1999. ‘Indianization’ from the Indian Point of View: Trade…
+  - …Economic and Social History of the Orient 42(1): 1-26. 9. Mabbett, I. W. 1977. ‘The 'Indianization' of…
+  - …Sources’, Journal of Southeast Asian Studies 8 (2): 143-61. 10. Coedes, G. 1968. The Indianized States of…
+
+### wziKrf5NS4k · Pacific War #101 Invasion of the Treasury Islands - YouTube Member Exclusive
+publicado: 2023-10-19 · duracao: PT21M46S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### dqoLW__rims · Russo-Japanese War #3 - Port Arthur and Nanshan - 4k Member Exclusive DOCUMENTARY
+publicado: 2023-10-20 · duracao: PT18M27S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### VxqVQgOSpDY · Pacific War #100 Defense of Finschhafen - YouTube Member Exclusive
+publicado: 2023-10-16 · duracao: PT20M18S
+descricao: Previous episode
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### F6tG3rrv8vc · How Democracy in Medieval Italy Worked - Youtube Members Exclusive
+publicado: 2023-10-13 · duracao: PT17M6S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### cXhR3f8WHfU · Pacific War #99 On To Shaggy Ridge - YouTube Member Exclusive
+publicado: 2023-10-07 · duracao: PT21M10S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### i4Mj3vPbXHY · Pacific War #98 Naval Battle of Vella Lavella - YouTube Member Exclusive
+publicado: 2023-10-02 · duracao: PT20M54S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### NQCnW6i9GFE · Xenophon's Anabasis #3 - Back Home - Youtube Member Exclusive
+publicado: 2023-10-07 · duracao: PT19M34S
+descricao: ● BIBLIOGRAPHY: 1. Flower, Michael A., Xenophon's Anabasis, or The Expedition of Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), , accessed 2 Apr. 2023. 2. Hyland, J. (2010). THE DESERTION OF NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. 3. Grethlein, J. (2013). Experience and Teleology in Ancient Historiography: Futures Past from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 4. Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 5. BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. 6. BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S “ANABASIS.” Bulletin of the Institute of Classical Studies, 51, 51–61. 7. Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration: A Historical Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. 8. Keaveney, A. (2012). The Trial of Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. 9. Jansen, J. (2014). Greek Oath Breakers? The Arrest of the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. 10. Trzaskoma, S. M. (2012). Why Miletus? Chariton’s Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. 11. Rahn, P. J. (1971). Xenophon’s Developing Historiography. Transactions and Proceedings of the American Philological Association, 102, 497–508. 12. Norwood, G. (1930). The Earliest Prose Work of Athens. The Classical Journal, 25(5), 373–382. 13. Usher, S. (1968). Xenophon, Critias and Theramenes. The Journal of Hellenic Studies, 88, 128–135. 14. Gonzalez-Sanz, JD. The relevance of
+datas citadas:
+  - …Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), ,…
+  - …Academic, 30 Apr. 2015), , accessed 2 Apr. 2023. 2. Hyland, J. (2010). THE DESERTION OF NICARCHUS…
+  - …NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. 3. Grethlein, J. (2013). Experience and Teleology in…
+  - …from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 4. Lee, J. (2008). A Greek Army on…
+  - …Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge…
+  - …Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 5. BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE…
+  - …THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. 6. BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S…
+  - …Bulletin of the Institute of Classical Studies, 51, 51–61. 7. Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration:…
+  - …Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. 8. Keaveney, A. (2012). The Trial of Orontas:…
+  - …Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. 9. Jansen, J. (2014). Greek Oath Breakers? The…
+  - …the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. 10. Trzaskoma, S. M. (2012). Why Miletus? Chariton’s…
+  - …Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. 11. Rahn, P. J. (1971). Xenophon’s Developing Historiography.…
+  - …and Proceedings of the American Philological Association, 102, 497–508. 12. Norwood, G. (1930). The Earliest Prose Work…
+  - …Prose Work of Athens. The Classical Journal, 25(5), 373–382. 13. Usher, S. (1968). Xenophon, Critias and Theramenes.…
+
+### lABf3hilCk8 · Xenophon's Anabasis #2 - Journey through Anatolia - Youtube Member Exclusive
+publicado: 2023-09-26 · duracao: PT17M38S
+descricao: ● BIBLIOGRAPHY: ● Flower, Michael A., Xenophon's Anabasis, or The Expedition of Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), accessed 2 Apr. 2023. ● Hyland, J. (2010). THE DESERTION OF NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. ● Grethlein, J. (2013). Experience and Teleology in Ancient Historiography: Futures Past from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 ● Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 ● BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. ● BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S “ANABASIS.” Bulletin of the Institute of Classical Studies, 51, 51–61. ● Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration: A Historical Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. ● Keaveney, A. (2012). The Trial of Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. ● Jansen, J. (2014). Greek Oath Breakers? The Arrest of the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. ● Trzaskoma, S. M. (2012). Why Miletus? Chariton’s Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. ● Rahn, P. J. (1971). Xenophon’s Developing Historiography. Transactions and Proceedings of the American Philological Association, 102, 497–508. ● Norwood, G. (1930). The Earliest Prose Work of Athens. The Classical Journal, 25(5), 373–382. ● Usher, S. (1968). Xenophon, Critias and Theramenes. The Journal of Hellenic Studies, 88, 128–135. ● Gonzalez-Sanz, JD. The relevance of Xenophon’s
+datas citadas:
+  - …Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), accessed…
+  - …Oxford Academic, 30 Apr. 2015), accessed 2 Apr. 2023. ● Hyland, J. (2010). THE DESERTION OF NICARCHUS…
+  - …NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. ● Grethlein, J. (2013). Experience and Teleology in…
+  - …from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 ● Lee, J. (2008). A Greek Army on…
+  - …Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge…
+  - …Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 ● BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE…
+  - …THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. ● BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S…
+  - …Bulletin of the Institute of Classical Studies, 51, 51–61. ● Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration:…
+  - …Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. ● Keaveney, A. (2012). The Trial of Orontas:…
+  - …Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. ● Jansen, J. (2014). Greek Oath Breakers? The…
+  - …the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. ● Trzaskoma, S. M. (2012). Why Miletus? Chariton’s…
+  - …Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. ● Rahn, P. J. (1971). Xenophon’s Developing Historiography.…
+  - …and Proceedings of the American Philological Association, 102, 497–508. ● Norwood, G. (1930). The Earliest Prose Work…
+  - …Prose Work of Athens. The Classical Journal, 25(5), 373–382. ● Usher, S. (1968). Xenophon, Critias and Theramenes.…
+
+### o-M_SksSjus · Xenophon's Anabasis #1 - Battle of Cunaxa 401 BC - Youtube Member Exclusive
+publicado: 2023-05-04 · duracao: PT16M52S
+descricao: ● BIBLIOGRAPHY: 1. Flower, Michael A., Xenophon's Anabasis, or The Expedition of Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), accessed 2 Apr. 2023. 2. Hyland, J. (2010). THE DESERTION OF NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. 3. Grethlein, J. (2013). Experience and Teleology in Ancient Historiography: Futures Past from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 4. Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 5. BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. 6. BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S “ANABASIS.” Bulletin of the Institute of Classical Studies, 51, 51–61. 7. Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration: A Historical Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. 8. Keaveney, A. (2012). The Trial of Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. 9. Jansen, J. (2014). Greek Oath Breakers? The Arrest of the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. 10. Trzaskoma, S. M. (2012). Why Miletus? Chariton’s Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. 11. Rahn, P. J. (1971). Xenophon’s Developing Historiography. Transactions and Proceedings of the American Philological Association, 102, 497–508. 12. Norwood, G. (1930). The Earliest Prose Work of Athens. The Classical Journal, 25(5), 373–382. 13. Usher, S. (1968). Xenophon, Critias and Theramenes. The Journal of Hellenic Studies, 88, 128–135. 14. Gonzalez-Sanz, JD. The relevance of Xenophon’s
+datas citadas:
+  - …Cyrus, Oxford Approaches to Classical Literature (New York, 2012; online edn, Oxford Academic, 30 Apr. 2015), accessed…
+  - …Oxford Academic, 30 Apr. 2015), accessed 2 Apr. 2023. 2. Hyland, J. (2010). THE DESERTION OF NICARCHUS…
+  - …NICARCHUS THE ARCADIAN IN XENOPHON’S “ANABASIS.” Phoenix, 64(3/4), 238–253. 3. Grethlein, J. (2013). Experience and Teleology in…
+  - …from Herodotus to Augustine. Cambridge: Cambridge University Press. doi:10.1017/CBO9781139628815 4. Lee, J. (2008). A Greek Army on…
+  - …Lee, J. (2008). A Greek Army on the March: Soldiers and Survival in Xenophon's Anabasis. Cambridge: Cambridge…
+  - …Cambridge: Cambridge University Press. doi:10.1017/CBO9780511482830 5. BRADLEY, P. (2011). XENOPHON’S “ANABASIS”: READING THE END WITH ZEUS THE…
+  - …THE END WITH ZEUS THE MERCIFUL. Arethusa, 44(3), 279–310. 6. BRENNAN, S. (2008). CHRONOLOGICAL POINTERS IN XENOPHON’S…
+  - …Bulletin of the Institute of Classical Studies, 51, 51–61. 7. Aupperle, K. E. (1996). Spontaneous Organizational Reconfiguration:…
+  - …Example Based on Xenophon’s Anabasis. Organization Science, 7(4), 445–460. 8. Keaveney, A. (2012). The Trial of Orontas:…
+  - …Orontas: Xenophon, Anabasis I, 6. L’Antiquité Classique, 81, 31–41. 9. Jansen, J. (2014). Greek Oath Breakers? The…
+  - …the Generals in Xenophon’s Anabasis Reexamined. Mnemosyne, 67(1), 122–130. 10. Trzaskoma, S. M. (2012). Why Miletus? Chariton’s…
+  - …Choice of Setting and Xenophon’s “Anabasis.” Mnemosyne, 65(2), 300–307. 11. Rahn, P. J. (1971). Xenophon’s Developing Historiography.…
+  - …and Proceedings of the American Philological Association, 102, 497–508. 12. Norwood, G. (1930). The Earliest Prose Work…
+  - …Prose Work of Athens. The Classical Journal, 25(5), 373–382. 13. Usher, S. (1968). Xenophon, Critias and Theramenes.…
+
+### 6Ev6VzqCkwg · Pacific War #97 Drive to Finschhafen - YouTube Member Exclusive
+publicado: 2023-09-25 · duracao: PT21M20S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### XdI_C81W-pU · Meet the team   Leo Stone
+publicado: 2023-09-19 · duracao: PT17M33S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### LJx4blTDEzc · Pacific War #96 - Huon Peninsula Offensive - YouTube Member Exclusive
+publicado: 2023-09-18 · duracao: PT23M22S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### _2LYtjSVKo0 · Pacific War #95 - Fall of Lae-Salamaua - YouTube Member Exclusive
+publicado: 2023-09-11 · duracao: PT24M41S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### Cfaz__SqDew · Russo-Japanese War #2 - Yalu River - 4k Member Exclusive DOCUMENTARY
+publicado: 2023-09-08 · duracao: PT18M48S
+descricao: Previous episode:
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### c7ysCF7mByo · Pacific War #94 - Operation Postern - YouTube Member Exclusive
+publicado: 2023-09-04 · duracao: PT20M42S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### VJaUbjAY4X8 · Pacific War #93 - Clean up of New Georgia - YouTube Member Exclusive
+publicado: 2023-08-28 · duracao: PT21M23S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### n6bbwitNORk · The Pacific War #92 - Into the Central Pacific - YouTube Member Exclusive
+publicado: 2023-08-21 · duracao: PT19M57S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### eJIXhKPOWnU · Russo-Japanese War #1 - Beginning - 4k Member Exclusive DOCUMENTARY
+publicado: 2023-08-17 · duracao: PT20M47S
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
+
+### AMI6iIdvCBU · Euromaidan: Coup or revolution UNCENSORED Member Exclusive
+publicado: 2023-08-17 · duracao: PT29M3S
+capitulos: 00:00 Intro | 02:12 Ukraine in the 90s and Yushchenko's Presidency | 03:30 Yanukovych Comes to power, negotiations with the EU | 05:45 Russian sanctions, Yanukovych's U-turn | 09:27 Euromaidan, Clashes, Yanukovych escapes | 18:21 Coup or People's Revolution?
+datas citadas: (nenhuma encontrada — classificar pelo assunto)
