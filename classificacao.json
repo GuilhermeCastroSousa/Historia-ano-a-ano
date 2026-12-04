@@ -1,70 +1,6 @@
 [
   {
-    "video_id": "xyVP9HdUW9o",
-    "Ano": "1944",
-    "Mes": "1 - 5",
-    "Regiao": "Itália",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Campanha da Itália (1943-1945)",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "As quatro batalhas de Monte Cassino vão de 17/01 a 18/05/1944, quando o mosteiro cai e a Linha Gustav é rompida. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "4F3a6XecOXc",
-    "Ano": "1941",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A segunda fase da Operação Tufão, o assalto final a Moscou, começou em 15-16/11/1941 — e o episódio saiu em 17/11/2025, convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "9XdZEpG0dY4",
-    "Ano": "1944",
-    "Mes": "1 - 5",
-    "Regiao": "Itália",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Campanha da Itália (1943-1945)",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "O desembarque em Anzio (Operação Shingle) foi em 22/01/1944, mas o 'desastre' do título é o impasse que se seguiu, até a saída da cabeça de ponte no fim de maio — processo de meses, daí 'média'. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "TzLSSS0OjQA",
-    "Ano": "1941",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 10/11/1941 pela convenção de 84 anos do canal. 'Winter Arrives' é condição, não evento. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "VbvyUR3tHu0",
-    "Ano": "1482 - 1492",
-    "Regiao": "Península Ibérica",
-    "Tema": "Reconquista",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Faixa no próprio título: a Guerra de Granada, de 1482 à entrega da cidade em 02/01/1492 — o fim da Reconquista. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "zEeSwbCVLlo",
-    "Ano": "1941",
-    "Mes": "11",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Os alemães tomaram Tikhvin em 08/11/1941, cortando a última ferrovia para o lago Ladoga — e o episódio saiu em 03/11/2025, convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "xvcXBxnw0t8",
+    "video_id": "mNw3bSyD3FQ",
     "Ano": "1943",
     "Mes": "12",
     "Regiao": "Itália",
@@ -72,168 +8,10 @@
     "Subtema": "Campanha da Itália (1943-1945)",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A campanha do rio Moro, do 1º Corpo Canadense até Ortona, foi em dezembro de 1943. Vídeo exclusivo de membro."
+    "notas": "A Operação Raincoat, o ataque ao monte Camino na Linha Bernhardt, foi de 02 a 09/12/1943. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "iwPyZdtxzeI",
-    "Ano": "1000 - 1500",
-    "Regiao": "Europa",
-    "Tema": "Guerra Medieval",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "SEM DESCRIÇÃO NENHUMA, sem tag, sem capítulo — a evidência é o título. Tema transversal sem evento datável: entra pela faixa ampla do conceito, igual às 12 linhas que o catálogo já tem em 'Guerra Medieval' (Europa, 1000-1500). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "XfFFC9RiNBM",
-    "Ano": "1941",
-    "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 27/10/1941 pela convenção de 84 anos do canal. Título interpretativo, sem evento. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "cVRYxOosspU",
-    "Ano": "1487",
-    "Mes": "4 - 8",
-    "Regiao": "Península Ibérica",
-    "Tema": "Reconquista",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o cerco de Málaga, de abril a 18/08/1487, dentro da Guerra de Granada. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "knTh38gfTVE",
-    "Ano": "726 - 843",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Controvérsia Iconoclasta",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "SEM DESCRIÇÃO NENHUMA — só o título. A iconoclastia bizantina tem duas fases, 726-787 e 814-843; faixa das duas, igual à que o catálogo já usa no subtema 'Controvérsia Iconoclasta'. Reaproveitei esse subtema em vez da linha solta de 726-787 que também existe, porque o título não restringe a uma fase. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "lY1keV848Vs",
-    "Ano": "1941",
-    "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 20/10/1941 pela convenção de 84 anos do canal. A rasputitsa é condição de semanas, não evento datável. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "FIoLXIIs9uE",
-    "Ano": "410 a.C. - 404 a.C.",
-    "Regiao": "Itália",
-    "Tema": "Guerras Greco-Púnicas na Sicília",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência além da bibliografia da série. A Segunda Guerra Siciliana vai de 410 a.C. à paz de 404 a.C., e inclui a destruição de Selinunte e Himera — o #2 é justamente Selinunte, 409 a.C. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "5Khctdfsgl8",
-    "Ano": "200 a.C. - 200",
-    "Regiao": "Mediterrâneo",
-    "Tema": "Roma antiga",
-    "Subtema": "Sociedade Romana",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência — a descrição é bibliografia de companions (Pérsio e Juvenal, a era neroniana, as línguas grega e latina). Tema cross-era sobre a atitude romana diante da cultura grega: entra pela faixa ampla, da conquista da Grécia (séc. II a.C.) ao Alto Império. Usa o tema-raiz neutro 'Roma antiga', criado em 26/11/2026 exatamente para o que atravessa República e Império. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "bCtJxgfI6SU",
-    "Ano": "1941",
-    "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A ofensiva alemã sobre Tikhvin começou em 16/10/1941, e o episódio saiu em 12/10/2025 — convenção de 84 anos do canal. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "cFJTGfE6IVs",
-    "Ano": "1917 - 1918",
-    "Regiao": "Leste Europeu",
-    "Tema": "Guerra Civil Russa",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. 'New Republics' é a formação das repúblicas que se separam do império em 1917-1918 — Finlândia, os bálticos, Ucrânia, as transcaucasianas. Região 'Leste Europeu' e não 'Rússia' porque o assunto são as bordas, não o centro. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "8DlPj21mhHs",
-    "Ano": "1893 - 1926",
-    "Regiao": "Ártico",
-    "Tema": "Exploração Polar",
-    "confianca": "chute",
-    "status": "revisar",
-    "notas": "A linha mais incerta do lote, junto com o 'Harakiri' do lote 251: título de duas palavras, SEM DESCRIÇÃO NENHUMA, sem tag, sem capítulo. Li como a corrida pelos polos na era heroica — da deriva do Fram de Nansen (1893) ao sobrevoo de Amundsen e Byrd (1926) —, pela companhia do lote, que é toda de temas históricos. **RESSALVA SÉRIA: pode ser sobre a disputa geopolítica contemporânea pelo Ártico**, e aí a faixa e o tema estão errados. TEMA-RAIZ NOVO 'Exploração Polar' (revisar), que só se justifica se esta leitura estiver certa. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "zQtO4c46bqo",
-    "Ano": "1941",
-    "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Semana de 06/10/1941 pela convenção de 84 anos do canal. A Operação Tufão começou em 30/09-02/10/1941, mas o título junta a ofensiva à lama, sem recortar data. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "3VPYGOprbAc",
-    "Ano": "1249",
-    "Regiao": "Península Ibérica",
-    "Tema": "Reconquista",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: a tomada de Faro por Afonso III em 1249, que fecha a Reconquista portuguesa no Algarve. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "x0PpbY4UKto",
-    "Ano": "300 a.C. - 1600",
-    "Regiao": "Global",
-    "Tema": "História da pirataria",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "O TÍTULO ENGANA e a bibliografia corrige. 'Ancient Piracy' não é pirataria mediterrânica antiga: das 10 entradas da bibliografia, sete são sobre os mares do Oriente — os wokou japoneses na China Ming (Elisonas, Higgins 1523-1549, So Kwan-wai), o comércio e a pirataria no Índico antigo e medieval (Hourani, Seland), a pirataria contra o império mogol (Reddy) e Omã (Wilkinson) — e só uma é mediterrânica (Gabbert, pirataria no início do período helenístico). É um panorama cross-era e pan-oceânico. Faixa do helenístico (séc. III a.C.) ao fim do período Ming. Região 'Global' pela regra da Lista B de subir um nível. TEMA-RAIZ NOVO 'História da pirataria' (revisar), no padrão dos temas transversais que o catálogo já tem ('História da Alimentação', 'Evolução da guerra'); os temas de pirataria existentes são de época fechada ('Época Dourada da Pirataria' 1650-1730, 'Piratas Berberes' 1500-1830) e não serviriam. Vale conferir os três juntos na parada. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "lFoEOvmAr6c",
-    "Ano": "1941",
-    "Mes": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Os bolsões de Viazma e Briansk fecharam entre 07 e 09/10/1941, aprisionando cerca de 670 mil soviéticos. Episódio publicado em 29/09/2025: aqui o evento nomeado decide o mês, e não a semana da convenção, que cairia em setembro. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "znLWYdSqr7o",
-    "Ano": "146 a.C.",
-    "Regiao": "Norte da África",
-    "Tema": "República Romana",
-    "Subtema": "Terceira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: a queda de Cartago em 146 a.C., fim da Terceira Guerra Púnica. Reaproveita o subtema que o catálogo já usa para 149-146 a.C. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "0D_nWO-cZTg",
-    "Ano": "800 a.C. - 338 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Grécia antiga",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência — a bibliografia é sobre instituições econômicas gregas e sobre o pan-helenismo (Perlman sobre o 'Filipo' de Isócrates). Pergunta transversal sobre a fragmentação em cidades-estado: faixa do período arcaico (séc. VIII a.C.) a Queroneia (338 a.C.), quando a unificação vem de fora. OBSERVAÇÃO: é o único vídeo do lote SEM o rótulo 'Member EXCLUSIVE' no título, embora esteja na playlist de membros — exatamente o caso que o `RE_EXCLUSIVO` não pegaria."
-  },
-  {
-    "video_id": "j7XgbnawAEo",
+    "video_id": "-2PVgPyVBR0",
     "Ano": "1941",
     "Mes": "9",
     "Regiao": "Leste Europeu",
@@ -241,15 +19,246 @@
     "Subtema": "Frente Oriental",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Semana de 22/09/1941 pela convenção de 84 anos do canal. A diretiva da Operação Tufão é de 06/09/1941, mas o título é interpretativo e o episódio antecede o ataque. Vídeo exclusivo de membro."
+    "notas": "Semana de 13/09/1941 pela convenção de 84 anos do canal. A diretiva da Operação Tufão é de 06/09/1941 e o ataque só começa em 30/09 — este episódio é a preparação, não o ataque, o que a ordem da série confirma (o #17 ainda é 'Gamble for Moscow'). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "Ba2S70uu90w",
-    "Ano": "409 a.C.",
+    "video_id": "vBL-RRqsvg8",
+    "Ano": "149 a.C. - 146 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Terceira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O cerco de Cartago durou de 149 a 146 a.C.; o título fixa o ano da queda e o episódio cobre o cerco inteiro, que é o que separa este do #3 ('Fall of Carthage', só 146). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "1wGEtERZuPM",
+    "Ano": "1260 - 1264",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem descrição. 'Reunification of the Mongol Empire' é ambíguo: li como a Guerra Civil Toluida, de 1260 à rendição de Ariq Böke em 1264, que deixa Kublai supremo — a leitura que cabe dentro do 'Império Mongol' do catálogo, que vai a 1400. A ALTERNATIVA é a reunificação dos mongóis por Dayan Khan (c. 1480-1517), expressão igualmente usada, e nesse caso a faixa está errada por dois séculos. Marcada chute. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "BBlrssLYrxc",
+    "Ano": "1945 - 1951",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Epílogo da série de 199 episódios, sem evento próprio: entra pela faixa do que um epílogo cobre, da rendição em 1945 ao Tratado de São Francisco em 1951, pela convenção de que conteúdo retrospectivo vai para a linha do tempo e não para Extra. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "qNJIYbEIHBY",
+    "Ano": "1217",
+    "Mes": "6 - 10",
+    "Regiao": "Península Ibérica",
+    "Tema": "Reconquista",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O cerco de Alcácer do Sal, por cruzados e portugueses, foi de junho a 18/10/1217. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "OF5GI4k9JQE",
+    "Ano": "1943",
+    "Mes": "10",
+    "Regiao": "Itália",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha da Itália (1943-1945)",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A travessia da Linha Volturno pelo 5º Exército foi em outubro de 1943. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "JkYwCpW8Y_M",
+    "Ano": "1945",
+    "Mes": "8 - 9",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Hirohito anunciou a rendição em 15/08/1945 e a assinatura a bordo do Missouri foi em 02/09/1945. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Ey-WiolBIUo",
+    "Ano": "149 a.C. - 146 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Terceira Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no próprio título: a Terceira Guerra Púnica, de 149 a 146 a.C. Episódio de abertura da série. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "5m8Y9KzlAHg",
+    "Ano": "1943",
+    "Mes": "9",
+    "Dias": "09",
+    "Regiao": "Itália",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha da Itália (1943-1945)",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Avalanche, o desembarque aliado em Salerno, foi em 09/09/1943 — o começo da campanha da Itália continental. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "ih11GUXqzC8",
+    "Ano": "1945",
+    "Mes": "8 - 9",
+    "Regiao": "China",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A vitória soviética no Extremo Oriente fecha a Operação Tempestade de Agosto, de 09/08 ao início de setembro de 1945. Região 'China' pela Manchúria, o teatro principal. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "U0uYOykVWQU",
+    "Ano": "202 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Segunda Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Zama, 202 a.C., a derrota final de Aníbal por Cipião. O catálogo já tem um vídeo público sobre a mesma batalha (lote 0) — não é duplicata de conteúdo, são dois vídeos distintos, mas vale saber. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Oz6bqV0y3o8",
+    "Ano": "1914 - 1918",
+    "Regiao": "França",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Francis Pegahmagabow, atirador ojíbua canadense, serviu na Frente Ocidental de 1914 a 1918 — o título recorta a guerra, não a vida inteira dele. Região 'França' pelo teatro onde serviu, não pelo Canadá de origem. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "z_62EhLW7bc",
+    "Ano": "1945",
+    "Mes": "8 - 9",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A invasão soviética do sul de Sacalina começou em 11/08/1945 e a das Curilas se estendeu até 01/09/1945, depois da rendição. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "q2iMlKtEMtY",
+    "Ano": "480 a.C.",
     "Regiao": "Itália",
     "Tema": "Guerras Greco-Púnicas na Sicília",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: a destruição de Selinunte por Aníbal Magão em 409 a.C., abertura da Segunda Guerra Siciliana. Vídeo exclusivo de membro."
+    "notas": "Data no título: Himera, 480 a.C., a vitória de Gelão de Siracusa sobre Cartago — abertura da série e da Primeira Guerra Siciliana. O catálogo já tem a linha pública de Himera no lote 38. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "QkoF5AU0oWk",
+    "Ano": "1943",
+    "Mes": "7",
+    "Dias": "25",
+    "Regiao": "Itália",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha da Itália (1943-1945)",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Mussolini foi destituído pelo Grande Conselho e preso em 25/07/1943, durante a campanha da Sicília. Entra no subtema 'Campanha da Itália (1943-1945)', que o catálogo já usa e cuja faixa cobre a Sicília — não criei subtema separado para a invasão da Sicília. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Yz9uFxUyzrY",
+    "Ano": "1945",
+    "Mes": "8",
+    "Dias": "09",
+    "Regiao": "China",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Tempestade de Agosto, a invasão soviética da Manchúria, começou em 09/08/1945 — no mesmo dia da bomba de Nagasaki. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "mccXjj45zLI",
+    "Ano": "203 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Segunda Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a batalha do rio Bagradas (Grandes Planícies), 203 a.C., segunda vitória de Cipião na África. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "dlPX8yt_IUY",
+    "Ano": "163 a.C. - 72",
+    "Regiao": "Turquia",
+    "Tema": "Reino de Comagena",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Reino de Comagena, no alto Eufrates, vai da independência em 163 a.C. à anexação por Vespasiano em 72 d.C. TEMA-RAIZ NOVO 'Reino de Comagena' (revisar): o catálogo não tinha nada, e a forma segue o padrão dos outros reinos helenísticos já na Lista C ('Reino de Urartu', 'Reino de Aksum'). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Qbghl1i6jCk",
+    "Ano": "1945",
+    "Mes": "8",
+    "Dias": "09",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O bombardeio atômico de Nagasaki foi em 09/08/1945. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "cQcx6nvPeHg",
+    "Ano": "1743",
+    "Mes": "6",
+    "Dias": "27",
+    "Regiao": "Alemanha",
+    "Tema": "Guerra de Sucessão Austríaca",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Dettingen, 27/06/1743, na Baviera — a última batalha em que um rei britânico comandou em pessoa (Jorge II). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "Tuie4ppb9z0",
+    "Ano": "1914",
+    "Mes": "10 - 11",
+    "Regiao": "China",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cerco de Tsingtao, de 31/10 a 07/11/1914, em que japoneses e britânicos tomam a concessão alemã na China. Sem subtema: o catálogo não tem um para o teatro do Extremo Oriente na Primeira Guerra. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "wsEv3Zha1po",
+    "Ano": "1945",
+    "Mes": "3 - 8",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O 'cerco do Japão' é o bloqueio naval e a campanha de bombardeio incendiário, de março de 1945 (Meetinghouse, em Tóquio) à rendição em agosto. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "IT5EDogHmuQ",
+    "Ano": "203 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Segunda Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Útica, 203 a.C. — o incêndio dos acampamentos cartaginês e númida por Cipião, que precede o Bagradas do #19. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "ylNzgpxHTrg",
+    "Ano": "1898 - 1912",
+    "Regiao": "Europa",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A corrida naval anglo-alemã vai da primeira Lei Naval de Tirpitz (1898) ao recuo alemão de 1912, depois da missão Haldane. Reaproveita o subtema 'Prelúdio', que o catálogo já usa para a Primeira Guerra. Vídeo exclusivo de membro."
   }
 ]
