@@ -196,16 +196,25 @@ linha antiga.
   só o `RE_EXCLUSIVO`; trailer, teaser, Short e live continuam fora.
 - **A biblioteca de membros é, em parte, ACESSO ANTECIPADO — e o duplicado foi
   aceito de propósito.** Provado em 28/11/2026: membro `Eastern Front #0.4 Rise
-  of Hitler` (13/03/2025) é o público `Prelude #4` (29/04/2025, lote 6), e o
-  mesmo vale para `#0.7`/`#7` e `#0.9`/`#9`; as 4 partes de `Fall of Sparta`
-  (jan-mar/2024) são o compilado público de 1h47 do lote 10. **O público sai com
-  o título reescrito** (`#0.2 Soviet Military in the 1920s` virou `Rise of the
-  Red Army`), então nem o dedup por `video_id` nem comparação de título detecta.
-  Um casamento por assunto a 85% achou zero pares. O humano decidiu **deixar
-  duplicado mesmo se estiver nos dois** — então não gaste tempo procurando a
-  gêmea pública; anote a suspeita em `notas` e siga. Onde comprovadamente não
-  duplica: `Pacific War` de membro é `#88`-`#199` e o catálogo público tem
-  `#0`-`#87`, zero em comum.
+  of Hitler` (13/03/2025) é o público `Prelude #4` (29/04/2025, lote 6); as 4
+  partes de `Fall of Sparta` (jan-mar/2024) são o compilado público de 1h47 do
+  lote 10. O humano decidiu **deixar duplicado mesmo se estiver nos dois** —
+  então não barre nada: anote a gêmea em `notas` e siga.
+  **A gêmea É parcialmente detectável, e o `conferir_duplicata.py` faz isso.**
+  Eu havia escrito aqui que o público reescreve o título e que portanto não dava
+  para ver — errado pela metade. Muitas vezes o público **mantém** o título do
+  episódio de membro e só acrescenta sufixo (`Eastern Front #5: Red Army on the
+  Run` → `Red Army on the Run - Operation Barbarossa Continues`, 19 dias) ou
+  **reordena** mantendo o miolo (`Peloponnesian War #3 - Battle of Pylos 425 BC`
+  → `Battle of Pylos 425 BC - Peloponnesian War #3 History 4K`, 159 dias). O que
+  falha é casar por similaridade da string inteira (85% achou zero); o que
+  funciona é **substring do miolo** — título sem rótulo e sem numeração de série.
+  Pegou ~10 pares reais em 453 vídeos, com intervalo de 19 a 556 dias. Continua
+  sem pegar os de título realmente reescrito (`#0.2 Soviet Military in the
+  1920s` → `Rise of the Red Army`). Miolo curto dá falso-positivo (`The War
+  Begins` casa com `Caesar's Civil War: The War Begins 49BC`), então confira cada
+  par. Onde comprovadamente não duplica: `Pacific War` de membro é `#88`-`#199`
+  e o catálogo público tem `#0`-`#87`, zero em comum.
 - **Série semana-a-semana do K&G: o canal publica cada episódio exatamente 84
   anos depois da semana que trata.** Conferido na série pública (Barbarossa
   publicado em 24/06/2025 para 22/06/1941) e no conteúdo (`Eastern Front #77 -
@@ -213,7 +222,14 @@ linha antiga.
   âncora de data decente nesses vídeos, porque eles **não têm tag nenhuma, não
   têm capítulo e a descrição vira "Previous episode:"** depois de limpar os
   links. Use a convenção para o `Mês` e deixe `alta` só quando o título nomear
-  um evento datável por fora.
+  um evento datável por fora. **Três limites, todos achados na prática:** quando
+  o título nomeia um evento, o evento decide o mês e não a semana da convenção
+  (o bombardeio de Sebastopol e os bolsões de Viazma-Briansk atravessam a virada
+  do mês); os primeiros episódios de uma série saem **adiantados** em relação ao
+  aniversário (o `Barbarossa Week 1` saiu em maio de 2025 para a semana de
+  22-28/06/1941, e aí a data vem do título); e **a convenção não vale para toda
+  série numerada** — a `Pacific War` chegou ao fim da guerra e comprimiu o
+  calendário, então os episódios #184-#199 saíram em 2025 tratando de 1945.
 - **Olhe uma amostra crua antes de classificar 25 linhas de um canal novo.** Os
   filtros que bastam para um canal podem deixar passar metade de outro.
 - **Conteúdo biográfico/conceitual sem evento datável vai para a linha do tempo**
@@ -331,6 +347,7 @@ e ninguém consegue ver quais linhas entraram em cada lote. Nunca editar o `.csv
 | `aplicar_merge.py` | aplica uma camada aprovada de `merge-temas-proposta.md` (JSON em `merges/`) | só com aprovação por escrito |
 | `conferir_travadas.py` | confere que só as linhas e células autorizadas mudaram | sempre que mexer em linha travada |
 | `conferir_regiao.py` | reparte a `REGIAO_POR_TEMA` em portadoras, redundantes e candidatas | ao mexer no modelo; depois de fundir temas |
+| `conferir_duplicata.py` | acha a gêmea pública de um vídeo de membro (substring do miolo do título) | ao catalogar acervo de membro |
 
 Nenhum deles escreve na planilha, menos o `gravar.py` e o `aplicar_merge.py`
 (este só com aprovação por escrito, e seguido do `conferir_travadas.py`). O
