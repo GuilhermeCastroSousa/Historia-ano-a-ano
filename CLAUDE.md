@@ -19,11 +19,23 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ## Estado: 21 canais, e um **em andamento**
 
-`verificar.py` passa com **5592 linhas e 18 `revisar`** (as do lote 250). O
-canal `Kings and Generals (Membros)` está **em andamento**: lote 250 gravado,
-**mais 17 lotes pela frente** (424 dos 449 catalogáveis ainda não coletados).
-A parada de revisão cai no lote 253. Os outros vinte canais estão encerrados;
-o K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
+`verificar.py` passa com **5867 linhas e 131 `revisar`**. O canal `Kings and
+Generals (Membros)` está **em andamento**: lotes **250-261 gravados, 300
+linhas**, com as paradas 250-253, 254-257 e 258-261 feitas (dossiês em
+`paradas/`). **Faltam 8 lotes** — 149 dos 449 catalogáveis. A próxima parada cai
+no lote 265.
+
+**Nada desse acervo está travado**: a trava, a incorporação dos **10 termos
+novos** ao `vocabulario-canonico.md` e a regeneração da Lista C esperam o
+`/aprovar`. Os termos: temas-raiz `Anarquia Inglesa`, `Guerra de Sucessão
+Austríaca`, `História da pirataria`, `Exploração Polar`, `Reino de Comagena`;
+subtemas `Conquista romana da Itália`, `Filipe II`, `Frente Siberiana`, `Frente
+do Cáucaso`, `Frente Norte`.
+
+A confiança subiu rodada a rodada — 41, 51 e 77 `alta` por 100 linhas — e o
+motivo é só qual série caiu em qual lote: as de batalha trazem data no título, as
+semana-a-semana não. Os outros vinte canais estão encerrados; o K&G público tem 4
+vídeos novos e 209 antigos pendentes (ver Ressalvas).
 
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
