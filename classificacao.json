@@ -1,253 +1,176 @@
 [
   {
-    "video_id": "GkfL9umffiE",
-    "Ano": "1707",
-    "Mes": "4",
-    "Dias": "25",
-    "Regiao": "Península Ibérica",
-    "Tema": "Guerra de Sucessão Espanhola",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Almansa, 25/04/1707 — a vitória bourbônica que recuperou Valência e Aragão. Região 'Península Ibérica' porque este é o teatro espanhol, não o flamengo das outras linhas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "K-d36I04_GY",
+    "video_id": "WrUVlt5HO6E",
     "Ano": "1944",
-    "Mes": "7",
-    "Dias": "21",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque em Guam foi em 21/07/1944. O #142, no lote 261, cobre a batalha até 10/08. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "1_4lQ8rN_50",
-    "Ano": "490 a.C.",
-    "Mes": "9",
-    "Regiao": "Grécia",
-    "Tema": "Guerras Médicas",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Batalha de Maratona foi em setembro de 490 a.C. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "oBWylfBIUYQ",
-    "Ano": "1944",
+    "Mes": "4 - 5",
     "Regiao": "Sudeste Asiático",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O clímax do teatro China-Birmânia-Índia é 1944: Imphal e Kohima, Myitkyina e a Ichi-Go, todos no mesmo ano. Faixa pelo ano, sem recorte de mês. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A marcha de Merrill's Marauders e dos chineses sobre Myitkyina é de abril e maio de 1944; o cerco começa em 17/05 (#131, lote 262). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "V610pFx1DZc",
-    "Ano": "218 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Segunda Guerra Púnica",
+    "video_id": "mPwv6axemoM",
+    "Ano": "1704",
+    "Mes": "8",
+    "Dias": "13",
+    "Regiao": "Europa Ocidental",
+    "Tema": "Guerra de Sucessão Espanhola",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A travessia dos Alpes por Aníbal foi no outono de 218 a.C. Região 'Itália' pelo destino da marcha e pela vertente alpina italiana — a rota atravessa Hispânia e Gália, mas o episódio é a entrada na Itália. Vídeo exclusivo de membro."
+    "notas": "Data no título: Blenheim, 13/08/1704. **DUPLICATA CONFIRMADA:** o público é 'Blenheim 1704: The Battle That Changed Europe' (`9fnmunLIwOU`, lote 2), publicado em 04/11/2025 — **556 dias** depois deste, o maior intervalo medido até agora. Copiei a região da linha pública ('Europa Ocidental'); mantive a faixa mais estreita, só 1704 com dia, porque a linha pública usa 1702-1704 para incluir a marcha ao Danúbio e este episódio é a batalha. Mantida por decisão do humano. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "eEwgUG9vdP8",
+    "video_id": "bqBArDMnoVo",
     "Ano": "1944",
-    "Mes": "7 - 8",
+    "Mes": "4",
+    "Dias": "22",
     "Regiao": "Melanésia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A batalha de Noemfoor, na Nova Guiné holandesa, foi de 02/07 a 31/08/1944. Vídeo exclusivo de membro."
+    "notas": "Os desembarques em Hollandia e Aitape, na Nova Guiné ocidental, foram em 22/04/1944. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "JN7Es3F0DMs",
-    "Ano": "1941",
+    "video_id": "rgbCe8HxE50",
+    "Ano": "1905",
     "Mes": "2 - 3",
-    "Regiao": "Norte da África",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Campanha do Norte da África",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data no título. O Afrika Korps foi formado em janeiro de 1941 e Rommel chegou a Trípoli em 12/02; a primeira ofensiva dele é de março. O episódio é a chegada, não uma batalha — daí 'média'. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "kaW2a9uauBo",
-    "Ano": "1944",
-    "Mes": "7",
-    "Dias": "09",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
+    "Regiao": "China",
+    "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Saipan foi declarada tomada em 09/07/1944 — a queda que derrubou o gabinete Tojo. Vídeo exclusivo de membro."
+    "notas": "A batalha de Mukden foi de 20/02 a 10/03/1905 — a maior batalha terrestre até então. Região 'China' pela Manchúria, igual às outras linhas do tema. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "IeT0H6Cp3FY",
-    "Ano": "219 a.C.",
-    "Regiao": "Península Ibérica",
-    "Tema": "República Romana",
-    "Subtema": "Segunda Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o cerco de Sagunto, 219 a.C. — o casus belli da Segunda Guerra Púnica. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "7Kd67tL52mg",
+    "video_id": "mPY_Qu3Jd0M",
     "Ano": "1944",
-    "Mes": "5 - 8",
+    "Mes": "4",
     "Regiao": "China",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A campanha de Changsha-Hengyang, segunda fase da Ichi-Go, foi de maio a agosto de 1944. Vídeo exclusivo de membro."
+    "notas": "A Operação Ichi-Go começou em 19/04/1944, com a fase de Henan. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "rLP-A-z1t9g",
-    "Ano": "1941",
-    "Mes": "1",
-    "Regiao": "Norte da África",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Campanha do Norte da África",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha de Bardia, na Líbia, foi de 03 a 05/01/1941 — a primeira ação da guerra planejada e conduzida por um comando australiano. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wqDKe6Zs64w",
-    "Ano": "1944",
-    "Mes": "6",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha do mar das Filipinas foi em 19-20/06/1944 — o 'Grande Tiro ao Peru das Marianas', que destruiu a aviação naval japonesa. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "BLWZsavD_fQ",
-    "Ano": "1940",
-    "Mes": "12",
-    "Regiao": "Egito",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Campanha do Norte da África",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha de Sidi Barrani, abertura da Operação Compass, foi de 09 a 11/12/1940. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "RFHIm0mqDT8",
-    "Ano": "1944",
-    "Mes": "6",
-    "Dias": "15",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque em Saipan foi em 15/06/1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "K1Buq9AsFKg",
-    "Ano": "221 a.C.",
-    "Regiao": "Península Ibérica",
-    "Tema": "República Romana",
-    "Subtema": "Segunda Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Aníbal assumiu o comando cartaginês na Hispânia em 221 a.C., depois do assassinato de Asdrúbal o Belo. Episódio '#0', o prelúdio da série. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "V6L6b9yoY0g",
-    "Ano": "1944",
-    "Mes": "6",
-    "Dias": "26",
-    "Regiao": "Sudeste Asiático",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Mogaung, na Birmânia, caiu para os Chindits em 26/06/1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "Z7yOJ2o0Mo0",
-    "Ano": "499 a.C.",
-    "Regiao": "Turquia",
-    "Tema": "Guerras Médicas",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Revolta Jônica começou em 499 a.C., com Aristágoras de Mileto. Região 'Turquia' porque a Jônia é na Anatólia — a ponte da v3 manda para Anatólia, que é onde a revolta se dá. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "9b5BlXmC4Xc",
-    "Ano": "1944",
-    "Mes": "5",
-    "Dias": "27",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O desembarque em Biak, na Nova Guiné holandesa, foi em 27/05/1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "_DsaWiFuPRo",
-    "Ano": "525 a.C. - 513 a.C.",
-    "Regiao": "Egito",
-    "Tema": "Império Aquemênida",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "**TEMA PELO ASSUNTO:** o canal empacota na série 'Persian Wars', mas as campanhas egípcia e cita são conquistas aquemênidas anteriores às guerras greco-pérsicas — foram para `Império Aquemênida`. Faixa das duas: a conquista do Egito por Cambises (525 a.C.) e a expedição cita de Dario (c. 513 a.C.). Região 'Egito' pela campanha mais documentada das duas, seguindo o padrão do catálogo de usar o TEATRO e não o Irã (como já faz em 'Conquista Persa do Egito' e 'Expedição de Ciláx'); a metade cita fica sem região própria, e é a fraqueza da linha. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "dsfWagQQOHo",
-    "Ano": "1944",
-    "Mes": "5 - 8",
-    "Regiao": "Sudeste Asiático",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O cerco de Myitkyina foi de 17/05 a 03/08/1944. O #143, no lote 261, é a queda — mesma operação, dois episódios. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "sXC0Zq-7Nls",
-    "Ano": "756 - 1002",
-    "Regiao": "Península Ibérica",
-    "Tema": "Reconquista",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. O episódio cobre o arco omíada de Al-Andalus: da fundação do emirado por Abderramão I em 756 à morte de Almançor em 1002, que precede o colapso do califado. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "QDUevG_d54E",
-    "Ano": "1944",
-    "Mes": "5 - 6",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha de Wakde, na Nova Guiné holandesa, foi de 18/05 a 21/06/1944. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "OkYvCvtXv6Y",
-    "Ano": "1905",
-    "Mes": "5",
-    "Dias": "27 - 28",
-    "Regiao": "Japão",
+    "video_id": "CBIv3kjZX_Q",
+    "Ano": "1904",
+    "Mes": "8 - 9",
+    "Regiao": "China",
     "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A batalha de Tsushima foi em 27-28/05/1905 — a destruição da Segunda Esquadra do Pacífico russa. Região 'Japão' pelo estreito de Tsushima; as outras linhas do tema usam 'China', que é o teatro manchu de Port Arthur e Mukden. Vídeo exclusivo de membro."
+    "notas": "A batalha de Liaoyang foi de 25/08 a 04/09/1904. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "oLOVWKh6BgI",
+    "video_id": "K-wJgZrhyIc",
+    "Ano": "1944",
+    "Mes": "3 - 7",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A 'defesa da Índia' é o conjunto Imphal-Kohima, de março a julho de 1944 — os #120 e #124 são as duas batalhas em separado. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "hbRSDzvBpKQ",
+    "Ano": "1940",
+    "Mes": "9",
+    "Regiao": "Egito",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha do Norte da África",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A invasão italiana do Egito começou em 13/09/1940 e parou em Sidi Barrani. **DUPLICATA CONFIRMADA:** o público é 'Why and How Italy's Invasion of Egypt Failed' (`lVfuNxpJkII`, lote 3), publicado em 01/03/2026 — **695 dias** depois deste, o maior intervalo medido. Região, tema e subtema copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "4Lpb-4RpiMs",
+    "Ano": "1944",
+    "Mes": "4 - 6",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A batalha de Kohima foi de 04/04 a 22/06/1944. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "nMXfqHcZtd0",
+    "Ano": "547 a.C. - 546 a.C.",
+    "Regiao": "Turquia",
+    "Tema": "Império Aquemênida",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "**TEMA PELO ASSUNTO:** o canal empacota na série 'Persian Wars', mas a conquista da Lídia por Ciro, em 547-546 a.C., é expansão aquemênida e antecede o conflito com os gregos — mesmo caso do #2 no lote 262. Região 'Turquia' pela Lídia, que a ponte manda para Anatólia. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "HS-nXIL4VQo",
+    "Ano": "1944",
+    "Mes": "3 - 4",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Desecrate One, contra Palau, foi em 30-31/03/1944, e as incursões sobre Hollandia seguiram em abril. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "SQSlPkpCo9E",
+    "Ano": "718 - 722",
+    "Regiao": "Península Ibérica",
+    "Tema": "Reconquista",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "**DUPLICATA CONFIRMADA:** o público é 'Covadonga 718: Birth of the Reconquista' (`UST3_tpob3w`, lote 2), publicado em 02/12/2025 — **620 dias** depois deste. Faixa 718-722 copiada da linha pública, que cobre as duas datações da batalha (o catálogo tem também uma linha do HistoryMarche com 722). Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "sjb1lNteVbY",
+    "Ano": "1944",
+    "Mes": "3",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Thursday, a segunda expedição dos Chindits, começou em 05/03/1944 com desembarques de planadores atrás das linhas japonesas. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "6AGVNMqaibU",
+    "Ano": "222 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Grécia antiga",
+    "Subtema": "Esparta",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "'The End' fecha a série: Selásia, 222 a.C., em que Antígono Dóson derrota Cleômenes III e acaba Esparta como potência. **DUPLICATA:** as quatro partes desta série são o compilado público 'Fall of Sparta' de 1h47 (`P3JTaPyY7Ok`, lote 10, 395-222 a.C.), publicado 167 dias depois desta parte. Tema e subtema copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "kZQ8-xemNuw",
+    "Ano": "1944",
+    "Mes": "3",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A contraofensiva japonesa em Bougainville foi em março de 1944 e fracassou contra o perímetro americano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "d57QoJnkpD0",
+    "Ano": "1701",
+    "Mes": "9",
+    "Dias": "01",
+    "Regiao": "Itália",
+    "Tema": "Guerra de Sucessão Espanhola",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Chiari, 01/09/1701, no teatro italiano — a primeira batalha da guerra, vitória de Eugênio de Saboia. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "3G9NC2W4DT0",
     "Ano": "1944",
     "Mes": "3 - 7",
     "Regiao": "Sudeste Asiático",
@@ -255,17 +178,91 @@
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Imphal foi de 08/03 a 03/07/1944 e Kohima de 04/04 a 22/06 — a maior derrota terrestre japonesa da guerra. Vídeo exclusivo de membro."
+    "notas": "A batalha de Imphal foi de 08/03 a 03/07/1944. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "8xu18WC5hHI",
-    "Ano": "1706",
-    "Mes": "5",
-    "Dias": "23",
-    "Regiao": "Europa Ocidental",
-    "Tema": "Guerra de Sucessão Espanhola",
+    "video_id": "0ch1YHfAKZk",
+    "Ano": "1904",
+    "Mes": "8",
+    "Dias": "10",
+    "Regiao": "China",
+    "Tema": "Guerra Russo-Japonesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Ramillies, 23/05/1706 — a vitória de Marlborough que entregou os Países Baixos espanhóis. O catálogo já tem a batalha pelo HistoryMarche (lote 149): canais diferentes sobre o mesmo combate, não é duplicata de acesso antecipado. Vídeo exclusivo de membro."
+    "notas": "A batalha do Mar Amarelo foi em 10/08/1904 — a tentativa da esquadra de Port Arthur de romper para Vladivostok. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "C-Mbs0JP8S4",
+    "Ano": "1944",
+    "Mes": "2 - 3",
+    "Regiao": "Melanésia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A invasão das ilhas do Almirantado começou em 29/02/1944 e isolou Rabaul. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "N6_k4WnGyXU",
+    "Ano": "1206 - 1368",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio temático sobre a cavalaria pesada mongol: entra pela faixa do império, da proclamação de Gêngis em 1206 à queda dos Yuan em 1368. Região 'Global', que é o que as 43 linhas de `Império Mongol` do catálogo já usam. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "bZgkoyx0rTE",
+    "Ano": "1944",
+    "Mes": "2",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A batalha de Eniwetok, nas Marshall, foi de 17 a 23/02/1944. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "jATAN7gb83w",
+    "Ano": "331 a.C. - 222 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Grécia antiga",
+    "Subtema": "Esparta",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'De Ágis a Cleômenes' vai da derrota de Ágis III em Megalópolis (331 a.C.) à reforma e à queda de Cleômenes III (222 a.C.), que é o #4. **DUPLICATA:** parte do compilado público 'Fall of Sparta' (lote 10). Tema e subtema copiados da linha pública. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "ZMfZ_bDQocE",
+    "Ano": "338 a.C. - 331 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Grécia antiga",
+    "Subtema": "Esparta",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A hegemonia macedônia sobre Esparta vai de Queroneia e da Liga de Corinto (338 a.C.), de que Esparta se recusou a participar, à guerra de Ágis III (331 a.C.), que é onde o #3 começa. **DUPLICATA:** parte do compilado público 'Fall of Sparta' (lote 10). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "MW898g6efXc",
+    "Ano": "1944",
+    "Mes": "2",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Hailstone, o ataque a Truk, foi em 17-18/02/1944 — o 'Pearl Harbor japonês'. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "jSsqPIaG0jg",
+    "Ano": "1944",
+    "Mes": "2",
+    "Dias": "04",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Kwajalein foi tomada em 04/02/1944. Vídeo exclusivo de membro."
   }
 ]
