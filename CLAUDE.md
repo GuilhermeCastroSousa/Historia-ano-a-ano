@@ -17,25 +17,29 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: 21 canais, e um **em andamento**
+## Estado: 21 canais, **todos encerrados**, e um `/aprovar` pendente
 
-`verificar.py` passa com **5867 linhas e 131 `revisar`**. O canal `Kings and
-Generals (Membros)` está **em andamento**: lotes **250-261 gravados, 300
-linhas**, com as paradas 250-253, 254-257 e 258-261 feitas (dossiês em
-`paradas/`). **Faltam 8 lotes** — 149 dos 449 catalogáveis. A próxima parada cai
-no lote 265.
+`verificar.py` passa com **6017 linhas e 170 `revisar`**. **Nenhum canal está
+`em andamento`** — a próxima sessão precisa adotar um canal novo ou reabrir um
+dos 21 antes de rodar `/lote` ou `/rodada`.
 
-**Nada desse acervo está travado**: a trava, a incorporação dos **10 termos
-novos** ao `vocabulario-canonico.md` e a regeneração da Lista C esperam o
-`/aprovar`. Os termos: temas-raiz `Anarquia Inglesa`, `Guerra de Sucessão
-Austríaca`, `História da pirataria`, `Exploração Polar`, `Reino de Comagena`;
+**AS 170 LINHAS EM `revisar` SÃO A PENDÊNCIA QUE IMPORTA.** São as 450 linhas do
+acervo de membros do K&G (lotes 250-267), onde o **`/aprovar` nunca rodou**. Só
+2 estão travadas, e são os dois `Extra`. Com o canal encerrado o loop de coleta
+para e a parada deixa de disparar — é exatamente assim que as 109 linhas órfãs
+do K&G público aconteceram. O `/aprovar` sobre os 18 lotes também incorpora os
+**12 termos novos** ao `vocabulario-canonico.md` e regenera a Lista C. Os termos:
+temas-raiz `Anarquia Inglesa`, `Guerra de Sucessão Austríaca`, `História da
+pirataria`, `Exploração Polar`, `Reino de Comagena`, `Indianização do Sudeste
+Asiático`, `Reino da Geórgia`, `Budismo na China`, `Mundo persianizado`;
 subtemas `Conquista romana da Itália`, `Filipe II`, `Frente Siberiana`, `Frente
-do Cáucaso`, `Frente Norte`.
+do Cáucaso`, `Frente Norte`, `Comunas italianas`, `Mahābhārata`.
 
-A confiança subiu rodada a rodada — 41, 51 e 77 `alta` por 100 linhas — e o
-motivo é só qual série caiu em qual lote: as de batalha trazem data no título, as
-semana-a-semana não. Os outros vinte canais estão encerrados; o K&G público tem 4
-vídeos novos e 209 antigos pendentes (ver Ressalvas).
+As cinco paradas do acervo estão em `paradas/parada-250-253.md` até
+`parada-266-267.md`. O relato completo do canal, com as armadilhas e as linhas
+em que o assunto pode estar errado, está no `canais.json` — 8 mil caracteres,
+leia antes de mexer nessas linhas. O K&G público tem 4 vídeos novos e 209
+antigos pendentes (ver Ressalvas).
 
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
@@ -59,7 +63,7 @@ vídeos novos e 209 antigos pendentes (ver Ressalvas).
 | Invicta | 172-183, 247 | `@invictahistory` |
 | History of Philosophy Without Any Gaps | 184-214, 248 | `@HistoryofPhilosophywithoutGaps` |
 | ESOTERICA | 215-230, 249 | `@TheEsotericaChannel` |
-| Kings and Generals (Membros) | 250- | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
+| Kings and Generals (Membros) | 250-267 | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
 
 Detalhe de cada canal — séries longas, buracos de lote, temas introduzidos,
 correções de aprovação, o relato da reabertura — em `canais.json`.

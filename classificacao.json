@@ -1,245 +1,240 @@
 [
   {
-    "video_id": "2urpm4NRzl4",
-    "Ano": "1943",
-    "Mes": "8",
-    "Dias": "15",
+    "video_id": "9S7C1fuR9wE",
+    "Ano": "425 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Pilos e Esfactéria, 425 a.C., onde espartanos se rendem pela primeira vez. **DUPLICATA CONFIRMADA:** o público é 'Battle of Pylos 425 BC - Peloponnesian War #3 History 4K' (`GhQufEEzYdA`, lote 17), publicado em 20/07/2023 — 161 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "wBh_cpe2-IY",
+    "Ano": "429 a.C. - 427 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O cerco de Plateias foi de 429 a 427 a.C., terminando com a execução dos defensores. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "bEPIPGg9UTQ",
+    "Ano": "432 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Guerra do Peloponeso",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Potideia, 432 a.C. — um dos incidentes que precipitam a guerra, e onde Sócrates lutou. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "QVSZzZ8ZmwQ",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Administrivia do canal: balanço de 2022, patrocinadores, planos e séries novas para 2023. Segundo e último `Extra` dos 425 vídeos do acervo de membros — o outro é o 'Meet the team' do lote 265. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "OypmmR5V9KE",
+    "Ano": "1611 - 1673",
+    "Regiao": "França",
+    "Tema": "Mosqueteiros do Rei",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Charles de Batz de Castelmore d'Artagnan viveu de cerca de 1611 à morte em Maastricht, em 1673. O catálogo já tem `Mosqueteiros do Rei` (França, 1600-1700), que é exatamente o lugar. Classifiquei o homem histórico, não o personagem: a pergunta do vídeo é o que há de real atrás da ficção. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "frbQr9L4TrA",
+    "Ano": "1882 - 1912",
+    "Regiao": "Norte da África",
+    "Tema": "Risorgimento",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A colonização italiana na África vai da compra de Assab e da ocupação da Eritreia (1882) à conquista da Líbia (1911-12) — o desdobramento imperial do Estado unificado, que é como a série o apresenta. Região 'Norte da África' pelo teatro líbio e eritreu. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "V0zC17YOAII",
+    "Ano": "1866",
+    "Mes": "6",
+    "Dias": "24",
+    "Regiao": "Itália",
+    "Tema": "Risorgimento",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Custoza, 24/06/1866 — derrota italiana que não impediu a anexação do Vêneto, ganha pela vitória prussiana em Königgrätz. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "YpSKguGlkYk",
+    "Ano": "1860",
+    "Mes": "10",
+    "Dias": "01",
+    "Regiao": "Itália",
+    "Tema": "Risorgimento",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o Volturno, 01/10/1860 — a última batalha de Garibaldi na campanha do Sul. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "btJ0VdZBOBk",
+    "Ano": "1859",
+    "Mes": "6",
+    "Dias": "24",
+    "Regiao": "Itália",
+    "Tema": "Risorgimento",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Solferino, 24/06/1859 — a carnificina que levou Henri Dunant a fundar a Cruz Vermelha. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "S81qbbMyYLI",
+    "Ano": "1849",
+    "Mes": "3",
+    "Dias": "23",
+    "Regiao": "Itália",
+    "Tema": "Risorgimento",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Novara, 23/03/1849 — a derrota piemontesa que encerra a primeira guerra de independência e faz Carlos Alberto abdicar. É onde a faixa de `Risorgimento` do catálogo termina. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "8dHZiZ3pre8",
+    "Ano": "1815 - 1848",
+    "Regiao": "Itália",
+    "Tema": "Risorgimento",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio '#0' de armação: do Congresso de Viena (1815), que restaura os estados italianos, às revoluções de 1848 que abrem a primeira guerra de independência. Coincide com a faixa que o catálogo usa em `Revoluções de 1848` para a Itália. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "HhyzF_ZdDlQ",
+    "Ano": "100 - 600",
+    "Regiao": "China",
+    "Tema": "Budismo na China",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A chegada do budismo à China vai das primeiras traduções no século I-II (An Shigao, Lokaksema) à consolidação sob as dinastias do Norte e do Sul, no século VI. TEMA-RAIZ NOVO 'Budismo na China' (revisar): o catálogo tem `Declínio do Budismo na Índia` e o budismo dentro de `Filosofia Indiana`, mas nada para a transmissão à China. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "ykXMp19e2Ac",
+    "Ano": "1941 - 1944",
     "Regiao": "Pacífico",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O desembarque em Kiska, nas Aleutas, foi em 15/08/1943 — e a ilha estava vazia: os japoneses a tinham evacuado em 28/07. Vídeo exclusivo de membro."
+    "notas": "**DUPLICATA CONFIRMADA:** o catálogo já tem a linha pública 'USS Hornet: The Legendary Aircraft Carrier' em `Segunda Guerra Mundial > Guerra do Pacífico`, Pacífico, 1941-1944 — faixa, tema, subtema e região copiados dela. Cobre os dois Hornets, do CV-8 (Doolittle, Midway, Santa Cruz) ao CV-12. Mantida por decisão do humano. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "HHBikM6UE9I",
-    "Ano": "1943",
-    "Mes": "7 - 8",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A ofensiva de Komiatum, na Nova Guiné, foi de julho a agosto de 1943, abrindo caminho para Salamaua. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wEbjgCecB_w",
-    "Ano": "1943",
-    "Mes": "8",
-    "Dias": "05",
-    "Regiao": "Melanésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O campo de aviação de Munda, em Nova Geórgia, caiu em 05/08/1943. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "L3f3xkyO7AY",
-    "Ano": "1943",
-    "Mes": "7",
-    "Dias": "26",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A 'batalha dos Pips' foi em 26/07/1943: a frota americana bombardeou ecos de radar falsos ao largo de Kiska, sem nenhum navio japonês presente. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "a3TXQw961cI",
-    "Ano": "241 a.C. - 237 a.C.",
-    "Regiao": "Norte da África",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Guerra dos Mercenários (ou Guerra Inexpiável), dos mercenários de Cartago contra a própria cidade, foi de 241 a 237 a.C. — o rescaldo imediato da Primeira Guerra Púnica. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "Ud8gk-HqxwY",
-    "Ano": "250 a.C. - 241 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O cerco de Lilibeu, na Sicília, durou de 250 a.C. ao fim da guerra em 241 — nunca foi tomada. Região 'Itália' pela Sicília, igual às outras linhas sicilianas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "UCnTP5SGvdQ",
-    "Ano": "255 a.C.",
-    "Regiao": "Norte da África",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o rio Bagradas (batalha de Túnis), 255 a.C., em que Xantipo e os elefantes destroem o exército de Régulo. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "DCIM5XCk-yo",
-    "Ano": "256 a.C.",
-    "Regiao": "Mediterrâneo",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: o cabo Ecnomo, 256 a.C. — possivelmente a maior batalha naval da Antiguidade em número de combatentes. Região 'Mediterrâneo' por ser ação de alto-mar. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "LrPqyGRWCZk",
-    "Ano": "260 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Mile, 260 a.C. — a primeira vitória naval romana, com o corvo de abordagem. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wCxkNk1tjNw",
-    "Ano": "264 a.C. - 261 a.C.",
-    "Regiao": "Itália",
-    "Tema": "República Romana",
-    "Subtema": "Primeira Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Messana (264 a.C.), o episódio dos mamertinos que abre a guerra, e o cerco de Agrigento (262-261 a.C.). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "JvFR8wzR0YM",
-    "Ano": "1864 - 1871",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A unificação alemã pelas três guerras de Bismarck: Dinamarca (1864), Áustria (1866) e França (1870-71), fechando com a proclamação do império em Versalhes, em 18/01/1871 — que é onde a faixa de `História da Prússia` do catálogo termina. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "cn8JNM4ROR8",
-    "Ano": "1815 - 1862",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A era do liberalismo e do nacionalismo na Prússia vai do Congresso de Viena (1815) à nomeação de Bismarck (1862), passando por 1848. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "WikVPqqy56k",
-    "Ano": "1792 - 1815",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Prússia nas guerras revolucionárias e napoleônicas: de Valmy (1792) a Jena-Auerstedt (1806), às reformas de Stein e Scharnhorst e a Waterloo (1815). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "XUw47x0I-0Y",
-    "Ano": "1756 - 1786",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O zênite de Frederico II: da Guerra dos Sete Anos (1756-63) à morte dele em 1786, com a primeira partição da Polônia pelo meio. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "xO5JhdwHqgk",
-    "Ano": "1740 - 1748",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A ascensão de Frederico II: da subida ao trono e da invasão da Silésia em 1740 à Paz de Aachen em 1748 — a Guerra de Sucessão Austríaca vista do lado prussiano, que o catálogo tem pelo outro lado em `Guerra de Sucessão Austríaca`. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "4ctQQSI2R4E",
-    "Ano": "1618 - 1660",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A independência prussiana da Polônia vai da união com Brandemburgo (1618) ao Tratado de Wehlau (1657) e à Paz de Oliva (1660), que acabam com a suserania polonesa. Coincide com o início da faixa de `História da Prússia` no catálogo. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "r48thWs_G5I",
-    "Ano": "1226 - 1525",
-    "Regiao": "Alemanha",
-    "Tema": "História da Prússia",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. 'De ordem cruzada a ducado' vai da Bula de Rimini (1226), que entrega a Prússia aos teutônicos, à secularização de 1525, que cria o Ducado da Prússia. Fica em `História da Prússia` e não em `Ordem Teutônica` (que o catálogo tem com 1190-1450) porque o assunto é a gênese da Prússia, não a cruzada báltica — e porque manter os sete episódios num tema só é o que serve a quem assiste a série em sequência. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "uS70cIBBKvs",
-    "Ano": "1184 - 1213",
-    "Regiao": "Cáucaso",
-    "Tema": "Reino da Geórgia",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O reinado da rainha Tamar, de 1184 a 1213, é a Era de Ouro georgiana. TEMA-RAIZ NOVO 'Reino da Geórgia' (revisar): o catálogo só tinha `Guerra Georgiano-Seljúcida` (Cáucaso, 1121), que é um evento e não o reino. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "gmrpaaFhBLg",
-    "Ano": "1000 a.C. - 400",
-    "Regiao": "Índia",
-    "Tema": "Historiografia",
-    "Subtema": "Mahābhārata",
-    "confianca": "chute",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Pergunta de historicidade, não narrativa: segue o padrão que o catálogo já usa em `Historiografia > Guerra de Troia` para 'Did the Trojan War Really Happen?'. Faixa do debate: da janela em que os estudiosos situam um possível conflito de Kurukshetra (c. séc. X a.C.) à forma final do texto (c. 400 d.C.). É palpite — as datações propostas vão de 3100 a.C. a 900 a.C. SUBTEMA NOVO 'Mahābhārata' sob Historiografia; note que `Filosofia Indiana` já tem 'Mahābhārata: Dharma e Ética', que é sobre a ética do poema e não sobre a historicidade dele. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "WrzG40kZ6d4",
-    "Ano": "405 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Egospótamos, 405 a.C. — Lisandro destrói a frota ateniense e decide a guerra. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "4WDcylFTwsQ",
-    "Ano": "406 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "As Arginusas, 406 a.C. — vitória ateniense seguida do julgamento e da execução dos próprios generais. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "D_4StGtBJ7c",
-    "Ano": "412 a.C. - 411 a.C.",
+    "video_id": "h9r_hmdOQZw",
+    "Ano": "1014",
     "Regiao": "Turquia",
-    "Tema": "Guerra do Peloponeso",
+    "Tema": "Império Bizantino",
+    "Subtema": "Basílio II",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A cegueira dos prisioneiros búlgaros é atribuída a Basílio II depois de Clidion, em julho de 1014 — e é essa atribuição que o vídeo questiona. Usei `Império Bizantino > Basílio II`, que o catálogo já tem com 14 linhas, em vez de `Historiografia`: aqui a pergunta é sobre um evento datado, não sobre a historicidade de uma tradição inteira (que é o caso de Troia e do Mahābhārata). Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "kaiaksUKOlQ",
+    "Ano": "1300 - 1700",
+    "Regiao": "Global",
+    "Tema": "Mundo persianizado",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O 'gambito persa' são os tratados de Esparta com Tissafernes, de 412-411 a.C., que trocam ouro persa pelas cidades gregas da Ásia. Região 'Turquia' porque a negociação e o teatro são na Jônia. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A persianização dos otomanos e dos mogóis — a língua, a corte, a poesia e a administração de modelo persa adotadas das duas pontas — vai da formação dos dois estados ao século XVII. TEMA-RAIZ NOVO 'Mundo persianizado' (revisar), na forma que a historiografia usa ('Persianate world'): o catálogo tem `Império Otomano` e `Império Mogol` em separado, e o assunto aqui é justamente o que atravessa os dois. Região 'Global' pela regra da Lista B de subir um nível, já que cobre Anatólia e Índia. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "Un1d4_J0ocQ",
-    "Ano": "415 a.C. - 413 a.C.",
+    "video_id": "mwko9iRWn84",
+    "Ano": "1206 - 1368",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio de desmistificação sobre os mongóis: entra pela faixa do império, 1206-1368. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "UgmWU55zDME",
+    "Ano": "1206 - 1368",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio sobre a administração do império mongol — o yam, o censo, a tolerância religiosa, os governos locais: faixa do império, 1206-1368. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "wOgWSVXaBW8",
+    "Ano": "320 - 550",
+    "Regiao": "Índia",
+    "Tema": "Civilização do Vale do Indo",
+    "Subtema": "Índia antiga",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O Império Gupta vai de Chandragupta I (c. 320) ao colapso diante dos hunas, por volta de 550. Usei `Civilização do Vale do Indo > Índia antiga`, que é onde a fusão de temas de 26/11/2026 pôs a antiguidade indiana e que o catálogo já tem com exatamente a faixa 320-550. RESSALVA DE VOCABULÁRIO: pôr os Gupta sob 'Civilização do Vale do Indo' é estranho — a civilização do Indo é de 3300-1300 a.C. Vale olhar na parada. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "iLWWXn0Tcng",
+    "Ano": "450 - 550",
+    "Regiao": "Inglaterra",
+    "Tema": "Lenda Arturiana",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "As raízes históricas de Lancelot entram pela faixa que o catálogo já usa em `Lenda Arturiana` (Inglaterra, 450-550), o período sub-romano em que a lenda situa Artur. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "BiY3sGS5ewU",
+    "Ano": "869 - 883",
+    "Regiao": "Oriente Médio",
+    "Tema": "Rebelião Zanje",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Rebelião Zanje contra o Califado Abássida foi de 869 a 883. Reaproveita o tema-raiz e a região que o catálogo já tem com exatamente essa faixa. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "dCKNbV1rEjo",
+    "Ano": "800 - 1500",
+    "Regiao": "Indonésia",
+    "Tema": "Indianização do Sudeste Asiático",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O subak balinês — a gestão da irrigação por redes de templos de água — é documentado em inscrições desde o século IX. Entra no tema-raiz criado no lote 265, porque o sistema é parte da herança hindu-balinesa, e não criei tema próprio para Bali. RESSALVA: o subak existe até hoje e é patrimônio da UNESCO, então a ponta final de 1500 é a janela do tema, não a da prática. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "bxfi_ZhBUi4",
+    "Ano": "1253 - 1255",
+    "Regiao": "Ásia Central",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A viagem de Guilherme de Rubruck à corte de Möngke em Caracórum foi de 1253 a 1255 — a descrição diz que ele precedeu Marco Polo. Região 'Ásia Central' pelo destino, e não o 'Global' das outras linhas de `Império Mongol`, porque este episódio tem rota e destino determinados. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "fxMOXpMMsLg",
+    "Ano": "500 a.C. - 300 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Grécia antiga",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O gineceu, a parte da casa grega reservada às mulheres, é documentado para a Atenas clássica — faixa dos séculos V e IV a.C. Ficou em `Grécia antiga` sem subtema, como as outras 14 linhas do tema, em vez de eu criar um subtema para um vídeo só. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "yxxP2dmF6PY",
+    "Ano": "1076 - 1122",
     "Regiao": "Itália",
-    "Tema": "Guerra do Peloponeso",
+    "Tema": "Querela das Investiduras",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A expedição ateniense à Sicília foi de 415 a 413 a.C. e terminou na destruição completa da força em Siracusa. Região 'Itália' pela Sicília. Vídeo exclusivo de membro."
+    "notas": "A Querela das Investiduras vai da excomunhão de Henrique IV por Gregório VII (1076) à Concordata de Worms (1122). O catálogo já tem o tema-raiz com a linha de Canossa (1077). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "BgEHihwkJfE",
-    "Ano": "418 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
+    "video_id": "s-NFxpOHyJQ",
+    "Ano": "1320 - 1394",
+    "Regiao": "Itália",
+    "Tema": "Condottieri",
+    "Subtema": "Companhias Livres",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Mantineia, 418 a.C. **DUPLICATA CONFIRMADA:** o público é 'Battle of Mantinea 418 BC - Peloponnesian War 4K' (`8YxcWZCs9JY`, lote 17), publicado em 03/08/2023 — 145 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "ibsTS3Oh21Y",
-    "Ano": "422 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Anfípolis, 422 a.C., onde Brásidas e Cléon morrem — o que abre a Paz de Nícias. **DUPLICATA CONFIRMADA:** o público é 'Battle of Amphipolis 422 BC - Peloponnesian War 4K History' (`zWIfw5kzpBE`, lote 17), publicado em 30/07/2023 — 156 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+    "notas": "John Hawkwood viveu de cerca de 1320 à morte em Florença, em 1394. Reaproveita `Condottieri > Companhias Livres`, que o catálogo já tem com 4 linhas, Itália, 1300-1400 — exatamente o mundo dele. Vídeo exclusivo de membro."
   }
 ]
