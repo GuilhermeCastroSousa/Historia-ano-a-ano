@@ -1,264 +1,270 @@
 [
   {
-    "video_id": "8-rigjnTSk8",
-    "Ano": "1917 - 1918",
+    "video_id": "6gSd-pc0WSE",
+    "Ano": "1929 - 1940",
     "Regiao": "Rússia",
-    "Tema": "Guerra Civil Russa",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O início da guerra civil vai da Revolução de Outubro (1917) à formação dos exércitos Branco e Vermelho e ao Terror Vermelho de 1918. Vídeo exclusivo de membro."
+    "notas": "**DUPLICATA, título reescrito:** mesmo slot do público 'Stalin's Early Wars and Purges - Prelude #6' (13/05/2025, lote 5), do qual copiei a faixa. O pareamento é pela numeração (#0.6 ↔ #6), que está provada nos pares de título idêntico (#0.4, #0.7, #0.9); os assuntos são próximos mas não iguais, daí 'média'. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "WR_nge7lkns",
-    "Ano": "1941",
-    "Mes": "6",
-    "Dias": "22 - 28",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O título dá a semana: primeira semana da Barbarossa, 22 a 28/06/1941, no setor do Grupo de Exércitos Norte — o avanço pelos países bálticos e a batalha de tanques de Raseiniai. Data do título, não da convenção de 84 anos. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "3DbBT5Zs7aI",
+    "video_id": "XdMAYPyhQyU",
     "Ano": "1945",
-    "Mes": "5",
-    "Regiao": "Japão",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. O rompimento da linha Shuri em Okinawa é de meados a fim de maio de 1945, depois do fracasso do contra-ataque japonês. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "4BfUrnG2q3Y",
-    "Ano": "1333 - 1462",
-    "Regiao": "Península Ibérica",
-    "Tema": "Reconquista",
-    "confianca": "chute",
-    "status": "revisar",
-    "notas": "Sem data na evidência e o título não ajuda ('Moar Sieges of Gibraltar' — 'mais cercos', logo é continuação de um episódio anterior). Os cercos de Gibraltar vão de 1309 a 1462; esta faixa cobre do terceiro (1333) ao oitavo, que é o definitivo castelhano. **A posição na série contradiz o assunto**: o #11 é Lisboa 1147 e o #12 é Alcácer do Sal 1217, logo o #10 deveria ser anterior a 1147 — mas os cercos de Gibraltar são todos dos séculos XIV e XV. Deixei o assunto decidir, não a numeração. Marcada chute. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "znphaSIX7GU",
-    "Ano": "1941",
-    "Mes": "6",
-    "Dias": "22",
-    "Regiao": "Leste Europeu",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Frente Oriental",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Barbarossa começou em 22/06/1941 — o episódio é o primeiro dia. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "TERWIKK5xRI",
-    "Ano": "1945",
-    "Mes": "5",
-    "Dias": "16",
+    "Mes": "3 - 8",
     "Regiao": "Sudeste Asiático",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A batalha do estreito de Malaca, em que destróieres britânicos afundaram o cruzador Haguro, foi em 16/05/1945 — a última ação de superfície da guerra. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "H7r2uLIve78",
-    "Ano": "1741",
-    "Mes": "10 - 11",
-    "Regiao": "Áustria",
-    "Tema": "Guerra de Sucessão Austríaca",
     "confianca": "média",
     "status": "revisar",
-    "notas": "O título dá o ano mas não o mês. A ação em St. Pölten é do avanço franco-bávaro sobre Viena, no outono de 1741, antes de Carlos Alberto desviar para a Boêmia. Não confirmei o dia por fora, daí 'média'. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A ofensiva das Visayas, nas Filipinas centrais, vai de março de 1945 à rendição japonesa. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "W6-TB17vLEc",
-    "Ano": "1918 - 1941",
-    "Regiao": "Alemanha",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Prelúdio",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio conceitual sobre a doutrina da guerra de movimento: entra pela faixa ampla do conceito, da derrota de 1918 e da reforma de Seeckt à Barbarossa. Não há prelúdio público #10 em diante, então este não tem gêmea. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "tJ2iwvdZSUM",
-    "Ano": "1945",
-    "Mes": "5",
-    "Regiao": "Japão",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O segundo contra-ataque japonês em Okinawa foi de 03 a 05/05/1945, e fracassou com perdas pesadas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "7eZMonbUPak",
-    "Ano": "1940 - 1941",
-    "Regiao": "Alemanha",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Prelúdio",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A situação estratégica alemã na véspera da Barbarossa: da vitória no oeste em 1940 à diretiva de dezembro de 1940 e ao adiamento pelos Bálcãs, em 1941. Sem gêmea pública — os prelúdios públicos param no #9. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "zhwstiayxig",
-    "Ano": "1945",
-    "Mes": "5",
-    "Dias": "01",
-    "Regiao": "Indonésia",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A campanha de Bornéu começou com o desembarque australiano em Tarakan, em 01/05/1945. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "BsyMohDV758",
-    "Ano": "206 a.C.",
+    "video_id": "VyMGC_UwihQ",
+    "Ano": "210 a.C.",
     "Regiao": "Península Ibérica",
     "Tema": "República Romana",
     "Subtema": "Segunda Guerra Púnica",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Ilipa, 206 a.C., a vitória de Cipião que expulsa Cartago da Hispânia. Vídeo exclusivo de membro."
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'Scipio Begins' é a chegada de Cipião à Hispânia como procônsul, em 210 a.C., depois da morte do pai e do tio. O #16, no lote 258, é Ilipa (206). Vídeo exclusivo de membro."
   },
   {
-    "video_id": "ubmPLBC96TE",
-    "Ano": "1940 - 1941",
+    "video_id": "y4cZ6Mlr9HA",
+    "Ano": "1928 - 1938",
     "Regiao": "Rússia",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Prelúdio",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. A situação estratégica soviética na véspera da Barbarossa: da reforma pós-Finlândia de 1940 ao desdobramento incompleto de junho de 1941. Sem gêmea pública. Vídeo exclusivo de membro."
+    "notas": "**DUPLICATA, título reescrito:** mesmo slot do público 'Stalin and the New Soviet Military - Prelude #5' (06/05/2025, lote 5), do qual copiei a faixa — que começa em 1928, no primeiro plano quinquenal, o que casa com a industrialização do título daqui. Pareamento pela numeração; 'média' porque os títulos descrevem lados diferentes do mesmo processo. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "q12RPgYlh5I",
+    "video_id": "QBF21KBk56M",
+    "Ano": "794 - 1600",
+    "Regiao": "Japão",
+    "Tema": "Vida urbana",
+    "Subtema": "Quioto",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Espelha a linha pública que o catálogo já tem — 'Tour of Medieval Kyoto', em 'Vida urbana > Quioto', Japão, 794-1600, da fundação de Heian-kyō ao fim do período Sengoku. O próprio título diz 'Member Exclusive **Version**', ou seja o canal admite que existe a versão pública: **duplicata declarada**. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "sWBwmWszzBo",
     "Ano": "1945",
-    "Mes": "3 - 4",
+    "Mes": "3",
+    "Dias": "26",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A resistência organizada em Iwo Jima terminou em 26/03/1945. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "mJwfmf402Ac",
+    "Ano": "1309 - 1333",
+    "Regiao": "Península Ibérica",
+    "Tema": "Reconquista",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Primeiro episódio sobre Gibraltar: do cerco castelhano de 1309, que tomou a praça, ao de 1333, que a perdeu para os merínidas. O #10 ('Moar Sieges of Gibraltar', lote 258) é a continuação, com os cercos posteriores. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "qh86a1a6O3c",
+    "Ano": "1929 - 1939",
+    "Regiao": "Alemanha",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "**DUPLICATA CONFIRMADA, título idêntico:** o público é 'Rise of Hitler - Eastern Front Week-by-Week Prelude #4' (29/04/2025, lote 6), publicado 48 dias depois deste. Faixa copiada da linha pública. É um dos três pares de título idêntico que provam o alinhamento #0.N ↔ #N de toda a série de prelúdios. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "4ZZAhWqrI30",
+    "Ano": "1945",
+    "Mes": "3",
+    "Dias": "20",
     "Regiao": "Sudeste Asiático",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A invasão de Mindanao começou em Zamboanga em 10/03/1945, com os desembarques principais em 17/04. O #185, no lote 257, é a libertação — a fase seguinte. Vídeo exclusivo de membro."
+    "notas": "Mandalay, na Birmânia, caiu para o 14º Exército britânico em 20/03/1945. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "B_iyb4jcJU4",
-    "Ano": "477 a.C. - 449 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerras Médicas",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. As campanhas da Liga de Delos contra a Pérsia vão da fundação em 478-477 a.C. à Paz de Cálias, em 449 a.C., passando pelo Eurimedonte. Reaproveita 'Guerras Médicas', que o catálogo já tem com 21 linhas. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "lvQYuRzoh2w",
-    "Ano": "1939 - 1940",
-    "Regiao": "Europa",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Prelúdio",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "**DUPLICATA CONFIRMADA:** a versão pública é 'The War Begins - Eastern Front Week-by-Week Prelude #9' (`iOAdXktASco` na linha do lote 6), publicada em 03/06/2025 — 48 dias depois desta. Faixa alinhada com a da linha pública, 1939-1940. Aqui o público manteve o título. Mantida por decisão do humano de aceitar duplicata. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "HKjry80UZ2E",
-    "Ano": "1945",
-    "Mes": "4",
-    "Regiao": "Japão",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O primeiro contra-ataque japonês em Okinawa foi de 12 a 14/04/1945. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "ZcXGW0Yomis",
-    "Ano": "479 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerras Médicas",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Batalha de Plateias, que encerra a invasão de Xerxes, é de 479 a.C. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "OvioUxw3OIs",
-    "Ano": "1938 - 1939",
-    "Regiao": "Europa",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Prelúdio",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "**DUPLICATA CONFIRMADA, do tipo com título REESCRITO:** a versão pública é 'Why Stalin Turned to Hitler - Eastern Front Week-by-Week Prelude #8', publicada em 27/05/2025 — 47 dias depois desta, com outro título para o mesmo slot da série. É o caso que o `conferir_duplicata.py` NÃO pega, porque nenhuma palavra do miolo sobrevive. Faixa alinhada com a da linha pública, 1938-1939. Mantida por decisão do humano. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "LCcAFbsExWs",
-    "Ano": "1945",
-    "Mes": "4",
-    "Dias": "07",
-    "Regiao": "Japão",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Operação Ten-Go, a saída final do encouraçado Yamato, acabou com ele afundado em 07/04/1945. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "iKHJAAjwQhE",
-    "Ano": "207 a.C.",
+    "video_id": "d1aJw0CBHIs",
+    "Ano": "211 a.C.",
     "Regiao": "Itália",
     "Tema": "República Romana",
     "Subtema": "Segunda Guerra Púnica",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: o Metauro, 207 a.C., em que Asdrúbal é derrotado e morto antes de juntar-se a Aníbal. Vídeo exclusivo de membro."
+    "notas": "'Hannibal ad portas': a marcha de Aníbal sobre Roma, em 211 a.C., tentando aliviar o cerco romano a Cápua. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "0xEXO6oPjp0",
-    "Ano": "1936 - 1939",
-    "Regiao": "Península Ibérica",
-    "Tema": "Guerra Civil Espanhola",
-    "Subtema": "Prelúdio da Segunda Guerra",
+    "video_id": "C1GPi8Rq0sg",
+    "Ano": "1918 - 1933",
+    "Regiao": "Alemanha",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
     "confianca": "alta",
     "status": "ok",
-    "notas": "**DUPLICATA CONFIRMADA:** a versão pública é 'Spanish Civil War - Eastern Front Week-by-Week Prelude #7' (lote 5), publicada em 20/05/2025 — 48 dias depois desta. Classifiquei igual à linha pública, inclusive o tema: ela foi corrigida em 26/11/2026 de 'Segunda Guerra Mundial > Guerra Civil Espanhola' para 'Guerra Civil Espanhola > Prelúdio da Segunda Guerra', pela regra de que o assunto decide o tema e não a embalagem do canal. Mantida por decisão do humano de aceitar duplicata. Vídeo exclusivo de membro."
+    "notas": "**DUPLICATA, título reescrito:** o público é 'Weimar Secretly Rebuilds the German Army - Prelude #3' (22/04/2025, lote 6) — mesmo assunto, outro título. Faixa e região copiadas da linha pública. Pareamento pela numeração, confirmado pelo assunto. Mantida por decisão do humano. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "XQkiKBT_YUE",
+    "video_id": "veYRkMYrTfo",
     "Ano": "1945",
-    "Mes": "4",
-    "Dias": "01",
+    "Mes": "3",
+    "Dias": "09 - 10",
     "Regiao": "Japão",
     "Tema": "Segunda Guerra Mundial",
     "Subtema": "Guerra do Pacífico",
     "confianca": "alta",
     "status": "ok",
-    "notas": "O desembarque em Okinawa (Operação Iceberg) foi em 01/04/1945. Vídeo exclusivo de membro."
+    "notas": "A Operação Meetinghouse, o bombardeio incendiário de Tóquio, foi na noite de 09-10/03/1945 — o ataque aéreo mais destrutivo da história. Vídeo exclusivo de membro."
   },
   {
-    "video_id": "JuqPJfCgwNM",
-    "Ano": "1713 - 1740",
-    "Regiao": "Europa",
-    "Tema": "Guerra de Sucessão Austríaca",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio de armação da série: da Sanção Pragmática de 1713, que tentou garantir a herança de Maria Teresa, à morte de Carlos VI em outubro de 1740, que abre a guerra. Região 'Europa' porque o assunto é a diplomacia entre várias potências. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "YolCyL7lgDY",
-    "Ano": "1741",
-    "Mes": "4",
-    "Dias": "10",
-    "Regiao": "Leste Europeu",
-    "Tema": "Guerra de Sucessão Austríaca",
+    "video_id": "5lrN5io9lMQ",
+    "Ano": "480 a.C.",
+    "Mes": "9",
+    "Regiao": "Grécia",
+    "Tema": "Guerras Médicas",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Mollwitz, 10/04/1741, na Silésia — a primeira batalha de Frederico II. Região 'Leste Europeu' pela Silésia, mesmo critério de Hohenfriedberg. Vídeo exclusivo de membro."
+    "notas": "A Batalha de Salamina foi em setembro de 480 a.C. Reaproveita 'Guerras Médicas', que o catálogo já tem com 21 linhas. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "_SjH4vK0NII",
+    "Ano": "1918 - 1933",
+    "Regiao": "Rússia",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "**DUPLICATA, título reescrito — e é o exemplo que eu vinha citando:** o público é 'Rise of the Red Army - Eastern Front Week-by-Week Prelude #2' (15/04/2025, lote 6). 'Soviet Military in the 1920s' virou 'Rise of the Red Army', e nenhuma palavra do miolo sobrevive, por isso o `conferir_duplicata.py` não pega este par. Faixa e região copiadas da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "dBDxC-G9Rj0",
+    "Ano": "1945",
+    "Mes": "3",
+    "Dias": "03",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Manila foi declarada tomada em 03/03/1945, depois de um mês de combate urbano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "PDr8qSZPlcE",
+    "Ano": "1340",
+    "Mes": "10",
+    "Dias": "30",
+    "Regiao": "Península Ibérica",
+    "Tema": "Reconquista",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a batalha do Salado, perto de Tarifa, em 30/10/1340 — a derrota merínida que encerra as invasões norte-africanas da Península. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "1TGyYz0MU-A",
+    "Ano": "1917 - 1921",
+    "Regiao": "Rússia",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "**DUPLICATA, título reescrito:** o público é 'What Happened After the Great War? - Eastern Front Week-by-Week Prelude #1' (08/04/2025, lote 6). Copiei dele faixa, região **e tema** — note que a linha pública ficou em `Primeira Guerra Mundial > Prelúdio`, e não na Segunda, porque o assunto é o rescaldo de 1917-1921. Mantida por decisão do humano. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "MvRd2uSmVV8",
+    "Ano": "1945",
+    "Mes": "2",
+    "Dias": "19",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O desembarque em Iwo Jima foi em 19/02/1945. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "f40QqX95GMQ",
+    "Ano": "1943",
+    "Mes": "5",
+    "Dias": "13",
+    "Regiao": "Norte da África",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha do Norte da África",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "As forças do Eixo na Tunísia se rendaram em 13/05/1943, encerrando a campanha do Norte da África. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "mTIbOL8EFCU",
+    "Ano": "1945",
+    "Mes": "2",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Bataan foi retomada no início de fevereiro de 1945 e Corregidor em 16/02, com o assalto aeroterrestre. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "q3Zj_zxZjF4",
+    "Ano": "1943",
+    "Mes": "2",
+    "Regiao": "Norte da África",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Campanha do Norte da África",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A 'última vitória de Rommel' é o passo de Kasserine, de 19 a 25/02/1943, contra os americanos na Tunísia. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "VfgXTnuuIZY",
+    "Ano": "212 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Segunda Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a tomada de Tarento por Aníbal, em 212 a.C. — a cidadela, porém, ficou romana. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "-2xayIKrnm4",
+    "Ano": "1945",
+    "Mes": "2 - 3",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A batalha de Manila foi de 03/02 a 03/03/1945. O #171 é a queda, o fecho desta mesma batalha. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "5hgipO45C_8",
+    "Ano": "1945",
+    "Mes": "1",
+    "Dias": "29",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O 11º Corpo americano desembarcou perto de San Antonio, em Zambales, em 29/01/1945, para cortar a península de Bataan. Vídeo exclusivo de membro."
+  },
+  {
+    "video_id": "QBVsbKMdbkU",
+    "Ano": "214 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Segunda Guerra Púnica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Benevento, 214 a.C., em que Graco derrota Hanão — uma das vitórias romanas que isolam Aníbal no sul. Vídeo exclusivo de membro."
   }
 ]
