@@ -983,6 +983,67 @@ antigo no subtema seria ruído, e o problema só aparece quando o rename alarga 
 tema. **O que fica é a conferência:** depois de qualquer fusão ou renomeação,
 rode o `conferir_regiao.py` e leia o balde "SEM LINHA".
 
+**Quando o vídeo de membro tem gêmea pública já catalogada, espelhe a linha —
+não reclassifique do zero.** Achado em 03/12/2026, nos 18 lotes do acervo de
+membro do Kings and Generals. Parte desse acervo é **acesso antecipado**: o
+mesmo conteúdo sai público semanas ou até **695 dias** depois, com outro
+`video_id`. Quando a gêmea já está no catálogo, ela traz faixa, região e tema já
+vetados por um ciclo anterior. Copiar isso corrigiu **seis** escolhas minhas:
+
+- o prelúdio `#0.1` do Eastern Front ia para `Segunda Guerra Mundial` e a linha
+  pública o tem em **`Primeira Guerra Mundial > Prelúdio`**, porque o assunto é
+  o rescaldo de 1917-1921;
+- Malplaquet e Denain iam para `Países Baixos` e o tema inteiro usa **`Europa
+  Ocidental`** para as batalhas flamengas — eu teria partido o mesmo teatro em
+  duas regiões;
+- Blenheim ia para `Alemanha`, pela Baviera, e o tema usa `Europa Ocidental`;
+- o Covadonga ganhou a faixa **718-722**, que cobre as duas datações que o
+  catálogo carrega, e que eu teria fechado em uma;
+- o prelúdio `#0.7` herdou o tema que a revisão de 26/11/2026 havia corrigido
+  para `Guerra Civil Espanhola > Prelúdio da Segunda Guerra` — **classificar do
+  zero teria reintroduzido a colisão que aquela correção desfez.**
+
+A exceção, e é deliberada: divergir quando a linha nova é **mais precisa**. No
+Blenheim mantive só 1704 com dia, porque a faixa pública (1702-1704) inclui a
+marcha ao Danúbio e o episódio de membro é a batalha. Divergência anotada na
+linha, não silenciosa.
+
+Lição geral: **a linha antiga é evidência sobre o vocabulário, não só sobre o
+dado.** Antes de classificar algo que o catálogo já tocou, leia o que ele
+decidiu.
+
+**Procure antes de criar: 450 linhas couberam em 13 termos novos.** Mesmo ciclo.
+O acervo de membro trouxe séries inteiras que pareciam pedir tema-raiz novo, e
+quase todas já tinham casa:
+
+| ia criar | já existia |
+|---|---|
+| `Sulla` (4 episódios) | subtema **`Sula`**, grafia portuguesa, sob `República Romana` |
+| `Cruzada Albigense` (5 episódios) | `Cruzadas > Cruzada Albigense` |
+| `Anabasis` (3 episódios) | `Anábase dos Dez Mil` |
+| d'Artagnan | `Mosqueteiros do Rei` |
+| John Hawkwood | `Condottieri > Companhias Livres` |
+| Lancelot | `Lenda Arturiana` |
+| Rebelião Zanje, Querela das Investiduras | temas-raiz que já estavam lá |
+
+O `Sula` é o caso que ensina: eu buscava "Sulla" e o catálogo grafava em
+português. **Busque a forma portuguesa, a inglesa e o nome do evento** — e na
+Lista C inteira, não no ciclo em andamento. E quando achar, repare se o catálogo
+já faz uma distinção fina: ele separa a trajetória do homem (`Sula`) da guerra
+civil dele (`Crise da República tardia`, onde estão Porta Colina e Faventia), e
+eu respeitei isso em vez de juntar os quatro episódios num lugar só.
+
+**A embalagem da série não é evidência sobre o assunto, e nesse acervo isso
+aconteceu em cinco séries.** A regra "o assunto decide o tema" já estava escrita
+(dos lotes 234-235). O que o ciclo de 03/12/2026 mostra é a escala: canais
+grandes empacotam em séries por conveniência de produção, e o número do episódio
+não garante nada sobre o tema. Os três primeiros episódios de uma série chamada
+`Russian Civil War` eram a Revolução de 1905, a participação russa na Primeira
+Guerra e as revoluções de 1917 — **nenhum é a guerra civil**. `Persian Wars #1` e
+`#2` eram conquistas aquemênidas anteriores ao conflito grego. `War of Austrian
+Succession #9` era Culloden, levante jacobita. **Leia o assunto de cada episódio,
+não o nome da série.**
+
 **A checagem "só essas linhas, só essas células" agora é um script:
 `conferir_travadas.py`.** Recebe o backup de antes da edição e um arquivo com
 um `video_id` por linha — o conjunto autorizado — e compara a planilha nova

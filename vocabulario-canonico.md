@@ -351,9 +351,13 @@ só a vontade de simetria. Ver a armadilha "padrão de aspecto" no
 
 ---
 
-## Lista C — Tema e Subtema (482 temas-raiz)
+## Lista C — Tema e Subtema (492 temas-raiz)
 
-Regenerada em 27/11/2026, sem mudança de contagem de tema-raiz: a correção de região daquele dia mexeu em um tema só (`6NxqOlQm7Mw` saiu de `Historiografia > Early Rome` para `Roma antiga > Roma arcaica`, pela regra "o assunto decide o tema") e preencheu dois subtemas vazios com `Línguas indo-europeias`. **482 temas-raiz, 1104 subtemas.**
+Regenerada em 03/12/2026, no `/aprovar` dos lotes 250-267 (acervo de membro do Kings and Generals, 450 linhas): **482 → 492 temas-raiz**, 1104 → **1112 subtemas**. Treze termos novos para 450 linhas — o catálogo de 5567 linhas já cobria quase tudo, e isso é a lição operacional do ciclo. **Temas-raiz:** `Anarquia Inglesa` (com qualificador de propósito, para não colidir com o subtema `Justiniano II e a Anarquia`), `Guerra de Sucessão Austríaca` (grafia `de Sucessão` para bater com a Espanhola), `História da pirataria` (transversal, no padrão de `História da Alimentação`), `Exploração Polar`, `Reino de Comagena`, `Indianização do Sudeste Asiático`, `Reino da Geórgia`, `Budismo na China`, `Mundo persianizado`, `Colonialismo italiano` (criado no próprio `/aprovar`, ao corrigir a linha `frbQr9L4TrA`, que estava em `Risorgimento` com faixa 1882-1912 — o Risorgimento acaba em 1871). **Subtemas:** `Conquista romana da Itália` (República Romana), `Filipe II` (Macedônia Antiga — subtema e não tema-raiz, para não criar por simetria com `Alexandre, o Grande`), `Frente Siberiana`, `Frente do Cáucaso` e `Frente Norte` (Guerra Civil Russa, no padrão de `Frente Ucraniana` que o tema já usava), `Comunas italianas` (Vida urbana — evitando o nome `Comuna` sozinho, que colidiria com `Comuna de Paris`), `Mahābhārata` (Historiografia, no padrão de `Guerra de Troia` para pergunta de historicidade).
+
+**Termos que o ciclo evitou criar, e é o que mais vale saber:** a série `Sulla` de quatro episódios ia virar tema-raiz e o catálogo já tinha o subtema `Sula`, com a grafia portuguesa, sob `República Romana`; a `Albigensian Crusade` de cinco episódios já tinha `Cruzadas > Cruzada Albigense`; a `Anabasis` de Xenofonte já tinha `Anábase dos Dez Mil`; o d'Artagnan já tinha `Mosqueteiros do Rei`; o John Hawkwood já tinha `Condottieri > Companhias Livres`; o Lancelot já tinha `Lenda Arturiana`; a Rebelião Zanje e a Querela das Investiduras já eram temas-raiz. **Procure antes de criar.**
+
+A regeneração anterior foi em 27/11/2026, sem mudança de contagem de tema-raiz: a correção de região daquele dia mexeu em um tema só (`6NxqOlQm7Mw` saiu de `Historiografia > Early Rome` para `Roma antiga > Roma arcaica`, pela regra "o assunto decide o tema") e preencheu dois subtemas vazios com `Línguas indo-europeias`. **482 temas-raiz, 1104 subtemas.**
 
 A regeneração anterior foi em 26/11/2026, depois da aplicação das camadas **A1**, **R**, **A3** e de metade da **A2** da proposta de fusão de temas (`merge-temas-proposta.md`), mais a criação do tema-raiz **`Roma antiga`**: **525 → 482 temas-raiz**, 321 linhas afetadas em três passadas, nenhuma linha criada ou removida. O tema passou a bater com a planilha que o humano ordenou à mão em **254/290 (88%)**, contra 146/290 (50%) antes, e os trechos contíguos (região + tema) na v3 caíram de 2657 para 2607.
 
@@ -369,27 +373,27 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 
 | n | Tema | Subtemas |
 |---|---|---|
-| 396 | Império Bizantino | Justiniano e Teodora (34) · Dinastia Comnena (22) · Dinastia Paleóloga (20) · Crise do Século XI (18) · Basílio II (14) · Focas e Tzimisces (14) · Dinastia Isáurica (10) · Filosofia Bizantina (Era Comnena) (9) · Heráclio (8) · O Império em 1025 (8) · O Império em 900 (8) · O Império em 500 (7) · Dinastia Amória (6) · Império de Niceia (6) · Nicéforo I e a Crise Sucessória (6) · Romanos I Lekapeno (6) · Ascensão Macedônia (5) · Dinastia Angelo (5) · Filosofia Bizantina Tardia (5) · O Império em 800 (5) · Sucessores de Justiniano (5) · Constans II e Constantino IV (4) · Justiniano II e a Anarquia (4) · Anastásio I (3) · Michael Psellos (3) · O Império em 600 (3) · O Império em 700 (3) · Perda da Anatólia (3) · Armas Incendiárias Bizantinas (2) · Bizâncio e o Islã (2) · Filosofia Bizantina (Era do Iconoclasmo) (2) · João Damasceno (2) · Panorama Bizantino (curso) (2) · Ana Comnena (1) · Controvérsia Iconoclasta (1) · Exército Temático (Themata) (1) · Filosofia Política Bizantina (1) · Fócio (Photius) (1) · Guarda Varegue (1) · Jorge Gemisto Pletão (1) · Panorama da Filosofia Grega Pós-Bizantina (1) · Peste de Justiniano (1) |
-| 383 | República Romana | Segunda Guerra Púnica (68) · Guerra Civil de César (57) · Segundo Triunvirato (37) · Guerra da Gália (23) · Crise da República tardia (91-78 a.C.) (21) · Primeira Guerra Púnica (21) · Conquista da Grécia (13) · Idos de Março (11) · Guerra Jugurtina (7) · Guerra Social (7) · Terceira Guerra Púnica (7) · Conspiração de Catilina (5) · Guerra Mitridática (5) · Guerras Servis (5) · Guerra Cimbria (113-101 a.C.) (4) · Conflito das Ordens (3) · Reforma Agrária dos Gracos (3) · Sula (3) · Panorama Romano (curso) (2) · Saque Gaulês de Roma (2) · Terceira Guerra Samnita (2) · Guerra Latina (1) · Guerra Pírrica (1) · Guerra contra Veios (1) · Primeira Guerra Samnita (1) · Segunda Guerra Samnita (1) |
-| 293 | Historiografia | H.G. Wells (22) · A Charge to Keep (12) · Edward Gibbon (7) · Historiadores latinos (6) · Early Rome (4) · Historiadores gregos (4) · Estado Atual do Ocultismo (Painel) (3) · HIS 2210 (3) · Hilaire Belloc (3) · Mitos de Wikipédia (3) · Colaboração entre Academia e Praticantes (RENSEP) (2) · Guia de Estudo do Esoterismo (2) · Idade das Trevas (2) · Pseudoarqueologia (2) · Taking Out the Trash (2) · Cabala no Mundo Contemporâneo (1) · Concepções Errôneas sobre a Alquimia (Debate) (1) · Epistemologia da Experiência Mística (Debate Filosófico) (1) · Guerra de Troia (1) · Hipótese de Tartária (1) · Hipótese do Tempo Fantasma (1) · Historiadores chineses (1) · Historiografia Moderna da Alquimia (Prof. Lawrence Principe) (1) · Historiografia da Alquimia Espiritual (Eliade e Jung) (1) · História do Conceito de 'Nada' (Palestra) (1) · Influência Indiana no Pensamento Grego (Debate) (1) · Lenda de Alexandre (1) · Lista Real Suméria (1) · Lógica Não-Clássica e Budismo (Debate Moderno) (1) · Mos Maiorum (1) · Mulan (1) · O Campo Acadêmico do Esoterismo Ocidental (Introdução) (1) · Recepção da Filosofia Indiana no Islã e na Europa (1) · Thucydides Trap (1) |
-| 176 | Segunda Guerra Mundial | Guerra do Pacífico (107) · Prelúdio (20) · Frente Oriental (13) · Guerra de Inverno (6) · Campanha dos Bálcãs (5) · Potências Neutras (5) · Campanha do Norte da África (3) · Guerra Naval no Mediterrâneo (2) · Batalha do Castelo de Itter (1) · Campanha da França (1) · Campanha da Itália (1943-1945) (1) · Exército dos EUA (Organização) (1) · Força Aérea dos EUA (1) · Programa Nuclear Alemão (1) |
+| 425 | República Romana | Segunda Guerra Púnica (90) · Guerra Civil de César (57) · Segundo Triunvirato (37) · Primeira Guerra Púnica (27) · Guerra da Gália (23) · Crise da República tardia (91-78 a.C.) (21) · Conquista da Grécia (13) · Idos de Março (11) · Terceira Guerra Púnica (10) · Guerra Jugurtina (7) · Guerra Social (7) · Conquista romana da Itália (6) · Sula (6) · Conspiração de Catilina (5) · Guerra Mitridática (5) · Guerras Servis (5) · Guerra Cimbria (113-101 a.C.) (4) · Conflito das Ordens (3) · Reforma Agrária dos Gracos (3) · Crise da República tardia (2) · Panorama Romano (curso) (2) · Saque Gaulês de Roma (2) · Terceira Guerra Samnita (2) · Guerra Latina (1) · Guerra Pírrica (1) · Guerra contra Veios (1) · Primeira Guerra Samnita (1) · Segunda Guerra Samnita (1) |
+| 404 | Império Bizantino | Justiniano e Teodora (34) · Dinastia Comnena (28) · Dinastia Paleóloga (20) · Crise do Século XI (18) · Basílio II (15) · Focas e Tzimisces (14) · Dinastia Isáurica (10) · Filosofia Bizantina (Era Comnena) (9) · Heráclio (8) · O Império em 1025 (8) · O Império em 900 (8) · O Império em 500 (7) · Dinastia Amória (6) · Império de Niceia (6) · Nicéforo I e a Crise Sucessória (6) · Romanos I Lekapeno (6) · Ascensão Macedônia (5) · Dinastia Angelo (5) · Filosofia Bizantina Tardia (5) · O Império em 800 (5) · Sucessores de Justiniano (5) · Constans II e Constantino IV (4) · Justiniano II e a Anarquia (4) · Anastásio I (3) · Michael Psellos (3) · O Império em 600 (3) · O Império em 700 (3) · Perda da Anatólia (3) · Armas Incendiárias Bizantinas (2) · Bizâncio e o Islã (2) · Controvérsia Iconoclasta (2) · Filosofia Bizantina (Era do Iconoclasmo) (2) · João Damasceno (2) · Panorama Bizantino (curso) (2) · Ana Comnena (1) · Exército Temático (Themata) (1) · Filosofia Política Bizantina (1) · Fócio (Photius) (1) · Guarda Varegue (1) · Jorge Gemisto Pletão (1) · Panorama da Filosofia Grega Pós-Bizantina (1) · Peste de Justiniano (1) |
+| 398 | Segunda Guerra Mundial | Guerra do Pacífico (220) · Frente Oriental (87) · Prelúdio (30) · Campanha da Itália (1943-1945) (14) · Campanha do Norte da África (13) · Guerra de Inverno (6) · Campanha dos Bálcãs (5) · Potências Neutras (5) · Guerra Naval no Mediterrâneo (4) · Batalha do Castelo de Itter (1) · Campanha da França (1) · Exército dos EUA (Organização) (1) · Força Aérea dos EUA (1) · Programa Nuclear Alemão (1) |
+| 294 | Historiografia | H.G. Wells (22) · A Charge to Keep (12) · Edward Gibbon (7) · Historiadores latinos (6) · Early Rome (4) · Historiadores gregos (4) · Estado Atual do Ocultismo (Painel) (3) · HIS 2210 (3) · Hilaire Belloc (3) · Mitos de Wikipédia (3) · Colaboração entre Academia e Praticantes (RENSEP) (2) · Guia de Estudo do Esoterismo (2) · Idade das Trevas (2) · Pseudoarqueologia (2) · Taking Out the Trash (2) · Cabala no Mundo Contemporâneo (1) · Concepções Errôneas sobre a Alquimia (Debate) (1) · Epistemologia da Experiência Mística (Debate Filosófico) (1) · Guerra de Troia (1) · Hipótese de Tartária (1) · Hipótese do Tempo Fantasma (1) · Historiadores chineses (1) · Historiografia Moderna da Alquimia (Prof. Lawrence Principe) (1) · Historiografia da Alquimia Espiritual (Eliade e Jung) (1) · História do Conceito de 'Nada' (Palestra) (1) · Influência Indiana no Pensamento Grego (Debate) (1) · Lenda de Alexandre (1) · Lista Real Suméria (1) · Lógica Não-Clássica e Budismo (Debate Moderno) (1) · Mahābhārata (1) · Mos Maiorum (1) · Mulan (1) · O Campo Acadêmico do Esoterismo Ocidental (Introdução) (1) · Recepção da Filosofia Indiana no Islã e na Europa (1) · Thucydides Trap (1) |
 | 149 | Escolástica Medieval | Necromancia e Grimórios Medievais (15) · Sociedade Medieval (8) · Duns Scotus (7) · Tomás de Aquino (6) · Guilherme de Ockham (5) · Alberto Magno (4) · Anselmo de Cantuária (4) · Hildegard von Bingen (4) · Pedro Abelardo (4) · Bernardo de Claraval (3) · Hadewijch e Mechthild de Magdeburgo (Misticismo Beguino) (3) · Peter of Abano (Pietro d'Abano) (3) · Alberto Magno e Tomás de Aquino (2) · Dominicanos Alemães (Mística Renana) (2) · Eriúgena (2) · Henrique de Gand (2) · John Buridan (2) · Marguerite Porete (2) · Medicina Medieval (2) · Nicolau de Cusa (2) · Origens da Escolástica (Séc. XI) (2) · Animais na Filosofia Medieval (Debate Moderno) (1) · Anjos na Filosofia Medieval (1) · As Condenações de Paris (1270 e 1277) (1) · Ascensão das Universidades (Paris, Oxford, Bolonha) (1) · Averroísmo Latino (Siger de Brabant e Boécio da Dácia) (1) · Boaventura (1) · Calculadores de Oxford (1) · Ceticismo Medieval (Debate Moderno) (1) · Conflito Igreja-Estado (Egídio Romano e Dante) (1) · Dante Alighieri (1) · Debate sobre a Trindade (Abelardo, Ricardo de São Vítor e Bernardo de Claraval) (1) · Direito Romano e sua Recepção Medieval (Debate Moderno) (1) · Escola de Chartres (1) · Escolástica do Norte (Wegestreit) (1) · Escolástica na Europa Central (Viena e Praga) (1) · Estética Medieval (Debate Moderno) (1) · Eternidade do Mundo (Debate) (1) · Filosofia Irlandesa Medieval (1) · Filosofia Política Alto-Medieval (Querela das Investiduras e Policraticus) (1) · Filosofia da Natureza (Bernardo Silvestre e Alain de Lille) (1) · Filosofia e a Trindade (Debate Moderno) (1) · Física do Século XIII (1) · Física do Século XIV (Ockham, Buridan, Oresme, Marchia) (1) · Gilberto de Poitiers (1) · Graciano e Pedro Lombardo (1) · Gramática Especulativa (Modistas) (1) · Heloísa e Abelardo (1) · Instituições de Ensino Medievais (Debate Moderno) (1) · Introdução ao Século XIV (Nominalismo e Voluntarismo) (1) · Jean de Meun (Romance da Rosa) (1) · Lei Natural e Legitimidade Política (Séc. XIII) (1) · Lógica Medieval: Formalidade (Debate Moderno) (1) · Lógica das Obrigações (Debate Moderno) (1) · Lógica do Século XIII (1) · Lógica do Século XIV (Obrigações e Paradoxos) (1) · Magia na Filosofia Medieval (Debate Moderno) (1) · Manuscrito Voynich (1) · Marsílio de Pádua (1) · Mechthild de Magdeburgo (1) · Mereologia Medieval (Debate Moderno) (1) · Misticismo Inglês (Julian of Norwich) (1) · Movimento de Tradução para o Latim (1) · Nicolau de Autrecourt (Debate do Ceticismo) (1) · Os Transcendentais (Philip the Chancellor) (1) · Os Vitorinos (Hugo de São Vítor) (1) · Panorama da Escolástica (1) · Pedro Damião (1) · Peter Olivi (1) · Platonismo Medieval (Debate Moderno) (1) · Pobreza Franciscana (Debate) (1) · Poesia Inglesa Medieval (Chaucer e Langland) (1) · Presciência Divina e Livre-Arbítrio (1) · Problema dos Universais (Séc. XII) (1) · Psicologia do Século XIII (1) · Renascimento Carolíngio (Alcuíno) (1) · Robert Grosseteste (1) · Robert Kilwardby (1) · Roger Bacon (1) · Teoria Econômica Medieval (Preço Justo e Usura) (1) · Teorias Medievais da Vontade e da Ação (Debate Moderno) (1) · Teorias das Emoções (Aquino, Escoto, Wodeham) (1) · Trindade e Eucaristia (Filosofia e Teologia) (1) · Walter Burley (Resposta Realista a Ockham) (1) · Ângela de Foligno (1) · Ética do Século XIII (1) |
 | 145 | Renascimento | Renascimento Italiano (31) · Cornélio Agripa (20) · Paracelso e a Alquimia (9) · Ciência na Inglaterra Renascentista (5) · Shakespeare (5) · A Monas Hieroglyphica de John Dee (1564) (3) · Ceticismo Renascentista (3) · John Winthrop, o Jovem (Ocultismo Colonial Americano) (3) · Nicolau Maquiavel (3) · Petrus Ramus (3) · A Qabalah Cristã (von Rosenroth e van Helmont) (2) · Jean Bodin (2) · Johannes Trithemius (Esteganografia) (2) · Justus Lipsius e o Neoestoicismo (2) · Literatura Espiritual Feminina (2) · Tolerância Religiosa (2) · A Imprensa e a Filosofia (1) · Arbatel de Magia Veterum (1575) (1) · Christine de Pizan (1) · Ciência e Maravilhas no Renascimento (1) · Defesa das Mulheres (Fonte e Marinella) (1) · Do Nominalismo ao Realismo Oculto (Séc. XIV-XV) (1) · Edward Kelley e a Alquimia (Além de John Dee) (1) · Filosofia Judaica no Renascimento Italiano (1) · Filosofia Política Huguenote (1) · François Rabelais (1) · Girolamo Savonarola (1) · Humanismo Francês Tardio (1) · Humanismo Francês: Budé e a Pléiade (1) · Humanismo do Norte (Agricola e Vives) (1) · Humanismo na Grã-Bretanha (1) · Humanistas Italianas (1) · Jean Gerson (1) · Jochanan Alemanno (Cabala Renascentista) (1) · Johannes Reuchlin e o De Verbo Mirifico (1492) (1) · Literatura Elisabetana (1) · Lorenzo Valla (1) · Lógica e Linguagem no Renascimento Francês (1) · Magiae Naturalis (Giambattista della Porta, 1558) (1) · Manuais de Exorcismo e Necromancia (pré-1614) (1) · Marguerite de Navarra (1) · Marie de Gournay (1) · Marsilio Ficino (1) · Medicina na França Renascentista (1) · Mutus Liber (1677) (1) · Nicolas Flamel (Vida e Lenda Alquímica) (1) · Os Rosacruzes e a Fama Fraternitatis (1614) (1) · Pensamento Político Inglês (1) · Pico della Mirandola (1) · Precursores do Humanismo (Llull e Petrarca) (1) · Teorias da Matéria (Atomismo Renascentista) (1) · Thomas More (1) |
 | 131 | Filosofia Africana | Etnofilosofia e Debate sobre a Filosofia Africana (13) · Filosofia Etíope (4) · W.E.B. Du Bois (4) · Filosofia Africana Profissional (3) · Filosofia Islâmica na África Subsaariana (3) · Frantz Fanon (3) · Alain Locke (2) · Amílcar Cabral (2) · Anton Wilhelm Amo (2) · Claudia Jones (2) · Cornel West (2) · Frederick Douglass (2) · Marcus Garvey (2) · Martin Luther King Jr. (2) · Ngũgĩ wa Thiong'o (2) · Panorama da Filosofia Africana (Início do Séc. XX) (2) · Édouard Glissant (2) · Abdias do Nascimento (1) · Abolicionismo no Brasil (1) · Academia Negra Americana (ANA) (1) · Afrocentricidade (Molefi Asante) (1) · Afrofuturismo (1) · Aimé e Suzanne Césaire (1) · Alexander Crummell (1) · Angela Davis (1) · Anna Julia Cooper (1) · Anténor Firmin (1) · As Duas Amy Garvey (1) · Ativistas Negras (NACW) (1) · Audre Lorde (1) · Booker T. Washington (1) · C.L.R. James (1) · Carter G. Woodson (1) · Cedric Robinson (Marxismo Negro) (1) · Controvérsia da Colonização (1) · Cugoano e Equiano (Filhos da África) (1) · David Walker (1) · E. Franklin Frazier (1) · Edward Blyden (1) · Emigração para o Canadá (1) · Escrita Africana Primitiva em Inglês (1) · Estudos Culturais Negros Britânicos (Stuart Hall) (1) · Fela Kuti e Wole Soyinka (1) · Feminismo Negro (bell hooks e Patricia Hill Collins) (1) · Feminismo Negro dos Anos 1970 (Combahee River Collective) (1) · Henry Highland Garnet (1) · Henry McNeal Turner (1) · Hosea Easton (1) · Ida B. Wells (1) · Identidade Africana na Diáspora (1) · Ignatius Sancho e Benjamin Banneker (1) · Instituições Negras Primitivas nos EUA (1) · Intelectuais da África Ocidental (Início do Séc. XX) (1) · Introdução: Escravidão e Diáspora (1) · J.J. Thomas e F.A. Durham (1) · James Africanus Beale Horton (1) · James Baldwin (1) · Juan René Betancourt (1) · Julius Nyerere (1) · Kwame Nkrumah (1) · Lemuel Haynes (1) · Lorraine Hansberry (1) · Léopold Senghor (1) · Malcolm X (1) · Malcolm X e MLK: Últimos Anos (1) · Maria W. Stewart (1) · Martin Delany (1) · Marxismo e a Diáspora Africana (1) · Maulana Karenga e o Kwanzaa (1) · Movimento da Negritude (1) · Movimento das Artes Negras (1) · Nelson Mandela e o ANC (1) · Nnamdi Azikiwe e Obafemi Awolowo (1) · Oliver Cox e Eric Williams (1) · Origens da Humanidade (Pré-história) (1) · Panteras Negras (1) · Paul Robeson (1) · Phillis Wheatley (1) · Poder Negro (Black Power) (1) · Precursores da Afrocentricidade (1) · Ralph Ellison (1) · Raízes do Nacionalismo Negro (1) · Reggae e Rastafari (1) · Renascimento Literário das Mulheres Negras (1) · Renascimento do Harlem (1) · Richard Wright (1) · Socialismo Afro-Americano Primitivo (1) · Sojourner Truth e Frances Harper (1) · Steve Biko (1) · Sylvia Wynter (1) · T. Thomas Fortune (1) · Teologia Negra (1) · Teoria Racial Crítica (1) · Walker, Stewart e Easton (Pensamento Racial do Séc. XIX) (1) · Walter Rodney (1) · Zora Neale Hurston (1) |
+| 119 | Império Romano | Dinastia júlio-claudiana (38) · Ano dos Quatro Imperadores (11) · Crise do Século III (10) · Britânia romana (6) · Dinastia Constantiniana (6) · Limes Germânico (Fronteira do Reno) (4) · Invasão Romana da Escócia (Agrícola) (3) · Diocleciano e a Tetrarquia (2) · Dácia Romana (1) · Fronteiras do Império (1) · Hispania Romana (1) · Invasão Romana da Arábia (1) · Judeia Romana (1) · Peste Antonina (1) · Relações Roma-Índia (1) |
 | 119 | Sengoku Jidai | Clãs do Sengoku (24) · Batalha de Nagashino (4) · Cerco de Osaka (2) · Guerra Ōnin (2) · Castelos do Sengoku Jidai (1) · Exército do Sengoku Jidai (1) · Marinha do Sengoku Jidai (1) |
-| 112 | Império Romano | Dinastia júlio-claudiana (31) · Ano dos Quatro Imperadores (11) · Crise do Século III (10) · Britânia romana (6) · Dinastia Constantiniana (6) · Limes Germânico (Fronteira do Reno) (4) · Invasão Romana da Escócia (Agrícola) (3) · Diocleciano e a Tetrarquia (2) · Dácia Romana (1) · Fronteiras do Império (1) · Hispania Romana (1) · Invasão Romana da Arábia (1) · Judeia Romana (1) · Peste Antonina (1) · Relações Roma-Índia (1) |
-| 98 | Guerra Russo-Ucraniana | — |
-| 90 | Avisos do canal | — |
-| 90 | Cruzadas | Primeira Cruzada (37) · Segunda Cruzada (17) · Quarta Cruzada (16) · Terceira Cruzada (7) · Panorama das Cruzadas (3) · Cruzada Albigense (2) · Cruzada das Crianças (1) |
+| 99 | Guerra Russo-Ucraniana | — |
+| 95 | Cruzadas | Primeira Cruzada (37) · Segunda Cruzada (17) · Quarta Cruzada (16) · Cruzada Albigense (7) · Terceira Cruzada (7) · Panorama das Cruzadas (3) · Cruzada das Crianças (1) |
+| 92 | Avisos do canal | — |
 | 87 | História dos Estados Unidos | Candidatos Derrotados (43) · Política (24) · Bush 43 Still Sucks (6) · Presidência (5) · Fundação (2) · Guerras Índias (2) · Diplomacia (1) · Igreja Negra e Direitos Civis (1) · Marinha (1) |
 | 87 | Religião e misticismo | Anel e Selo de Salomão (7) · Religião Cananeia (7) · Reinos da Idade do Ferro (6) · Lilith (5) · Canaã Antiga (3) · Datação e o Debate sobre a Autenticidade (Ficino a Casaubon) (3) · Panorama da Transmutação Alquímica (3) · A Edição de 1505 do Corpus Hermeticum e Lazzarelli (2) · Demônios do Talmude (Daf Yomi) (2) · O Deus Sem Cabeça (Akephalos) e os Papiros Mágicos Gregos (2) · Os Papiros Mágicos Gregos (PGM) (2) · A Fórmula do Caranguejo/Escorpião (Alquimia Greco-Egípcia) (1) · A Inquisição contra a Alquimia (Nicholas Eymerich, 1396) (1) · A Perseguição de Dioclesiano aos Alquimistas (296 d.C.) (1) · A Tábua de Esmeralda (Origens e Transmissão) (1) · Antologia Hermética Renascentista (1497) (1) · Asherá (1) · Baal (1) · Belial (1) · Cabala Química (Cabala e Alquimia) (1) · Cleópatra, a Alquimista (Crisopeia) (1) · Cosmologia e Teologia Hermética (Corpus Hermeticum) (1) · De Spectris (Ludwig Lavater, 1569) (1) · Demonologia do Antigo Israel (Pré-Exílica) (1) · Divino Feminino (Sophia e Shekhinah) (1) · Domínio Egípcio (Bronze Final) (1) · Fantasmas Medievais (Thietmar de Merseburg) (1) · Fragmentos Herméticos Adicionais (Stobeu, Kore Kosmou) (1) · Hermetica Técnica (Kyranides) (1) · História dos Fantasmas (1) · Idade de Ouro Cananeia (Bronze Médio) (1) · Iom Kipur e o Ritual do Templo (1) · Jericó e o Bronze Antigo (1) · João de Rupescissa e a Alquimia Apocalíptica (1) · Magia do Tesouro (Lore e Feitiçaria) (1) · Magia e Doença (Panorama Histórico) (1) · Maria, a Judia (Alquimia Greco-Egípcia) (1) · Moloch (1) · O Anjo da Morte (1) · O Livro da Composição da Alquimia (1144, Robert de Chester) (1) · O Livro de Tot Egípcio (Ritual de Iniciação Demótico) (1) · Os Alquimistas Empreendedores (Pós-Peste Negra) (1) · Os Magos (Mitologia e História) (1) · Os Primeiros Fantasmas (Suméria, Babilônia e Assíria) (1) · Palestina antiga (1) · Petosíris, Sumo Sacerdote de Tot (Origens Egípcias) (1) · Plínio, o Jovem e a Casa Assombrada (1) · Possessão e Exorcismo no Judaísmo Antigo (Mil Anos) (1) · Povo hebreu (1) · Set (Seth) (1) · Summa Perfectionis (Pseudo-Geber, c. 1310) (1) · Símbolos Mágicos e Alfabetos Angélicos (Origens) (1) · Tot e a Origem de Hermes Trismegisto (1) · Tratado de Talismãs (De Imaginibus, Thabit ibn Qurra) (1) · Turba Philosophorum (Assembleia dos Filósofos) (1) · Zósimo de Panópolis (Origens Egípcias da Alquimia) (1) |
+| 83 | Grécia antiga | Esparta (17) · Civilização Micênica (8) · Democracia Ateniense (7) · Colonização grega (5) · Civilização Minoica (4) · Corinto (2) · Idade das Trevas Grega (2) · Período Arcaico (2) · Acragas (1) · Argos antiga (1) · Atenas Antiga (1) · Cultura Cicládica (1) · Delfos (1) · Demóstenes (1) · Egina (1) · Exército Espartano (1) · Filosofia Clássica (1) · Guerra Lelantina (1) · Guerras Messênias (1) · Halicarnasso (1) · Numismática Antiga (1) · Panorama Grego (curso) (1) · Panorama do Bronze Egeu (curso) (1) · Período Neolítico (1) · Questão Ahhiyawa (1) · Safo de Lesbos (1) · Samos (1) · Tessália antiga (1) |
+| 83 | Império Otomano | Mehmed II (14) · Guerra Otomano-Portuguesa (4) · Cercos de Viena (3) · Bayezid II e Selim I (2) · Guerra de Chipre (2) · Janízaros (2) · Skanderbeg (2) · Cem Sultan (1) · Guerra de Candia (1) · Guerras Otomano-Safávidas (1) · Islamização da Bósnia (1) · João Hunyadi (1) · Kapikulu (Exército Permanente) (1) · Sultanato das Mulheres (1) |
 | 83 | Reforma Protestante | Martinho Lutero (21) · João Calvino (14) · Reforma Católica (Contrarreforma) (6) · Puritanismo Inglês e Colonial (3) · A Bíblia em Inglês (2) · Assentamento Elisabetano (2) · Calvino e a Tradição Reformada (2) · Erasmo x Lutero: Livre-Arbítrio (2) · Henrique VIII e o Anglicanismo Primitivo (2) · Jan Hus e a Profecia da Reforma (2) · John Knox e a Reforma Escocesa (2) · John Wycliffe (2) · Luteranismo Posterior (2) · Panorama da Reforma (2) · Calvino e o Caso Sérveto (1) · Covenanters Escoceses (1) · Erasmo de Roterdã (1) · Guerra dos Camponeses e Reforma Radical (1) · Huguenotes e a Reforma Francesa (1) · Huldrych Zwínglio (1) · Indulgências (1) · Lutero e Calvino: Teologia Comparada (1) · Lutero e Melanchthon (1) · Menno Simons e os Menonitas (1) · Pano de Fundo Medieval da Reforma (1) · Panorama da Reforma Britânica (1) · Philip Melanchthon (1) · Protestantismo Espanhol (1) · Reino Anabatista de Münster (1) · Thomas Cranmer (1) · William Tyndale (1) |
-| 82 | Império Otomano | Mehmed II (13) · Guerra Otomano-Portuguesa (4) · Cercos de Viena (3) · Bayezid II e Selim I (2) · Guerra de Chipre (2) · Janízaros (2) · Skanderbeg (2) · Cem Sultan (1) · Guerra de Candia (1) · Guerras Otomano-Safávidas (1) · Islamização da Bósnia (1) · João Hunyadi (1) · Kapikulu (Exército Permanente) (1) · Sultanato das Mulheres (1) |
 | 77 | Filosofia Judaica Medieval | Misticismo Merkavah (Hekhalot) (25) · Cabala (Zohar e Abraham Abulafia) (7) · Cabala de Safed (Cordovero, Luria e Israel Sarug) (5) · Cabala Primitiva (Círculos de Provença e Castela) (4) · Maimônides (4) · Sabbatai Zevi e o Messianismo Cabalístico (Nathan de Gaza) (3) · Sefer Yetzirah e Sefer Bahir (Origens da Cabala) (2) · A Espada de Moisés (Harba de-Moshe) (1) · Ascensão do Apocalipticismo Judaico (Daniel e Enoque) (1) · Astrologia Médica Hebraica (Kelal Qatan) (1) · Astrologia no Judaísmo e Islã Antigos (1) · Cabala Cristã e Cabala Luriânica (1) · Cabala Moderna (R. Yosef Ergas) (1) · Cabala Tardia e o Surgimento do Hassidismo (1) · Controvérsia Maimonidiana (1) · Gersônides (1) · Gersônides e Hasdai Crescas (1) · Glória Divina e o Proto-Cabalismo dos Querubins (Akhatriel) (1) · Hasdai Crescas (1) · Ibn Gabirol (1) · Joseph Albo e Isaac Abravanel (1) · Judah Halevi (1) · Liberdade e Astrologia na Filosofia Judaica (Ibn Ezra, Ibn Daud e Maimônides) (1) · Magia Judaica Antiga e Medieval (1) · Neoplatonismo Judaico (Isaac Israeli, Ibn Gabirol e Maimônides) (1) · Panorama do Pensamento Judaico Andaluz (Debate Moderno) (1) · Profecia e Teofania Israelita (Fundamentos Pré-Cabalísticos) (1) · Raízes da Filosofia Judaica no Mundo Islâmico (Mishnah, Talmud e Isaac Israeli) (1) · Saadia Gaon (1) · Sar Torah e os Hasidei Ashkenaz (1) · Sefer HaMalbush e Sefer HaYashar (Magia do Manto) (1) · Sofrimento na Filosofia Judaica (Saadia a Gersônides) (1) · Zohar sobre Ester (Piada de 1º de Abril) (1) · Ética e Judaísmo (Baḥya Ibn Paquda e Maimônides) (1) |
-| 77 | Grécia antiga | Esparta (13) · Civilização Micênica (8) · Democracia Ateniense (7) · Colonização grega (5) · Civilização Minoica (4) · Corinto (2) · Idade das Trevas Grega (2) · Período Arcaico (2) · Acragas (1) · Argos antiga (1) · Atenas Antiga (1) · Cultura Cicládica (1) · Delfos (1) · Demóstenes (1) · Egina (1) · Exército Espartano (1) · Filosofia Clássica (1) · Guerra Lelantina (1) · Guerras Messênias (1) · Halicarnasso (1) · Numismática Antiga (1) · Panorama Grego (curso) (1) · Panorama do Bronze Egeu (curso) (1) · Período Neolítico (1) · Questão Ahhiyawa (1) · Safo de Lesbos (1) · Samos (1) · Tessália antiga (1) |
 | 77 | Mesopotâmia Antiga | Sociedade Mesopotâmica (9) · Período Paleobabilônico (6) · Império Acadiano (3) · Império Neo-Babilônico (3) · Período Médio Assírio (3) · Reino Antigo Assírio (3) · Reino da Alta Mesopotâmia (3) · Amorreus (2) · Babilônia Antiga (2) · Cemitério Real de Ur (2) · Comércio na Mesopotâmia Antiga (2) · Estela da Vitória de Naram-Sin (2) · Império Neo-Sumério (Ur III) (2) · Lagash e Umma (2) · Origens (2) · Panorama Assírio (curso) (2) · Panorama Sumério (curso) (2) · Astronomia Babilônica (1) · Babilônia Helenística (1) · Biblioteca de Assurbanipal (1) · Bibliotecas Sumérias Primitivas (Shuruppak, Abu Salabikh e Ebla) (1) · Cidades do Período Dinástico Arcaico (1) · Cuneiforme (1) · Dinastia Cassita (1) · Dinastia do Sealand (1) · Enheduanna (1) · Eridu (1) · Exército Assírio (1) · Gudea de Lagash (1) · Idrimi de Alalakh (1) · Jardins Suspensos (1) · Kish (1) · Mari (1) · Masterpieces de Mesopotâmia (1) · O Ritual Maqlû (Contra-Magia Babilônica) (1) · Panorama Babilônico (curso) (1) · Período Isin-Larsa (1) · Reino de Yamhad (1) · Rimush e Manishtushu (1) · Ritual do Rei Substituto (1) · Segunda Dinastia de Isin (1) · Semíramis (Sammu-ramat) (1) · Sociedade e Leis Babilônicas (1) · Séculos Obscuros da Babilônia (1) |
-| 70 | Roma antiga | Exército Romano (32) · Sociedade Romana (19) · Religião Romana (13) · Comércio Romano (4) · Literatura Romana (1) · Roma arcaica (1) |
-| 69 | Cristianismo Primitivo | Gnosticismo (23) · Agostinho de Hipona (9) · Apologistas e Heresias Primitivas (3) · Atanásio e Niceia (3) · Boécio (3) · O Jesus Histórico (3) · Perseguições aos Cristãos (2) · Ambrósio de Milão (1) · Ambrósio e Jerônimo (1) · Ascetismo Cristão (Antão, Macrina e Evágrio) (1) · Concílio de Calcedônia (1) · Concílio de Constantinopla (1) · Formação da Doutrina da Trindade (1) · Magia Cristã Copta Primitiva (Proteção, Exorcismo e Amor) (1) · Monasticismo Primitivo (1) · Máximo o Confessor (1) · Nestório e o Concílio de Éfeso (1) · Orígenes (1) · Padres Apostólicos (1) · Padres Capadócios (1) · Padres Gregos e a Bíblia (Debate Moderno) (1) · Padres Latinos (Tertuliano a Jerônimo) (1) · Platonismo Latino (Apuleio a Calcídio) (1) · Pseudo-Dionísio Areopagita (1) · São Paulo (1) |
+| 71 | Roma antiga | Exército Romano (32) · Sociedade Romana (20) · Religião Romana (13) · Comércio Romano (4) · Literatura Romana (1) · Roma arcaica (1) |
+| 70 | Cristianismo Primitivo | Gnosticismo (23) · Agostinho de Hipona (9) · Apologistas e Heresias Primitivas (3) · Atanásio e Niceia (3) · Boécio (3) · O Jesus Histórico (3) · Perseguições aos Cristãos (2) · Ambrósio de Milão (1) · Ambrósio e Jerônimo (1) · Ascetismo Cristão (Antão, Macrina e Evágrio) (1) · Concílio de Calcedônia (1) · Concílio de Constantinopla (1) · Formação da Doutrina da Trindade (1) · Magia Cristã Copta Primitiva (Proteção, Exorcismo e Amor) (1) · Monasticismo Primitivo (1) · Máximo o Confessor (1) · Nestório e o Concílio de Éfeso (1) · Orígenes (1) · Padres Apostólicos (1) · Padres Capadócios (1) · Padres Gregos e a Bíblia (Debate Moderno) (1) · Padres Latinos (Tertuliano a Jerônimo) (1) · Platonismo Latino (Apuleio a Calcídio) (1) · Pseudo-Dionísio Areopagita (1) · São Paulo (1) |
 | 60 | Dinastia Zhou | Cem Escolas do Pensamento (53) · Estados Combatentes (5) · Zhou Ocidental e Primavera e Outono (1) |
 | 58 | Egito antigo | Reino Antigo (9) · Reino Novo (6) · Dinastia 0 (5) · Período Tardio (5) · Reino Médio (4) · Período Dinástico Arcaico (3) · Segundo Período Intermediário (3) · Terceiro Período Intermediário (3) · Egito e Núbia (2) · Período Pré-dinástico (2) · Sociedade Egípcia Antiga (2) · Primeiro Período Intermediário (1) |
 | 58 | História na cultura popular | Literatura (33) · Cinema (17) · Televisão (4) · Jogos (2) · Luta livre profissional (1) |
@@ -397,79 +401,85 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 57 | Revolução Francesa | Diretório (10) · O Terror (8) · Queda da Monarquia (4) · Reação Termidoriana (4) |
 | 56 | Filosofia Indiana | Nagarjuna (4) · Dignaga (3) · Patañjali e o Yoga-Sūtra (2) · Teorias Materialistas do Self (Payasi e Cārvāka) (2) · Upaniṣads (2) · Animais na Filosofia Indiana (1) · Bhagavad-Gītā (1) · Bhartṛhari (1) · Buddhaghosa (1) · Budismo: Teoria do Não-Self (Anattā) (1) · Ceticismo na Índia Antiga (Debate entre Escolas) (1) · Epistemologia Jainista (1) · Escola Nyāya (Gautama) (1) · Escola Nyāya (Painel) (1) · Escola Vaiśeṣika (Kaṇāda) (1) · Estética do Rasa (1) · Filosofia da Mente Indiana (Debate Budista-Hindu) (1) · Gramática de Pāṇini (1) · Hinduísmo e Filosofia (Painel/Entrevista) (1) · Introdução: A Era dos Sutras (1) · Lógica Jainista (Saptabhaṅgī) (1) · Mahābhārata: Dharma e Ética (1) · Medicina Ayurvédica Antiga (Caraka-Saṃhitā) (1) · Mulheres na Índia Antiga (1) · Mīmāṃsā (Painel/Entrevista) (1) · Mīmāṃsā-Sūtra (Jaimini) (1) · Mīmāṃsā: Conhecimento e Linguagem (1) · Nyāya: Lógica da Inferência (1) · Nyāya: Percepção (1) · Nyāya: Self e Mente (1) · Não-Violência (Ahimsā) (1) · O Buda e as Quatro Nobres Verdades (1) · Origens do Karma (Upaniṣads e Bhagavad-Gītā) (1) · Panorama Histórico: Escolas e Sistemas Indianos (1) · Panorama Pós-Dignaga (1) · Panorama: Budismo e Jainismo até Dignāga (1) · Pensamento Político Indiano Antigo (Kautilya e Aśoka) (1) · Período Védico (Panorama) (1) · Sāṃkhya-Kārikā (Īśvarakṛṣṇa) (1) · Tantra (Xivaísmo da Caxemira e Tantra Budista) (1) · Teoria dos Pontos de Vista Jainista (Anekāntavāda) (1) · Upaniṣads (Painel/Entrevista) (1) · Vaiśeṣika: Debate com o Ceticismo Budista (1) · Vaiśeṣika: Tempo e Espaço (1) · Vasubandhu (1) · Vedānta (Painel/Entrevista) (1) · Vedānta-Sūtra (Bādarāyaṇa) (1) · Śaṅkara e o Advaita Vedānta (1) |
 | 51 | Guerras dos Diádocos | Segunda Guerra dos Sucessores (8) · Primeira Guerra dos Sucessores (3) |
+| 51 | Revolução Russa de 1905 | Prelúdio (10) · Revolução de 1905 (10) · Pós-1905 (7) · Decembristas (3) |
+| 50 | Império Mongol | Rabban Bar Sauma (1) |
 | 50 | Jogos de estratégia | Lore de ficção (26) · Total War (12) |
-| 50 | Revolução Russa de 1905 | Prelúdio (10) · Revolução de 1905 (9) · Pós-1905 (7) · Decembristas (3) |
 | 48 | Filosofia Helenística e Romana | Epicuro e o Epicurismo (4) · O Renascimento Platônico (Eudoro, Alcínoo e Numênio) (4) · Os Primeiros Estoicos (Zenão, Cleantes e Crisipo) (4) · Cícero (2) · Fílon de Alexandria (2) · Platonismo Médio (Painel) (2) · A Academia Cética (1) · Alexandre de Afrodísias (1) · Antíoco de Ascalon (1) · Apuleio (1) · Aristotelismo Pós-Aristóteles (1) · As Origens Estoicas do Ocultismo Ocidental (1) · Diógenes e os Cínicos (1) · Epicteto (1) · Estoicismo Romano (Debate Moderno) (1) · Filosofia Helenística da Astrologia (Debate Moderno) (1) · Galeno (1) · Introdução: A Sombra de Platão (1) · Lucrécio (1) · Marco Aurélio (1) · Matemática Antiga e Filosofia (Debate Moderno) (1) · Medicina e Filosofia na Antiguidade (Herófilo a Galeno) (1) · Neopitagóricos (1) · O Estoicismo: Painel sobre a Escola (1) · O Self na Filosofia Helenística (Debate Moderno) (1) · O Submundo Platônico (1) · Os Cirenaicos (1) · Panorama: Filosofia no Império Romano (1) · Pirro e o Ceticismo Pirrônico (1) · Platonismo Médio e Cristianismo (1) · Plutarco (1) · Plutarco de Queroneia (1) · Ptolomeu: Astronomia, Astrologia e Filosofia (1) · Retórica e Filosofia Antiga (Temístio, Quintiliano e Luciano) (1) · Sexto Empírico (1) · Sêneca (1) |
-| 44 | Império Mongol | Rabban Bar Sauma (1) |
+| 47 | Primeira Guerra Mundial | Prelúdio (7) · Frente Oriental (3) · Frente do Oriente Médio (3) · Guerra Naval (2) · Frente do Cáucaso (1) · Igrejas na Primeira Guerra Mundial (1) · Mar do Norte (1) |
 | 44 | Revolução Americana | Campanha de Saratoga (2) · Cerco de Gibraltar (2) · Lealistas (2) · Igrejas na Revolução Americana (1) · Traição de Benedict Arnold (1) |
 | 43 | Guerras Napoleônicas | Marechais de Napoleão (7) · Guerra Peninsular (5) · Grande Armée (Organização) (1) · Thomas Cochrane (1) · Velha Guarda (Old Guard) (1) |
 | 43 | Resenhas de ficção | — |
 | 42 | Filosofia Moderna | René Descartes (11) · Cartesianismo Francês (9) · Blaise Pascal (3) · Moralistas Franceses (3) · Pierre Bayle (3) · Elisabeth da Boêmia (2) · Gassendi e o Atomismo (2) · República Holandesa (2) · República das Letras (2) · Ceticismo Francês (1) · Teorias da Substância (Aquino a Locke e Leibniz) (1) · Tolerância Religiosa (1) |
-| 42 | Primeira Guerra Mundial | Prelúdio (5) · Frente do Oriente Médio (3) · Frente Oriental (2) · Guerra Naval (2) · Frente do Cáucaso (1) · Igrejas na Primeira Guerra Mundial (1) · Mar do Norte (1) |
 | 41 | Jogos de samurai | — |
 | 38 | Alexandre, o Grande | — |
 | 35 | Expansão islâmica | Al-Andalus (1) |
 | 35 | Guerra Civil Americana | Prelúdio (4) · Campanha de Atlanta (2) · Teatro Ocidental (2) · Campanha Overland (1) · Campanha da Península (1) · Campanha de Chattanooga (1) · Campanha de Gettysburg (1) · Campanha de Vicksburg (1) · Marcha para o Mar (1) · Teatro naval (1) |
 | 34 | Revoluções de 1848 | — |
 | 33 | Guerra Civil Inglesa | Prelúdio (5) · Protetorado de Cromwell (4) · Coldstream Guards (1) · Puritanismo (1) |
+| 28 | Guerra Civil Russa | Derrota dos Brancos (4) · Kronstadt e NEP (4) · Alexander Kolchak (2) · Frente Ucraniana (2) · Guerra Polaco-Soviética (2) · Terror Vermelho (2) · Frente Norte (1) · Frente Siberiana (1) · Frente do Cáucaso (1) |
 | 28 | Guerras de Independência Hispano-Americanas | — |
+| 27 | Guerras Médicas | Invasão de Xerxes (12) · Primeira Invasão Persa (Maratona) (1) · Revolta da Jônia (1) |
 | 27 | Inglaterra anglo-saxã | Invasão Viking (16) · Reino de Kent (1) |
 | 27 | Revolução Mexicana | — |
 | 26 | Guerra dos Cem Anos | Ascensão dos Arqueiros Ingleses (3) · Joana d'Arc (3) |
 | 26 | História do Cristianismo Moderno | Iluminismo e a Igreja (3) · John Wesley e George Whitefield (2) · Arminianismo e a Revolta Holandesa (1) · Catolicismo Imigrante nos EUA (1) · Evangelho Social e Liberalismo Teológico (1) · Fundamentalismo (1) · Inglaterra dos Stuart (1) · Jansenismo (1) · Jonathan Edwards (1) · Movimento de Oxford (1) · Movimentos de Santidade e Restauração (1) · Neoevangelicalismo (1) · Panorama do Século XIX (1) · Panorama do Século XVII (1) · Panorama do Século XVIII (1) · Pentecostalismo (1) · Peregrinos e Colônias Americanas (1) · Pietismo Luterano (1) · Primeiro Grande Despertar (1) · Puritanismo (panorama) (1) · Quietismo (1) · Segundo Grande Despertar (1) · Unitários, Batistas e Quacres (1) |
+| 26 | Revolução Russa de 1917 | Prelúdio (7) · Revolução de Outubro (7) · Governo Provisório (6) · Revolução de Fevereiro (4) |
 | 25 | História de Gales | Reino de Gwynedd (6) · Conquista de Gales (1) |
-| 25 | Revolução Russa de 1917 | Prelúdio (7) · Revolução de Outubro (7) · Governo Provisório (6) · Revolução de Fevereiro (4) |
+| 25 | Reconquista | — |
+| 24 | Guerra do Peloponeso | — |
 | 23 | Guerra dos Trinta Anos | Intervenção Sueca (9) · Fase Boêmia (3) · Fase Dinamarquesa (1) · Fase Francesa (1) · Guerra de Sucessão de Mântua (1) |
 | 23 | Revolução Haitiana | — |
 | 21 | Aristóteles | Aristóteles (16) · Sucessores de Platão e Aristóteles (Academia Antiga e Teofrasto) (3) · Aristóteles e Platão: Recepção Crítica (1) · Meteorologica e as Origens da Alquimia (1) |
-| 21 | Guerras Médicas | Invasão de Xerxes (12) · Primeira Invasão Persa (Maratona) (1) · Revolta da Jônia (1) |
 | 21 | Platão | Platão (16) · Sócrates (3) · A Loucura Divina de Platão e sua Recepção Renascentista (Ficino, Agripa e Bruno) (1) · As Doutrinas Não-Escritas de Platão (Pitagorismo) (1) |
+| 20 | Evolução da guerra | — |
+| 20 | Guerra de Sucessão Espanhola | — |
 | 19 | Caça às Bruxas | Demonólogos Medievais (de Agostinho ao Malleus) (2) · As Bruxas e a Ascensão do Capitalismo (Silvia Federici) (1) · As Origens da Inquisição Medieval (1) · Daemonologie de Jaime VI/I e as Bruxas de North Berwick (1590-1597) (1) · Filosofia e a Bruxaria (Agrippa a Espinosa) (1) · Johann Weyer e o Ceticismo da Bruxaria (1563) (1) · Julgamentos de Bruxaria Coloniais Antes de Salém (1) · Julgamentos de Salém (Sobreviventes e o Manual Puritano) (1) · Manuais Inquisitoriais e a Heresia Mágica (Nicholas Eymerich) (1) · Martín Del Rio e a Disquisitionum Magicarum (1599) (1) · O Formicarius de Johannes Nider (Origem do Conceito de Bruxa) (1) · O Malleus Maleficarum (1486) (1) · O Voo das Bruxas ao Sabá (Mito e Unguento Alucinógeno) (1) · Panorama da Bruxaria no Início da Era Moderna (Palestra) (1) · Possessões de Loudun (Urbain Grandier) (1) · Transformação da Feitiçaria em Heresia (João XXII) (1) · Ulrich Molitor e a Iconografia da Bruxa (1489) (1) |
-| 19 | Evolução da guerra | — |
 | 19 | Geografia Estratégica | Babilônia (1) · Estreito de Ormuz (1) · Grandes Muralhas (1) · Megido (1) · Naqsh-e Rustam (1) · Notre-Dame de Paris (1) · Susa (1) · Takht-e Soleyman (1) · Ur (1) |
-| 19 | Guerra Civil Russa | Kronstadt e NEP (4) · Derrota dos Brancos (3) · Guerra Polaco-Soviética (2) · Terror Vermelho (2) · Alexander Kolchak (1) · Frente Ucraniana (1) |
+| 19 | Guerras Greco-Púnicas na Sicília | — |
 | 19 | Jogos retrô | — |
 | 19 | Queda do Império Romano | — |
 | 19 | Xogunato do Japão | Período Edo (10) |
 | 18 | Comentário Político Contemporâneo | — |
+| 18 | Império Aquemênida | Panorama Aquemênida (curso) (3) · Conquista Persa do Egito (1) · Expedição de Ciláx (1) · Pasárgada (1) · Persépolis (1) · Reino de Anshan (1) |
 | 17 | Napoleão Bonaparte | Campanha da Itália (2) · Campanha do Egito (1) · Michel Ney (1) |
 | 17 | Neoplatonismo Tardo-Antigo | Plotino (5) · Jâmblico (2) · Proclo (2) · Comentadores Antigos de Aristóteles (Debate Moderno) (1) · Estética Antiga (De Platão a Proclo) (1) · João Filópono (1) · Natureza no Neoplatonismo (Plotino e Porfírio) (1) · Neoplatonismo: Política e Matemática (Debate Moderno) (1) · Oráculos Caldeus e a Teurgia (1) · Os Últimos Filósofos Pagãos (Juliano e as Escolas de Atenas e Alexandria) (1) · Porfírio (1) |
 | 17 | Pré-Socráticos | Heráclito (2) · Parmênides (2) · Anaximandro e Anaxímenes (1) · Anaxágoras (1) · Demócrito e Leucipo (Atomismo) (1) · Empédocles (1) · Hipócrates e a Medicina Grega Antiga (1) · Os Sofistas (Protágoras e Górgias) (1) · Painel sobre os Pré-Socráticos (Debate Moderno) (1) · Papiro de Derveni e os Mistérios Órficos (1) · Pitágoras (1) · Pitágoras e Parmênides (Esoterismo Filosófico) (1) · Tales de Mileto (1) · Xenófanes (1) · Zenão de Eleia e Melisso (1) |
 | 16 | Cartago antiga | Conquista Bárcida da Ibéria (1) · Guerra dos Mercenários (1) |
-| 16 | Império Aquemênida | Panorama Aquemênida (curso) (3) · Conquista Persa do Egito (1) · Expedição de Ciláx (1) · Pasárgada (1) · Persépolis (1) · Reino de Anshan (1) |
 | 15 | Era Viking | Jomsvikings (1) |
-| 15 | Guerra do Peloponeso | — |
+| 14 | Guerra Medieval | — |
 | 14 | Império Franco | Carlos Magno (4) · Merovíngios (2) · Exército carolíngio (1) · Guerras Saxônicas (1) |
 | 14 | Segunda Escolástica | Debate do Novo Mundo (3) · Escolástica Protestante (2) · Francisco Suárez (2) · Escolástica Britânica (1) · Luis de Molina (1) · Revival Tomista (1) |
+| 13 | Macedônia Antiga | Filipe II (5) |
 | 12 | Bretanha Antiga | — |
+| 12 | Cultura material samurai | — |
 | 12 | Guerra Genpei | — |
-| 12 | Guerra Medieval | — |
+| 12 | Guerra Russo-Japonesa | — |
+| 12 | Guerra de Sucessão Austríaca | — |
 | 12 | Povos indígenas das Américas | Povos indígenas da América do Norte (3) · Grandes Planícies (2) · Basketmaker (1) · Cultura do Cobre Antigo (1) · História da Batata (1) · História do Chocolate (1) · História do Milho (1) · Manejo do fogo indígena (1) · Poverty Point (1) |
 | 12 | Revoluções de 1830 | — |
-| 11 | Cultura material samurai | — |
+| 12 | Vida urbana | Roma (3) · Constantinopla (2) · Quioto (2) · Alexandria (1) · Antioquia (1) · Atenas (1) · Comunas italianas (1) · Hattusa (1) |
 | 11 | Dinastia Han | Filosofia Han (4) · Han Ocidental (1) · Han Oriental (1) |
 | 11 | Guerra Imjin | — |
-| 11 | Guerra de Sucessão Espanhola | — |
 | 11 | Guerras Germânicas de Roma | — |
 | 11 | História dos Feriados | Halloween (2) · Advento (1) · Ação de Graças (1) · Dia das Mães (1) · Papai Noel (1) · Presentes de Natal (1) · Páscoa (1) · Silent Night (canção) (1) |
 | 11 | Papado | Borgias (1) · Concílio Vaticano I (1) · Escavações do Túmulo de São Pedro (1) · Grande Cisma do Ocidente (1) · Leão Magno (1) · Papado de Avinhão (1) · Pio XII e a Segunda Guerra Mundial (1) |
 | 11 | Teoria da Revolução | — |
+| 10 | Civilização do Vale do Indo | Índia antiga (4) · Idade Védica (1) |
 | 10 | Comuna de Paris | — |
 | 10 | Grande Guerra do Norte | — |
 | 10 | Guerra dos Oitenta Anos | — |
-| 10 | Guerras Greco-Púnicas na Sicília | — |
+| 10 | História da Prússia | — |
 | 10 | História da Ucrânia | Euromaidan (1) · Holodomor (1) · Russificação (1) |
-| 10 | Reconquista | — |
-| 10 | Vida urbana | Roma (3) · Constantinopla (2) · Alexandria (1) · Antioquia (1) · Atenas (1) · Hattusa (1) · Quioto (1) |
 | 9 | Civilização Fenícia | Biblos (1) · Sidon (1) · Tiro (1) · Ugarit (1) |
-| 9 | Civilização do Vale do Indo | Índia antiga (3) · Idade Védica (1) |
 | 9 | Fortalezas | Vauban (2) |
+| 9 | Guerra Anglo-Americana de 1812 | Tecumseh (1) |
+| 9 | Guerra dos Sete Anos | Guerra Franco-Indígena (4) |
 | 9 | Guerras Italianas | — |
+| 8 | Anarquia Inglesa | — |
 | 8 | Colapso da Idade do Bronze | — |
 | 8 | Feudalismo | — |
 | 8 | Gladiadores | — |
 | 8 | Império Afexárida | — |
-| 8 | Macedônia Antiga | — |
 | 8 | Reino de Roma | — |
 | 8 | Rus de Kiev | — |
 | 7 | Civilização Maia | Cidades Maias (2) · Período Clássico (2) · Colapso Maia (1) · Códice Maya de México (Almanaque de Vênus) (1) · Período Pré-Clássico (1) |
@@ -478,6 +488,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 7 | Revolução Científica | Johannes Kepler (1) · Nicolau Copérnico (1) · Tycho Brahe (1) |
 | 7 | União Soviética | Luta pela Sucessão (4) · Fundação da URSS (3) |
 | 6 | Califado Abássida | — |
+| 6 | Condottieri | Companhias Livres (5) |
 | 6 | Elam Antigo | Período Proto-Elamita e Elamita Antigo (3) · Período Médio e Neo-Elamita (2) · Período Neo-Elamita (1) |
 | 6 | Formação do Japão Guerreiro | — |
 | 6 | Guerra Israel-Hamas | — |
@@ -489,21 +500,21 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 6 | Manuscritos do Mar Morto (Qumran) | Calendário Astrológico Cifrado e o Tesouro (Manuscritos do Mar Morto) (1) · Literatura de Exorcismo Davídica (1) · O Pergaminho de Cobre (3Q15) e o Tesouro do Templo (1) · O Rolo da Guerra e a Batalha contra Belial (1) · Os Terapeutas (Filo de Alexandria) (1) · Painel sobre os Manuscritos do Mar Morto (Debate Moderno) (1) |
 | 6 | Miguel, o Bravo | — |
 | 6 | Reino Normando da Sicília | — |
+| 6 | Risorgimento | — |
 | 6 | Sacro Império Romano-Germânico | — |
 | 5 | China | China antiga (4) · Curiosidades da História Chinesa (1) |
-| 5 | Condottieri | Companhias Livres (4) |
 | 5 | Cátaros | Escrituras Cátaras (Visão de Isaías e Ceia Secreta de João) (1) · O Debate sobre a Existência Histórica dos Cátaros (1) · O Livro dos Dois Princípios (Liber de Duobus Principiis) (1) · Teologia Cátara (O Pai-Nosso Cátaro) (1) |
 | 5 | Dinastia Qing | Koxinga (2) · Conquista de Xinjiang (1) |
 | 5 | Guerra Anglo-Espanhola | — |
 | 5 | Guerra Polaco-Sueca | Guerra da Lituânia (1) · Guerra da Livônia (1) · Guerra da Prússia Real (1) · Prelúdio (1) |
 | 5 | Guerra de Independência da Grécia | — |
-| 5 | Guerra dos Sete Anos | Guerra Franco-Indígena (3) |
 | 5 | Guerras da Borgonha | — |
 | 5 | Guerras Árabe-Israelenses | — |
 | 5 | Harald Hardrada | — |
 | 5 | Hunos | — |
 | 5 | Império Parta | — |
 | 5 | Império Russo | Colonização Russa da América (1) · Conquista da Sibéria (1) · Gannibal (1) |
+| 5 | Lenda Arturiana | — |
 | 5 | Marinha Britânica | — |
 | 5 | Núbia | Invasão Núbia do Egito (Piye) (1) · Invasão Romana da Núbia (1) |
 | 5 | Origens da guerra | — |
@@ -512,18 +523,18 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 5 | Vida cortesã | Torneios (2) · Caça real (1) · Cortes Ocidentais (1) · Cortes Orientais (1) |
 | 5 | Índia Britânica | Companhia das Índias Orientais (2) · Rebelião Indiana de 1857 (1) |
 | 4 | Aleister Crowley | Absinthe e o Bairro Francês de Nova Orleans (1918) (2) · Boleskine House (2) |
+| 4 | Anábase dos Dez Mil | — |
 | 4 | Casa de Habsburgo | — |
 | 4 | Celtas antigos | — |
 | 4 | Conflito Israel-Hezbollah | — |
 | 4 | Conquistadores | Expedição de Narváez (1) |
 | 4 | Etruscos | — |
 | 4 | Formação das Monarquias Nacionais | Magna Carta (1) |
-| 4 | Guerra Anglo-Americana de 1812 | Tecumseh (1) |
+| 4 | Guerra Civil Espanhola | Prelúdio da Segunda Guerra (2) |
 | 4 | Idade de Ouro Islâmica | — |
 | 4 | Império Cazar | Guerras Árabe-Cazares (2) |
 | 4 | Inklings (Lewis e Tolkien) | C.S. Lewis (2) · J.R.R. Tolkien (2) |
 | 4 | Invasões Magiares | — |
-| 4 | Lenda Arturiana | — |
 | 4 | Marinha | — |
 | 4 | Máfia | Máfia Americana (1) · Máfia Siciliana (1) · Tríades Chinesas (1) |
 | 4 | Olmecas | La Venta (1) · San Lorenzo (1) |
@@ -542,17 +553,14 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 3 | Dinastia Jin | Jin Oriental (2) · Jin Ocidental (1) |
 | 3 | Eslavos | Chegada aos Bálcãs (2) |
 | 3 | Grécia Arcaica | — |
-| 3 | Guerra Civil Espanhola | Prelúdio da Segunda Guerra (1) |
 | 3 | Guerra Otomano-Valáquia | — |
 | 3 | Guerra Romano-Seléucida | — |
-| 3 | Guerra Russo-Japonesa | — |
 | 3 | Guerra de Inverno (1939-1940) | — |
 | 3 | Guerra de Pontiac | — |
 | 3 | Guerra do Irã | — |
 | 3 | Guerras Hussitas | — |
 | 3 | História da Absinta | — |
 | 3 | História da Arte | Giotto (1) · Rembrandt (1) |
-| 3 | História da Prússia | — |
 | 3 | Império Hitita | Hititas (1) |
 | 3 | Império Sassânida | — |
 | 3 | Invasões Mongóis do Japão | — |
@@ -594,6 +602,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 2 | Guerra Soviético-Afegã | — |
 | 2 | Guerra das Rosas | — |
 | 2 | Guerras Iugoslavas | — |
+| 2 | Guerras Jacobitas | — |
 | 2 | Guerras de Independência Suíça | — |
 | 2 | Guerras do Ópio | — |
 | 2 | Herança de Roma | — |
@@ -607,6 +616,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 2 | Império Timúrida | — |
 | 2 | Império Wari | — |
 | 2 | Império do Mali | — |
+| 2 | Indianização do Sudeste Asiático | — |
 | 2 | Inquisição Espanhola | — |
 | 2 | Jakob Böhme | A Alquimia Espiritual de Böhme (1) · A Teosofia de Böhme e O Caminho a Cristo (1) |
 | 2 | Jogos de tabuleiro e cartas | — |
@@ -616,8 +626,11 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 2 | Marinha samurai | — |
 | 2 | Mercenários | — |
 | 2 | Mitraísmo | A Liturgia de Mitras (Ascensão Mística) (1) |
+| 2 | Mosqueteiros do Rei | — |
 | 2 | Mundo Medieval (Crusader Kings III) | — |
 | 2 | Primeira Guerra dos Barões | — |
+| 2 | Querela das Investiduras | — |
+| 2 | Rebelião Zanje | — |
 | 2 | Reino Ostrogodo | — |
 | 2 | Reino da Boêmia | — |
 | 2 | Reino de Mitani | Hurritas (povo) (1) |
@@ -636,7 +649,6 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Ainu | — |
 | 1 | Albânia Caucasiana | — |
 | 1 | Anne Conway | — |
-| 1 | Anábase dos Dez Mil | — |
 | 1 | Arameus | — |
 | 1 | Arthur Schopenhauer | — |
 | 1 | As Origens do Gótico (Estética e Horror) | — |
@@ -645,6 +657,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Baruch Spinoza | — |
 | 1 | Beócia antiga | — |
 | 1 | Blackbeard | — |
+| 1 | Budismo na China | — |
 | 1 | Budismo no Japão | — |
 | 1 | Cahokia | — |
 | 1 | Calendário Mesoamericano | — |
@@ -662,6 +675,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | China Moderna | — |
 | 1 | Cisma Sunita-Xiita | — |
 | 1 | Cisma entre Judaísmo e Cristianismo | — |
+| 1 | Colonialismo italiano | — |
 | 1 | Colonização Romana | — |
 | 1 | Colonização holandesa da Indonésia | — |
 | 1 | Comanches | — |
@@ -694,6 +708,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Espadas militares japonesas | — |
 | 1 | Espiritualismo Moderno | — |
 | 1 | Estados Neo-Hititas | — |
+| 1 | Exploração Polar | — |
 | 1 | Exército Negro da Hungria | — |
 | 1 | Família Imperial do Japão | — |
 | 1 | Francis Drake | — |
@@ -728,7 +743,6 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Guerra dos Nove Anos | — |
 | 1 | Guerras Civis do Sudão | — |
 | 1 | Guerras Galo-Romanas | — |
-| 1 | Guerras Jacobitas | — |
 | 1 | Guerras Sírias | — |
 | 1 | Guerras da Chechênia | Primeira Guerra da Chechênia (1) |
 | 1 | Guerras do Decão | — |
@@ -737,6 +751,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Hashashins | — |
 | 1 | História da Bíblia | — |
 | 1 | História da Pimenta | — |
+| 1 | História da pirataria | — |
 | 1 | História dos videogames | — |
 | 1 | Hohokam | — |
 | 1 | Hussardos Alados | — |
@@ -772,8 +787,8 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Moche | — |
 | 1 | Moldávia de Estêvão, o Grande | — |
 | 1 | Mormonismo | — |
-| 1 | Mosqueteiros do Rei | — |
 | 1 | Muisca | — |
+| 1 | Mundo persianizado | — |
 | 1 | Nanman | — |
 | 1 | Nazca | — |
 | 1 | Ninjutsu | — |
@@ -794,10 +809,8 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Pseudociência e Conspirações | — |
 | 1 | Puyi | — |
 | 1 | Pânico Satânico | — |
-| 1 | Querela das Investiduras | — |
 | 1 | Quipu | — |
 | 1 | Rebelião Percy (1403) | — |
-| 1 | Rebelião Zanje | — |
 | 1 | Rebeliões Huguenotes | — |
 | 1 | Reforma Eleitoral de 1832 | — |
 | 1 | Reino Borgonhão | — |
@@ -806,8 +819,10 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Reino Nabateu | — |
 | 1 | Reino Visigodo | — |
 | 1 | Reino da Armênia | — |
+| 1 | Reino da Geórgia | — |
 | 1 | Reino de Aksum | — |
 | 1 | Reino de Anitta (Precursor Hitita) | — |
+| 1 | Reino de Comagena | — |
 | 1 | Reino de Ryukyu | — |
 | 1 | Reino de Urartu | — |
 | 1 | Reino do Bósporo | — |
@@ -818,7 +833,6 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Revolta dos Macabeus | — |
 | 1 | Revolução Alemã | — |
 | 1 | Revolução Iraniana | — |
-| 1 | Risorgimento | — |
 | 1 | Rússia Medieval | — |
 | 1 | Segunda Guerra Civil Sudanesa | — |
 | 1 | Segunda Guerra da Chechênia | — |
@@ -853,6 +867,35 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 1 | Çatalhöyük | — |
 
 ### Sobreposições ainda por resolver
+
+**Aberto em 03/12/2026, pelo `/aprovar` dos lotes 250-267.** Quatro pendências
+novas, nenhuma bloqueante:
+
+- **Duas entradas novas na lista de CANDIDATAS do `conferir_regiao.py`**, vindas
+  do acervo de membro: `Guerra do Peloponeso` (a tabela impõe `Grécia` e
+  sobrescreve 2 de 24 linhas — a expedição à Sicília, que é `Itália`, e o
+  gambito persa, que é `Anatólia`) e `Guerras Médicas` (impõe `Grécia` e
+  sobrescreve 1 de 27 — a Revolta Jônica, que é `Anatólia`). Nos dois casos a
+  minoria está **certa** e, por serem posteriores a 500 a.C., tirar a entrada
+  **não reordenaria nada** — a `chave()` não usa a região depois da virada, só o
+  rótulo mudaria. Não mexi porque alterar o modelo não é escopo do `/aprovar` e
+  porque a planilha de referência de 290 linhas cobre só as duas primeiras eras,
+  logo a medição é cega aqui. Decisão para uma passada de modelo, com ablação de
+  uma em uma.
+- **Três temas de pirataria convivem:** `História da pirataria` (novo,
+  cross-era, pan-oceânico), `Época Dourada da Pirataria` (1650-1730) e `Piratas
+  Berberes` (1500-1830). Cada um tem razão de ser, mas é o cheiro de "três
+  temas-raiz para o mesmo assunto" que o `protocolo.md` registra.
+- **O Império Gupta (320-550) está em `Civilização do Vale do Indo > Índia
+  antiga`**, que é onde a fusão de 26/11/2026 pôs a antiguidade indiana.
+  Historicamente estranho: a civilização do Indo é de 3300-1300 a.C. O conserto
+  seria um tema-raiz próprio para a Índia clássica, e isso mexe em linha travada
+  de ciclo antigo.
+- **Duas pontas de faixa curtas por limite de tema, não por evidência:** o
+  `Subak` balinês entrou em `Indianização do Sudeste Asiático` com 800-1500, mas
+  o sistema existe até hoje; e os `Copts` ficaram em 100-641, da cristianização
+  do Egito à conquista árabe, mas o vídeo pode seguir até os coptas atuais. As
+  duas sem descrição nenhuma.
 
 **Triagem de 26/11/2026.** Com o `conferir_travadas.py`, "a linha está travada"
 deixou de ser motivo para não corrigir — então as sobreposições foram separadas
@@ -3232,13 +3275,21 @@ dentro do ciclo, é `Comentário Político Contemporâneo`.
 
 ---
 
-## Estado atual (17/11/2026)
+## Estado atual (03/12/2026)
 
-5567 linhas, ordenadas de 20000 a.C. a 2026.
+6017 linhas, ordenadas de 20000 a.C. a 2026. **0 `revisar`** — todas travadas.
+
+O ciclo de 03/12/2026 acrescentou 450 linhas de um acervo de tipo novo: a
+playlist de **vídeos exclusivos de membro** do Kings and Generals (lotes
+250-267), coletada com `coletar.py --incluir-exclusivos` depois de o humano
+assinar o canal. Esgotamento provado item por item — 453 na playlist = 450
+catalogados + 3 em `descartados.txt` (teaser, trailer/Short e live) — e o
+`auditar.py` confirma 0 desconhecidos. Treze termos novos, listados na Lista C.
+Relato completo no `canais.json`.
 
 | | |
 |---|---|
-| canais | `Kings and Generals` 1042 (lotes 0-76, encerrado) · `Thersites the Historian` 689 (lotes 40-75, encerrado) · `Ancient Americas` 48 (lotes 77-78, encerrado) · `Historia Civilis` 79 (lotes 79-82, encerrado) · `Cambrian Chronicles` 38 (lotes 83-84, encerrado) · `The History of Rome (Mike Duncan)` 36 (lotes 85-86, encerrado — playlist explícita, não canal) · `The History of Byzantium Podcast` 394 (lotes 87-102, encerrado — esgotou a coleta no lote 102) · `SandRhoman History` 153 (lotes 103-109, encerrado — esgotou a coleta no lote 109) · `The Shogunate` 285 (lotes 110-121, encerrado — esgotou a coleta no lote 121, confirmado por uma coleta seguinte com 0 vídeos novos em 304 percorridos) · `The Histories` 21 (lote 122, encerrado — canal só tem 21 vídeos longos publicados, todos já coletados; uma segunda coleta confirmou 0 novos) · `GatesOfKilikien` 29 (lotes 123-124, encerrado — canal esgotado, confirmado por uma coleta seguinte com 0 vídeos novos nos mesmos 29 percorridos) · `Revolutions (Mike Duncan)` 350 (lotes 125-138, encerrado — playlist explícita, não canal, mesmo padrão do History of Rome; canal esgotado, confirmado por duas coletas seguidas com 0 vídeos novos nos mesmos 350 percorridos) · `Magistra Vitae` 41 (lotes 139-140 e 231, encerrado — canal só tinha 46 vídeos no total, esgotado; história romana/grega/cartaginesa pré-imperial; lote 231 é uma revisita de 1 vídeo, publicado em 10/08/2026, aprovada e travada no mesmo dia) · `Ryan M Reeves` 195 (lotes 141-148, encerrado — canal esgotado, confirmado por uma coleta seguinte com 0 vídeos novos em 210 percorridos) · `HistoryMarche` 245 (lotes 149-158, encerrado — esgotou a coleta, confirmado por uma coleta seguinte com 0 vídeos novos em 373 percorridos; o lote 158 já tinha vindo como mini-lote de 20, sinal de esgotamento próximo) · `History with Cy` 225 (lotes 159-167, encerrado — esgotou a coleta, 0 vídeos novos em 255 percorridos após o lote 167; primeiro canal do catálogo dedicado ao Antigo Oriente Próximo/Egito pré-clássico em profundidade) · `Epic History` 96 (lotes 168-171, encerrado — 0 vídeos novos em 353 percorridos após o lote 171; canal generalista de documentários narrados sobre Guerras Napoleônicas, Alexandre o Grande, Belisário/Justiniano, Cruzadas, Primeira Guerra Mundial, História da Rússia, Programa Apollo e diversos temas avulsos) · `Invicta` 300 (lotes 172-183, encerrado em 08/08/2026 por decisão humana, NÃO por esgotamento — ver `canais.json` — canal de documentários em 3D/reconstruções ("True Size of..."), séries "Units of History" e "How They Did It", Warhammer 40k/Star Wars/Duna/LOTR como ruído de ficção recorrente, Terceira Guerra Púnica, Guerras Greco-Púnicas na Sicília, Guerra Jugurtina, Guerras Germânicas de Roma (Avenging Varus), Harald Hardrada, Cruzadas, Império do Mali, Guerra de Inverno finlandesa e diversos temas avulsos; três ciclos aprovados, 172-175, 176-179 e 180-183, todos em 08/08/2026) · `History of Philosophy Without Any Gaps Podcast` 766 (lotes 184-214, `encerrado` em 09/08/2026 — podcast de Peter Adamson, primeiro canal de filosofia do catálogo. **A série numerada principal, HoP, está esgotada**: o lote 214 (mini-lote de 16 vídeos) terminou no próprio `HoP 001 - Thales`, o primeiro episódio do podcast inteiro, e duas coletas seguintes confirmaram 0 vídeos novos nos mesmos 768 percorridos. A coleta reversa cobriu o núcleo clássico grego inteiro (pré-socráticos, Sócrates, Platão, Aristóteles) e a Antiguidade Tardia pagã (Neoplatonismo, de Plotino a Proclo) antes de esgotar. Nove domínios/séries documentados ao todo: HoP (esgotado), Pré-Socráticos, Platão, Aristóteles, Filosofia Helenística e Romana, Neoplatonismo Tardo-Antigo, Cristianismo Primitivo, Filosofia Islâmica, Filosofia Judaica Medieval, HPI (indiana, coberta por inteiro), HAP (africana, ainda não esgotada) e HPC (chinesa clássica, sem aparecer desde o lote 199 — pode ter conteúdo restante não alcançado). **Decisão do humano em 10/08/2026: encerrado formalmente**, não mantido em pausa — mesmo sendo podcast ativo, "esgotado" aqui significava só "em dia com tudo que existe até agora"; reabrir quando publicar episódio novo é `python coletar.py "@HistoryofPhilosophywithoutGaps"`. Evidência excepcionalmente magra: descrições de 1-2 frases, zero capítulos, a maioria dos vídeos sem nenhuma data própria — a maioria das linhas datadas por busca externa)  · `ESOTERICA` 383 (lotes 215-230, `encerrado` em 10/08/2026 — primeiro canal de esoterismo/ocultismo do catálogo, Dr. Justin Sledge. Cobre magia ritual, hermetismo, gnosticismo, cabala, demonologia, alquimia e a vida de ocultistas/filósofos-limítrofes históricos (Agripa, Paracelso, Trithemius, John Dee, Crowley, Bureus, Newton, Spinoza, Bataille). **Esgotamento real confirmado** no lote 230 (mini-lote de 8), por uma coleta seguinte com 0 vídeos novos em 505 percorridos — **decisão do humano em 10/08/2026: encerrado formalmente** (mesma decisão do HoP), não mantido em pausa. Todos os lotes 215-230 travados, 0 `revisar`) |
+| canais | `Kings and Generals` 1042 (lotes 0-76, encerrado) · `Thersites the Historian` 689 (lotes 40-75, encerrado) · `Ancient Americas` 48 (lotes 77-78, encerrado) · `Historia Civilis` 79 (lotes 79-82, encerrado) · `Cambrian Chronicles` 38 (lotes 83-84, encerrado) · `The History of Rome (Mike Duncan)` 36 (lotes 85-86, encerrado — playlist explícita, não canal) · `The History of Byzantium Podcast` 394 (lotes 87-102, encerrado — esgotou a coleta no lote 102) · `SandRhoman History` 153 (lotes 103-109, encerrado — esgotou a coleta no lote 109) · `The Shogunate` 285 (lotes 110-121, encerrado — esgotou a coleta no lote 121, confirmado por uma coleta seguinte com 0 vídeos novos em 304 percorridos) · `The Histories` 21 (lote 122, encerrado — canal só tem 21 vídeos longos publicados, todos já coletados; uma segunda coleta confirmou 0 novos) · `GatesOfKilikien` 29 (lotes 123-124, encerrado — canal esgotado, confirmado por uma coleta seguinte com 0 vídeos novos nos mesmos 29 percorridos) · `Revolutions (Mike Duncan)` 350 (lotes 125-138, encerrado — playlist explícita, não canal, mesmo padrão do History of Rome; canal esgotado, confirmado por duas coletas seguidas com 0 vídeos novos nos mesmos 350 percorridos) · `Magistra Vitae` 41 (lotes 139-140 e 231, encerrado — canal só tinha 46 vídeos no total, esgotado; história romana/grega/cartaginesa pré-imperial; lote 231 é uma revisita de 1 vídeo, publicado em 10/08/2026, aprovada e travada no mesmo dia) · `Ryan M Reeves` 195 (lotes 141-148, encerrado — canal esgotado, confirmado por uma coleta seguinte com 0 vídeos novos em 210 percorridos) · `HistoryMarche` 245 (lotes 149-158, encerrado — esgotou a coleta, confirmado por uma coleta seguinte com 0 vídeos novos em 373 percorridos; o lote 158 já tinha vindo como mini-lote de 20, sinal de esgotamento próximo) · `History with Cy` 225 (lotes 159-167, encerrado — esgotou a coleta, 0 vídeos novos em 255 percorridos após o lote 167; primeiro canal do catálogo dedicado ao Antigo Oriente Próximo/Egito pré-clássico em profundidade) · `Epic History` 96 (lotes 168-171, encerrado — 0 vídeos novos em 353 percorridos após o lote 171; canal generalista de documentários narrados sobre Guerras Napoleônicas, Alexandre o Grande, Belisário/Justiniano, Cruzadas, Primeira Guerra Mundial, História da Rússia, Programa Apollo e diversos temas avulsos) · `Invicta` 300 (lotes 172-183, encerrado em 08/08/2026 por decisão humana, NÃO por esgotamento — ver `canais.json` — canal de documentários em 3D/reconstruções ("True Size of..."), séries "Units of History" e "How They Did It", Warhammer 40k/Star Wars/Duna/LOTR como ruído de ficção recorrente, Terceira Guerra Púnica, Guerras Greco-Púnicas na Sicília, Guerra Jugurtina, Guerras Germânicas de Roma (Avenging Varus), Harald Hardrada, Cruzadas, Império do Mali, Guerra de Inverno finlandesa e diversos temas avulsos; três ciclos aprovados, 172-175, 176-179 e 180-183, todos em 08/08/2026) · `History of Philosophy Without Any Gaps Podcast` 766 (lotes 184-214, `encerrado` em 09/08/2026 — podcast de Peter Adamson, primeiro canal de filosofia do catálogo. **A série numerada principal, HoP, está esgotada**: o lote 214 (mini-lote de 16 vídeos) terminou no próprio `HoP 001 - Thales`, o primeiro episódio do podcast inteiro, e duas coletas seguintes confirmaram 0 vídeos novos nos mesmos 768 percorridos. A coleta reversa cobriu o núcleo clássico grego inteiro (pré-socráticos, Sócrates, Platão, Aristóteles) e a Antiguidade Tardia pagã (Neoplatonismo, de Plotino a Proclo) antes de esgotar. Nove domínios/séries documentados ao todo: HoP (esgotado), Pré-Socráticos, Platão, Aristóteles, Filosofia Helenística e Romana, Neoplatonismo Tardo-Antigo, Cristianismo Primitivo, Filosofia Islâmica, Filosofia Judaica Medieval, HPI (indiana, coberta por inteiro), HAP (africana, ainda não esgotada) e HPC (chinesa clássica, sem aparecer desde o lote 199 — pode ter conteúdo restante não alcançado). **Decisão do humano em 10/08/2026: encerrado formalmente**, não mantido em pausa — mesmo sendo podcast ativo, "esgotado" aqui significava só "em dia com tudo que existe até agora"; reabrir quando publicar episódio novo é `python coletar.py "@HistoryofPhilosophywithoutGaps"`. Evidência excepcionalmente magra: descrições de 1-2 frases, zero capítulos, a maioria dos vídeos sem nenhuma data própria — a maioria das linhas datadas por busca externa)  · `ESOTERICA` 383 (lotes 215-230, `encerrado` em 10/08/2026 — primeiro canal de esoterismo/ocultismo do catálogo, Dr. Justin Sledge. Cobre magia ritual, hermetismo, gnosticismo, cabala, demonologia, alquimia e a vida de ocultistas/filósofos-limítrofes históricos (Agripa, Paracelso, Trithemius, John Dee, Crowley, Bureus, Newton, Spinoza, Bataille). **Esgotamento real confirmado** no lote 230 (mini-lote de 8), por uma coleta seguinte com 0 vídeos novos em 505 percorridos — **decisão do humano em 10/08/2026: encerrado formalmente** (mesma decisão do HoP), não mantido em pausa. Todos os lotes 215-230 travados, 0 `revisar`) · `Kings and Generals (Membros)` 450 (lotes 250-267, `encerrado` em 03/12/2026 — **não é um canal: é a playlist pública `Members-only videos` do próprio K&G**, adotada em 28/11/2026 depois de o humano assinar o canal. Esgotamento provado item por item: 453 itens na playlist = 450 catalogados + 3 em `descartados.txt` (um teaser, um trailer que também é Short de 142s e uma live), com o `auditar.py` na chave da playlist confirmando 0 desconhecidos, 0 novos e 0 antigos — aqui o esgotamento **não** é circular como no acervo antigo do Invicta, porque playlist explícita nunca liga a parada antecipada e a lista é finita. 278 `alta` (62%), 161 `média`, 9 `chute`, 2 `n/a`; só 2 `Extra` em 450 linhas. **A evidência é a pior do catálogo**: 100% dos vídeos sem nenhuma tag, 99% sem capítulos, e a descrição vira `Previous episode:` depois de limpar os links — sobra título, data de publicação e duração. Duas coisas salvaram o ciclo: a **convenção de 84 anos** do canal nas séries semana-a-semana (publica cada episódio exatamente 84 anos depois da semana que trata, conferido na série pública e no conteúdo) e **espelhar a linha pública** quando o vídeo de membro tem gêmea já catalogada — isso corrigiu seis escolhas minhas. Parte do acervo é **acesso antecipado**: o intervalo entre o vídeo de membro e a versão pública vai de 19 dias a 695 dias, e o duplicado foi aceito por decisão explícita do humano. Cinco séries em que a embalagem do canal aponta para um tema e o assunto para outro — `Russian Civil War` (os três primeiros episódios não são a guerra civil), `Persian Wars` (#1 e #2 são conquistas aquemênidas), `War of Austrian Succession` (Culloden é levante jacobita), os prelúdios do `Eastern Front` (#0.1 é Primeira Guerra) e `Sulla`. Cinco dossiês de parada em `paradas/parada-250-253.md` a `parada-266-267.md`) |
 | lotes 0-39 | 25 cada, salvo 0 (85) · 1 (7) · 6 (24) |
 | lotes 40-75 | 40 (10) · 41 (8) · 42 (15) · 43 (16) · 44 (17) · 45 (13) · 46 (17) · 47 (11) · 48 (13) · 49 (19) · 50 (6) · 51 (10) · 52 (15) · 53 (14) · 54 (10) · 55 (13) · 56 (16) · 57 (25) · 58 (25) · 59 (25) · 60 (25) · 61 (25) · 62 (25) · 63 (25) · 64 (25) · 65 (25) · 66 (25) · 67 (25) · 68 (25) · 69 (25) · 70 (25) · 71 (25) · 72 (25) · 73 (25) · 74 (25) · 75 (16) |
 | lotes 76-78 | 76 (1) · 77 (25) · 78 (23) |
@@ -3285,11 +3336,16 @@ dentro do ciclo, é `Comentário Político Contemporâneo`.
 | lotes 240-243 | 240 (7) · 241 (2) · 242 (1) · 243 (3) — The Shogunate, The Histories, GatesOfKilikien e Magistra Vitae, parada e aprovação em 17/11/2026 |
 | lotes 244-247 | 244 (5) · 245 (7) · 246 (9) · 247 (3) — Ryan M Reeves, HistoryMarche, History with Cy e Invicta, parada e aprovação em 17/11/2026 |
 | lotes 248-249 | 248 (15) · 249 (14) — History of Philosophy Without Any Gaps e ESOTERICA — encerra a reabertura, parada e aprovação em 17/11/2026 |
-| status | 5567 `ok` · 0 `revisar` |
-| confiança | 1210 alta · 1713 média · 1792 chute · 852 n/a |
-| travadas | 5495 |
-| temas-raiz | 525 · regiões: 60 |
-| rótulos | 635 `Extra` · 217 `Aleatório` · 633 `Panorama` · 4082 na escada do ponto médio |
+| lotes 250-253 | 25 cada — Kings and Generals (Membros), primeira rodada do acervo de membro; parada em 03/12/2026 |
+| lotes 254-257 | 25 cada — parada em 03/12/2026 |
+| lotes 258-261 | 25 cada — parada em 03/12/2026 |
+| lotes 262-265 | 25 cada — parada em 03/12/2026 |
+| lotes 266-267 | 25 cada — rodada parcial que esgota a playlist; parada final e aprovação dos 18 lotes em 03/12/2026 |
+| status | 6017 `ok` · 0 `revisar` |
+| confiança | 1488 alta · 1876 média · 1801 chute · 852 n/a |
+| travadas | 5945 |
+| temas-raiz | 492 · regiões: 62 |
+| rótulos | 635 `Extra` · 217 `Aleatório` · 648 `Panorama` · 4517 na escada do ponto médio |
 | `descartados.txt` | 1540 ids |
 
 **Lotes 216-219 (100 linhas) travados na aprovação de 10/08/2026 — primeiro

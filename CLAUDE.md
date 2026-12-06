@@ -17,29 +17,23 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: 21 canais, **todos encerrados**, e um `/aprovar` pendente
+## Estado: 21 canais, todos encerrados, **tudo aprovado e travado**
 
-`verificar.py` passa com **6017 linhas e 170 `revisar`**. **Nenhum canal está
-`em andamento`** — a próxima sessão precisa adotar um canal novo ou reabrir um
-dos 21 antes de rodar `/lote` ou `/rodada`.
+`verificar.py` (sem `--anterior`) confere limpo: **6017 linhas, 0 `revisar`,
+checklist ok**. **Nenhum canal está `em andamento`** — a próxima sessão precisa
+adotar um canal novo ou reabrir um dos 21 antes de rodar `/lote` ou `/rodada`.
 
-**AS 170 LINHAS EM `revisar` SÃO A PENDÊNCIA QUE IMPORTA.** São as 450 linhas do
-acervo de membros do K&G (lotes 250-267), onde o **`/aprovar` nunca rodou**. Só
-2 estão travadas, e são os dois `Extra`. Com o canal encerrado o loop de coleta
-para e a parada deixa de disparar — é exatamente assim que as 109 linhas órfãs
-do K&G público aconteceram. O `/aprovar` sobre os 18 lotes também incorpora os
-**12 termos novos** ao `vocabulario-canonico.md` e regenera a Lista C. Os termos:
-temas-raiz `Anarquia Inglesa`, `Guerra de Sucessão Austríaca`, `História da
-pirataria`, `Exploração Polar`, `Reino de Comagena`, `Indianização do Sudeste
-Asiático`, `Reino da Geórgia`, `Budismo na China`, `Mundo persianizado`;
-subtemas `Conquista romana da Itália`, `Filipe II`, `Frente Siberiana`, `Frente
-do Cáucaso`, `Frente Norte`, `Comunas italianas`, `Mahābhārata`.
+O `/aprovar` dos lotes 250-267 rodou em 03/12/2026 sobre as 450 linhas do acervo
+de membro do K&G: travou todas, incorporou **13 termos novos** à Lista C (482 →
+492 temas-raiz, 1112 subtemas) e aplicou **uma correção antes da trava** —
+`frbQr9L4TrA` ("Risorgimento #5 - Colonization of Africa") estava em
+`Risorgimento` com faixa 1882-1912, e o Risorgimento acaba em 1871; foi para o
+tema-raiz novo `Colonialismo italiano`, que o catálogo não tinha.
 
-As cinco paradas do acervo estão em `paradas/parada-250-253.md` até
-`parada-266-267.md`. O relato completo do canal, com as armadilhas e as linhas
-em que o assunto pode estar errado, está no `canais.json` — 8 mil caracteres,
-leia antes de mexer nessas linhas. O K&G público tem 4 vídeos novos e 209
-antigos pendentes (ver Ressalvas).
+As cinco paradas estão em `paradas/parada-250-253.md` até `parada-266-267.md`, e
+o relato completo do canal no `canais.json` — 8 mil caracteres com as armadilhas,
+o acesso antecipado e as cinco linhas em que o **assunto** pode estar errado.
+O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
@@ -149,6 +143,14 @@ linha antiga.
   `ordenar.py` só sabia apontar para Mesopotâmia — 18 linhas foram
   reclassificadas. Ver a armadilha "fundir um tema geográfico dentro de um
   tema temático" no `protocolo.md`.
+- **Quatro pendências de vocabulário abertas pelo `/aprovar` de 03/12/2026**,
+  nenhuma bloqueante, todas em `vocabulario-canonico.md`, "Sobreposições ainda
+  por resolver": duas entradas novas de CANDIDATAS no `conferir_regiao.py`
+  (`Guerra do Peloponeso` sobrescreve 2 de 24 e `Guerras Médicas` 1 de 27, com a
+  minoria **certa** nos dois casos — e, por serem posteriores a 500 a.C., tirar a
+  entrada não reordenaria nada, só mudaria o rótulo); três temas de pirataria
+  convivendo; o Império Gupta sentado em `Civilização do Vale do Indo > Índia
+  antiga`; e duas pontas de faixa curtas por limite de tema (`Subak`, `Copts`).
 - **A Lista C do `vocabulario-canonico.md` não cobre os lotes 107-109**
   (SandRhoman History). Antes de propor um tema que pode já existir, confira o
   `observacoes` desse canal em `canais.json`.
