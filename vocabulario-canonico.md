@@ -351,9 +351,11 @@ só a vontade de simetria. Ver a armadilha "padrão de aspecto" no
 
 ---
 
-## Lista C — Tema e Subtema (492 temas-raiz)
+## Lista C — Tema e Subtema (493 temas-raiz)
 
-Regenerada em 03/12/2026, no `/aprovar` dos lotes 250-267 (acervo de membro do Kings and Generals, 450 linhas): **482 → 492 temas-raiz**, 1104 → **1112 subtemas**. Treze termos novos para 450 linhas — o catálogo de 5567 linhas já cobria quase tudo, e isso é a lição operacional do ciclo. **Temas-raiz:** `Anarquia Inglesa` (com qualificador de propósito, para não colidir com o subtema `Justiniano II e a Anarquia`), `Guerra de Sucessão Austríaca` (grafia `de Sucessão` para bater com a Espanhola), `História da pirataria` (transversal, no padrão de `História da Alimentação`), `Exploração Polar`, `Reino de Comagena`, `Indianização do Sudeste Asiático`, `Reino da Geórgia`, `Budismo na China`, `Mundo persianizado`, `Colonialismo italiano` (criado no próprio `/aprovar`, ao corrigir a linha `frbQr9L4TrA`, que estava em `Risorgimento` com faixa 1882-1912 — o Risorgimento acaba em 1871). **Subtemas:** `Conquista romana da Itália` (República Romana), `Filipe II` (Macedônia Antiga — subtema e não tema-raiz, para não criar por simetria com `Alexandre, o Grande`), `Frente Siberiana`, `Frente do Cáucaso` e `Frente Norte` (Guerra Civil Russa, no padrão de `Frente Ucraniana` que o tema já usava), `Comunas italianas` (Vida urbana — evitando o nome `Comuna` sozinho, que colidiria com `Comuna de Paris`), `Mahābhārata` (Historiografia, no padrão de `Guerra de Troia` para pergunta de historicidade).
+Regenerada em 06/12/2026, na aprovação das pendências: **492 → 493 temas-raiz** com a entrada de `Império Gupta`, que tirou dois vídeos do Gupta de dentro de `Civilização do Vale do Indo` (ver "Sobreposições ainda por resolver"). **1112 subtemas**, contados como pares (tema, subtema) — é a contagem que este documento sempre usou. Contados por nome distinto dão 1103, porque um mesmo nome de subtema pode viver sob temas diferentes; o `regerar_lista_c.py` imprime as duas de propósito, para ninguém ler uma regressão que não existe.
+
+A regeneração anterior foi em 03/12/2026, no `/aprovar` dos lotes 250-267 (acervo de membro do Kings and Generals, 450 linhas): **482 → 492 temas-raiz**, 1104 → **1112 subtemas**. Treze termos novos para 450 linhas — o catálogo de 5567 linhas já cobria quase tudo, e isso é a lição operacional do ciclo. **Temas-raiz:** `Anarquia Inglesa` (com qualificador de propósito, para não colidir com o subtema `Justiniano II e a Anarquia`), `Guerra de Sucessão Austríaca` (grafia `de Sucessão` para bater com a Espanhola), `História da pirataria` (transversal, no padrão de `História da Alimentação`), `Exploração Polar`, `Reino de Comagena`, `Indianização do Sudeste Asiático`, `Reino da Geórgia`, `Budismo na China`, `Mundo persianizado`, `Colonialismo italiano` (criado no próprio `/aprovar`, ao corrigir a linha `frbQr9L4TrA`, que estava em `Risorgimento` com faixa 1882-1912 — o Risorgimento acaba em 1871). **Subtemas:** `Conquista romana da Itália` (República Romana), `Filipe II` (Macedônia Antiga — subtema e não tema-raiz, para não criar por simetria com `Alexandre, o Grande`), `Frente Siberiana`, `Frente do Cáucaso` e `Frente Norte` (Guerra Civil Russa, no padrão de `Frente Ucraniana` que o tema já usava), `Comunas italianas` (Vida urbana — evitando o nome `Comuna` sozinho, que colidiria com `Comuna de Paris`), `Mahābhārata` (Historiografia, no padrão de `Guerra de Troia` para pergunta de historicidade).
 
 **Termos que o ciclo evitou criar, e é o que mais vale saber:** a série `Sulla` de quatro episódios ia virar tema-raiz e o catálogo já tinha o subtema `Sula`, com a grafia portuguesa, sob `República Romana`; a `Albigensian Crusade` de cinco episódios já tinha `Cruzadas > Cruzada Albigense`; a `Anabasis` de Xenofonte já tinha `Anábase dos Dez Mil`; o d'Artagnan já tinha `Mosqueteiros do Rei`; o John Hawkwood já tinha `Condottieri > Companhias Livres`; o Lancelot já tinha `Lenda Arturiana`; a Rebelião Zanje e a Querela das Investiduras já eram temas-raiz. **Procure antes de criar.**
 
@@ -464,7 +466,6 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 11 | História dos Feriados | Halloween (2) · Advento (1) · Ação de Graças (1) · Dia das Mães (1) · Papai Noel (1) · Presentes de Natal (1) · Páscoa (1) · Silent Night (canção) (1) |
 | 11 | Papado | Borgias (1) · Concílio Vaticano I (1) · Escavações do Túmulo de São Pedro (1) · Grande Cisma do Ocidente (1) · Leão Magno (1) · Papado de Avinhão (1) · Pio XII e a Segunda Guerra Mundial (1) |
 | 11 | Teoria da Revolução | — |
-| 10 | Civilização do Vale do Indo | Índia antiga (4) · Idade Védica (1) |
 | 10 | Comuna de Paris | — |
 | 10 | Grande Guerra do Norte | — |
 | 10 | Guerra dos Oitenta Anos | — |
@@ -476,6 +477,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 9 | Guerra dos Sete Anos | Guerra Franco-Indígena (4) |
 | 9 | Guerras Italianas | — |
 | 8 | Anarquia Inglesa | — |
+| 8 | Civilização do Vale do Indo | Índia antiga (2) · Idade Védica (1) |
 | 8 | Colapso da Idade do Bronze | — |
 | 8 | Feudalismo | — |
 | 8 | Gladiadores | — |
@@ -609,6 +611,7 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 | 2 | História da Alimentação | — |
 | 2 | História do Iêmen | Insurgência Huthi (1) |
 | 2 | Ilírios | Grande Revolta Ilíria (1) |
+| 2 | Império Gupta | — |
 | 2 | Império Gurida | — |
 | 2 | Império Meda | — |
 | 2 | Império Mogol | Akbar, o Grande (1) · Malik Ambar (1) |
@@ -868,34 +871,45 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 
 ### Sobreposições ainda por resolver
 
-**Aberto em 03/12/2026, pelo `/aprovar` dos lotes 250-267.** Quatro pendências
-novas, nenhuma bloqueante:
+**Triagem de 06/12/2026 ("aprovar as pendências").** As quatro pendências que o
+`/aprovar` de 03/12/2026 abriu foram decididas: duas aplicadas, duas mantidas
+com o motivo escrito. **Decidir "não fazer" é decisão** — o que não vale é deixar
+a pendência sem resposta.
 
-- **Duas entradas novas na lista de CANDIDATAS do `conferir_regiao.py`**, vindas
-  do acervo de membro: `Guerra do Peloponeso` (a tabela impõe `Grécia` e
-  sobrescreve 2 de 24 linhas — a expedição à Sicília, que é `Itália`, e o
-  gambito persa, que é `Anatólia`) e `Guerras Médicas` (impõe `Grécia` e
-  sobrescreve 1 de 27 — a Revolta Jônica, que é `Anatólia`). Nos dois casos a
-  minoria está **certa** e, por serem posteriores a 500 a.C., tirar a entrada
-  **não reordenaria nada** — a `chave()` não usa a região depois da virada, só o
-  rótulo mudaria. Não mexi porque alterar o modelo não é escopo do `/aprovar` e
-  porque a planilha de referência de 290 linhas cobre só as duas primeiras eras,
-  logo a medição é cega aqui. Decisão para uma passada de modelo, com ablação de
-  uma em uma.
-- **Três temas de pirataria convivem:** `História da pirataria` (novo,
-  cross-era, pan-oceânico), `Época Dourada da Pirataria` (1650-1730) e `Piratas
-  Berberes` (1500-1830). Cada um tem razão de ser, mas é o cheiro de "três
-  temas-raiz para o mesmo assunto" que o `protocolo.md` registra.
-- **O Império Gupta (320-550) está em `Civilização do Vale do Indo > Índia
-  antiga`**, que é onde a fusão de 26/11/2026 pôs a antiguidade indiana.
-  Historicamente estranho: a civilização do Indo é de 3300-1300 a.C. O conserto
-  seria um tema-raiz próprio para a Índia clássica, e isso mexe em linha travada
-  de ciclo antigo.
-- **Duas pontas de faixa curtas por limite de tema, não por evidência:** o
-  `Subak` balinês entrou em `Indianização do Sudeste Asiático` com 800-1500, mas
-  o sistema existe até hoje; e os `Copts` ficaram em 100-641, da cristianização
-  do Egito à conquista árabe, mas o vídeo pode seguir até os coptas atuais. As
-  duas sem descrição nenhuma.
+- ~~**Duas entradas novas na lista de CANDIDATAS do `conferir_regiao.py`**~~ —
+  **RESOLVIDA: as duas saíram.** `Guerra do Peloponeso` impunha `Grécia` e
+  sobrescrevia 2 de 24 linhas (a expedição à Sicília, que é `Itália`, e o gambito
+  persa, que é `Anatólia`); `Guerras Médicas` impunha `Grécia` e sobrescrevia 1
+  de 27 (a Revolta Jônica, que é `Anatólia`). A ablação, uma em uma, deu o que a
+  teoria previa e por isso autorizou a remoção: **zero** linha mudou de posição,
+  **zero** acerto de região, **zero** em concordância de pares — só +4 trechos
+  contíguos, que é rótulo e não ordem. Pelo critério de 26/11/2026, trecho
+  contíguo comprado mentindo sobre o lugar não vale nada. As CANDIDATAS voltaram
+  de 6 para as 4 que a medição manda ficar.
+- ~~**O Império Gupta dentro de `Civilização do Vale do Indo`**~~ —
+  **RESOLVIDA: tema-raiz novo `Império Gupta`, 2 linhas.** A medição mostrou que
+  o estrago da fusão era menor do que parecia: das 10 linhas do tema, só as duas
+  do Gupta (320-550) estavam historicamente erradas; as outras oito — a
+  civilização do Indo, a invasão ária e a Idade Védica — cabem onde estão. As
+  duas estavam travadas, de ciclos diferentes (lotes 9 e 267), e foram corrigidas
+  com o `conferir_travadas.py` confirmando que só elas mudaram.
+- **Três temas de pirataria convivem, e continuam convivendo.** `História da
+  pirataria` (cross-era, pan-oceânico), `Época Dourada da Pirataria` (Atlântico,
+  1650-1730) e `Piratas Berberes` (Norte da África, 1500-1830). **Não é o cheiro
+  de "três temas-raiz para o mesmo assunto"** que o `protocolo.md` registra:
+  aquele é sobre temas que cobrem o *mesmo* recorte. Aqui há **um transversal
+  mais dois de época fechada**, que é o arranjo que o catálogo já usa em
+  `Evolução da guerra` ao lado de guerras específicas e em `História da
+  Alimentação` ao lado de linhas de cultivo. Fundir os três perderia o recorte
+  que dá nome a cada um.
+- **Duas pontas de faixa curtas por limite de tema, e ficam curtas.** O `Subak`
+  balinês (800-1500, sob `Indianização do Sudeste Asiático`) e os `Copts`
+  (100-641, sob `Cristianismo Primitivo`) tratam de coisas que existem até hoje.
+  **Esticar a ponta seria inferência, e é exatamente o que a armadilha "ponta de
+  faixa não se estende por inferência" proíbe:** os dois vídeos não têm descrição
+  nenhuma, então não há como saber até onde eles vão. A faixa atual é o que a
+  evidência sustenta; a ressalva está na `notas` de cada linha. Se um dia o canal
+  puser descrição, revise.
 
 **Triagem de 26/11/2026.** Com o `conferir_travadas.py`, "a linha está travada"
 deixou de ser motivo para não corrigir — então as sobreposições foram separadas
@@ -3344,7 +3358,7 @@ Relato completo no `canais.json`.
 | status | 6017 `ok` · 0 `revisar` |
 | confiança | 1488 alta · 1876 média · 1801 chute · 852 n/a |
 | travadas | 5945 |
-| temas-raiz | 492 · regiões: 62 |
+| temas-raiz | 493 · regiões: 62 |
 | rótulos | 635 `Extra` · 217 `Aleatório` · 648 `Panorama` · 4517 na escada do ponto médio |
 | `descartados.txt` | 1540 ids |
 

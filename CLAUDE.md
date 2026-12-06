@@ -143,14 +143,18 @@ linha antiga.
   `ordenar.py` só sabia apontar para Mesopotâmia — 18 linhas foram
   reclassificadas. Ver a armadilha "fundir um tema geográfico dentro de um
   tema temático" no `protocolo.md`.
-- **Quatro pendências de vocabulário abertas pelo `/aprovar` de 03/12/2026**,
-  nenhuma bloqueante, todas em `vocabulario-canonico.md`, "Sobreposições ainda
-  por resolver": duas entradas novas de CANDIDATAS no `conferir_regiao.py`
-  (`Guerra do Peloponeso` sobrescreve 2 de 24 e `Guerras Médicas` 1 de 27, com a
-  minoria **certa** nos dois casos — e, por serem posteriores a 500 a.C., tirar a
-  entrada não reordenaria nada, só mudaria o rótulo); três temas de pirataria
-  convivendo; o Império Gupta sentado em `Civilização do Vale do Indo > Índia
-  antiga`; e duas pontas de faixa curtas por limite de tema (`Subak`, `Copts`).
+- **As quatro pendências do `/aprovar` foram decididas em 06/12/2026** — duas
+  aplicadas, duas mantidas com motivo escrito, todas em
+  `vocabulario-canonico.md`, "Sobreposições ainda por resolver". **Saíram** da
+  `REGIAO_POR_TEMA` as entradas `Guerra do Peloponeso` e `Guerras Médicas`: a
+  ablação uma em uma deu zero mudança de posição, zero acerto de região e zero em
+  pares, só +4 trechos contíguos — rótulo, não ordem. **Entrou** o tema-raiz
+  `Império Gupta`, que tirou 2 linhas travadas de dentro de `Civilização do Vale
+  do Indo` (ver a armadilha "fundir um tema dentro de outro pode criar um
+  tema-pai anacrônico" no `protocolo.md`). **Ficaram como estão**, com o motivo
+  registrado: os três temas de pirataria (um transversal mais dois de época
+  fechada, que é o arranjo que o catálogo já usa) e as pontas de faixa do `Subak`
+  e dos `Copts` (esticar seria inferência, e os dois vídeos não têm descrição).
 - **A Lista C do `vocabulario-canonico.md` não cobre os lotes 107-109**
   (SandRhoman History). Antes de propor um tema que pode já existir, confira o
   `observacoes` desse canal em `canais.json`.
@@ -366,11 +370,20 @@ e ninguém consegue ver quais linhas entraram em cada lote. Nunca editar o `.csv
 | `conferir_travadas.py` | confere que só as linhas e células autorizadas mudaram | sempre que mexer em linha travada |
 | `conferir_regiao.py` | reparte a `REGIAO_POR_TEMA` em portadoras, redundantes e candidatas | ao mexer no modelo; depois de fundir temas |
 | `conferir_duplicata.py` | acha a gêmea pública de um vídeo de membro (substring do miolo do título) | ao catalogar acervo de membro |
+| `regerar_lista_c.py` | reescreve a tabela da Lista C no `vocabulario-canonico.md` a partir da planilha | todo `/aprovar` |
 
 Nenhum deles escreve na planilha, menos o `gravar.py` e o `aplicar_merge.py`
 (este só com aprovação por escrito, e seguido do `conferir_travadas.py`). O
-`auditar.py` não
+`regerar_lista_c.py` escreve no `vocabulario-canonico.md`, só na tabela da Lista
+C. O `auditar.py` não
 escreve em arquivo nenhum — nem em `catalogados.txt`, nem em `descartados.txt`.
+
+**O `regerar_lista_c.py` só existe no repo desde 06/12/2026.** Antes ele vivia no
+temp do sistema e foi apagado por limpeza de rotina, no meio de um `/aprovar` —
+tive que reescrevê-lo. Ferramenta que o loop usa mora no repo. Ele imprime as
+contagens de subtema dos **dois** jeitos (pares tema+subtema, e nomes distintos)
+porque o documento usa a de pares: imprimir só uma faz a próxima pessoa ler uma
+regressão que não existe.
 
 A cada quatro lotes, uma parada: validação de vocabulário, fact-check por amostra
 e **cinco linhas sorteadas apresentadas ao humano** com a evidência ao lado.

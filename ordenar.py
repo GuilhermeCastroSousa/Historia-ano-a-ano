@@ -161,8 +161,13 @@ REGIAO_POR_TEMA = {
     "Atenas Antiga": "Grécia", "Esparta": "Grécia", "Corinto": "Grécia",
     "Argos antiga": "Grécia", "Tessália antiga": "Grécia",
     "Beócia antiga": "Grécia", "Egina": "Grécia", "Samos": "Grécia",
-    "Delfos": "Grécia", "Guerras Médicas": "Grécia",
-    "Guerra do Peloponeso": "Grécia", "Guerra Lelantina": "Grécia",
+    # 'Guerras Médicas' e 'Guerra do Peloponeso' saíram em 06/12/2026, pelo mesmo
+    # critério das 19 de 26/11/2026: o conteúdo viaja e a Região já dizia onde.
+    # A expedição à Sicília é Itália, o gambito persa e a Revolta Jônica são
+    # Anatólia — 3 linhas em 51. Ablação: zero mudança de posição, zero acerto de
+    # região, zero em pares; só +4 trechos contíguos, que é o rótulo e não a ordem.
+    "Delfos": "Grécia",
+    "Guerra Lelantina": "Grécia",
     "Religião Grega": "Grécia", "Macedônia Antiga": "Grécia",
     "Épiro antigo": "Grécia", "Cultura Cicládica": "Grécia",
     "Colonização grega": "Magna Grécia", "Reinos de Chipre": "Chipre",

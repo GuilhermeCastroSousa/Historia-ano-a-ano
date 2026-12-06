@@ -983,6 +983,33 @@ antigo no subtema seria ruído, e o problema só aparece quando o rename alarga 
 tema. **O que fica é a conferência:** depois de qualquer fusão ou renomeação,
 rode o `conferir_regiao.py` e leia o balde "SEM LINHA".
 
+**Fundir um tema dentro de outro pode criar um tema-pai anacrônico — e o nome do
+pai passa a mentir sobre as linhas que ele herdou.** Achado em 06/12/2026, ao
+aprovar as pendências. A camada A1, em 26/11/2026, fundiu `Índia antiga` em
+`Civilização do Vale do Indo`. A fusão tinha evidência a favor (o humano fez o
+mesmo na maioria das linhas que revisou) e passou os dois portões. Mas o
+resultado foi que **a civilização do Indo, de 3300-1300 a.C., virou o tema-pai de
+um império de 320-550 d.C.** — 1600 anos de distância. O Império Gupta ficou
+sentado dentro da Idade do Bronze.
+
+**Por que nenhum portão pegou:** o `verificar.py` confere que o `Século/Período`
+bate com a escada, e batia — a linha estava rotulada corretamente como 320-550.
+O `ordenar.py` confere a derivação, e derivava bem. Nenhum dos dois compara o
+**nome do tema** com os **anos das linhas dele**. É um erro de vocabulário que
+passa por invariante de dado.
+
+A varredura que acha isso é de três linhas e vale rodar depois de qualquer fusão:
+para cada tema, compare a faixa das linhas que ele tinha antes com a faixa das
+que ele ganhou. No caso do Gupta a distância era de 1600 anos.
+
+**Mas meça o estrago antes de desfazer a fusão.** O instinto era reverter a
+camada A1 para a Índia, e isso teria mexido em 10 linhas travadas. A contagem
+mostrou que **só 2 estavam erradas**: os dois vídeos do Gupta. As outras oito — a
+civilização do Indo, a invasão ária e a Idade Védica — cabem onde estão, porque a
+Idade Védica é a sucessora imediata do Indo e o catálogo trata as duas como um
+arco. O conserto certo foi um tema-raiz novo para as 2, não desfazer a fusão das
+10. Lição: **uma fusão errada no limite não é uma fusão errada.**
+
 **Quando o vídeo de membro tem gêmea pública já catalogada, espelhe a linha —
 não reclassifique do zero.** Achado em 03/12/2026, nos 18 lotes do acervo de
 membro do Kings and Generals. Parte desse acervo é **acesso antecipado**: o
