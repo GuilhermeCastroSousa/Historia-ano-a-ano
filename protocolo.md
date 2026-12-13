@@ -320,6 +320,23 @@ decisões pendentes, bugs abertos e termos aguardando aprovação.
 
 ## Armadilhas conhecidas
 
+**Palheiro montado errado numa varredura de vocabulário.** Na parada dos lotes
+283-286 escrevi, na hora, uma varredura para saber se um subtema já existia:
+montei o palheiro como `'%s | %s' % (tema, subtema)` e casei `^Guerra dos Trinta
+Anos$` contra ele. Âncora de início e fim num palheiro concatenado **nunca** casa,
+então a varredura devolveu "NADA" para um tema com 11 linhas no catálogo — e eu
+li "NADA" como "não existe". Daí nasceu `Intervenção Dinamarquesa`, sinônima de
+uma `Fase Dinamarquesa` que estava lá desde o lote 105.
+
+É a terceira varredura de verificação que mente neste projeto, e a segunda na
+mesma rodada de quatro lotes (ver a armadilha seguinte). **O conserto não é um
+regex melhor: é rodar o `consultar.py`**, que existe exatamente para varrer Tema,
+Subtema e Título da planilha inteira e cujo output já diz em qual coluna bateu.
+Varredura escrita na hora para decidir vocabulário serve para conferir o
+resultado do `consultar.py`, nunca para substituí-lo. E o `consultar.py` quer o
+**radical**, não o termo inteiro: foi `Dinamarquesa` que achou as duas, e
+`Sociedade` que mostrou que `Roma antiga > Sociedade Romana` já tinha 21 linhas.
+
 **Regex míope na CHECAGEM, não só no parser.** O projeto já registra duas vezes
 o detector de datas cego (anos de três dígitos, `centuries` no plural). No
 `/aprovar` de 13/12/2026 a mesma cegueira apareceu num lugar novo: escrevi, na

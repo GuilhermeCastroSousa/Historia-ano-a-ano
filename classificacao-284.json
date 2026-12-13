@@ -1,0 +1,253 @@
+[
+  {
+    "video_id": "bX9SVkixxtk",
+    "Ano": "2112 a.C. - 1894 a.C.",
+    "Regiao": "Oriente Médio",
+    "Tema": "Mesopotâmia Antiga",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O 'Renascimento Sumério' é a Terceira Dinastia de Ur (2112-2004 a.C.) e os reinos amoritas que a sucedem vão até a ascensão de Babilônia (1894 a.C.). Sem subtema: o catálogo tem 'Período Paleobabilônico' para o que vem depois e 'Império Acadiano' para o que vem antes, mas nada para Ur III."
+  },
+  {
+    "video_id": "KIh1v7MiyVM",
+    "Ano": "522 a.C.",
+    "Regiao": "Irã",
+    "Tema": "Império Aquemênida",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'The Greatest Lie in History' é a tomada do poder por Dario I em 522 a.C. e a versão dele na inscrição de Behistun — o episódio do falso Esmérdis/Bardiya. Tema e Região espelhados das 10 linhas existentes."
+  },
+  {
+    "video_id": "2QBA6ZPmj3Q",
+    "Ano": "280 a.C. - 275 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Guerra Pírrica",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Guerra Pírrica vai de 280 a 275 a.C. Reaproveita o par que o catálogo JÁ TEM com exatamente essa faixa — não precisou de termo novo."
+  },
+  {
+    "video_id": "T4IS2MAGgAY",
+    "Ano": "135 a.C. - 132 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Guerras Servis",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Primeira Guerra Servil, na Sicília, vai de 135 a 132 a.C. Mesmo subtema novo que a Segunda Guerra Servil estreou no lote 283 — este é o episódio anterior da mesma série."
+  },
+  {
+    "video_id": "FVaADXhnxuE",
+    "Ano": "53 a.C.",
+    "Mes": "6",
+    "Dias": "9",
+    "Regiao": "Oriente Médio",
+    "Tema": "Império Parta",
+    "Subtema": "Guerras Romano-Partas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: Carras, 53 a.C. — a batalha é de 09/06/53 a.C., em que Crasso morre. SUBTEMA NOVO 'Guerras Romano-Partas' (revisar): o catálogo tem o tema-raiz 'Império Parta' (5 linhas, Irã) mas nada sobre o conflito com Roma. Região 'Oriente Médio' e não 'Irã': Carras fica na Mesopotâmia alta."
+  },
+  {
+    "video_id": "ueI0Vmb5C70",
+    "Ano": "52 a.C.",
+    "Regiao": "França",
+    "Tema": "República Romana",
+    "Subtema": "Guerra da Gália",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Alésia, 52 a.C. Subtema espelhado das 23 linhas existentes."
+  },
+  {
+    "video_id": "5xxUc3T1_As",
+    "Ano": "60",
+    "Regiao": "Inglaterra",
+    "Tema": "Império Romano",
+    "Subtema": "Britânia romana",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Watling Street, 60 d.C. — a batalha que encerra a revolta de Boudica. Subtema e Região espelhados das 6 linhas existentes (42-69). O catálogo já tem uma linha de 60-61 na Inglaterra em 'Dinastia júlio-claudiana', provavelmente o panorama da revolta."
+  },
+  {
+    "video_id": "tEXmNlEQPeg",
+    "Ano": "217",
+    "Regiao": "Oriente Médio",
+    "Tema": "Império Parta",
+    "Subtema": "Guerras Romano-Partas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título: Nísibis, 217 d.C. — a última grande batalha romano-parta, logo após a morte de Caracala. Mesmo subtema novo de Carras, neste mesmo lote. ATENÇÃO: a descrição cita a guerra de 602-628 entre sassânidas e bizantinos, que é de OUTRO vídeo."
+  },
+  {
+    "video_id": "RaQ4sSe-dGM",
+    "Ano": "266 - 306",
+    "Regiao": "China",
+    "Tema": "Dinastia Jin",
+    "Subtema": "Jin Ocidental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Jin Ocidental é proclamada em 266 e a Guerra dos Oito Príncipes vai de 291 a 306. SUBTEMA NOVO 'Jin Ocidental' (revisar), simétrico ao 'Jin Oriental' que o catálogo já tem no mesmo tema-raiz (317-373)."
+  },
+  {
+    "video_id": "bFpQjWtpHcM",
+    "Ano": "350 - 469",
+    "Regiao": "Europa",
+    "Tema": "Hunos",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Da aparição dos hunos a oeste do Volga (c. 350) ao fim do império após a morte dos filhos de Átila (469) — a descrição confirma que o vídeo vai até 'the aftermath of Attila's death and the fall of the Hunnic empire'. Tema e Região espelhados das 5 linhas existentes (370-560); esta começa antes, porque o assunto é justamente a origem."
+  },
+  {
+    "video_id": "PRr44d-3gsg",
+    "Ano": "988 - 1204",
+    "Regiao": "Turquia",
+    "Tema": "Império Bizantino",
+    "Subtema": "Guarda Varegue",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Guarda Varegue é formada por Basílio II em 988 e desaparece com a queda de Constantinopla na Quarta Cruzada (1204). Reaproveita o subtema que o catálogo JÁ TEM (900-989) — esta linha cobre a guarda em si, não a pré-história dela."
+  },
+  {
+    "video_id": "kHTLBHt3zUM",
+    "Ano": "1187 - 1189",
+    "Regiao": "Oriente Médio",
+    "Tema": "Cruzadas",
+    "Subtema": "Terceira Cruzada",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A descrição dá a ponta inicial: a queda de Jerusalém para Saladino, em 1187. A final é a partida das hostes em 1189, quando começa o cerco de Acre — que é o episódio seguinte, catalogado no lote 283."
+  },
+  {
+    "video_id": "7FxBjEbEPX0",
+    "Ano": "1274 - 1281",
+    "Regiao": "Japão",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título: 1274 e 1281. O catálogo já tem duas linhas nessa mesma faixa, tema e Região (lotes 14 e 32), mas são sobre a defesa samurai; esta é a narrativa das campanhas. Ids diferentes, assuntos vizinhos — não é duplicata."
+  },
+  {
+    "video_id": "5ic_zqSkwsI",
+    "Ano": "1541 - 1552",
+    "Regiao": "Hungria",
+    "Tema": "Império Otomano",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título e na descrição: Buda em 1541 e Eger em 1552. Mesma advertência dos outros episódios da série otomana: a descrição recicla a lista Krbava/Otranto/Chaldiran, que são de OUTROS vídeos."
+  },
+  {
+    "video_id": "LnyIsZoVwlQ",
+    "Ano": "1537",
+    "Regiao": "Bálcãs",
+    "Tema": "Império Otomano",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Gorjani e Castelnuovo, 1537. Região 'Bálcãs': Gorjani fica na Croácia e Castelnuovo (Herceg Novi) em Montenegro. Mesma advertência da lista reciclada Krbava/Otranto/Chaldiran na descrição."
+  },
+  {
+    "video_id": "ZIEU_um0GfQ",
+    "Ano": "1620",
+    "Mes": "11",
+    "Dias": "8",
+    "Regiao": "Leste Europeu",
+    "Tema": "Guerra dos Trinta Anos",
+    "Subtema": "Fase Boêmia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: a Montanha Branca, 1620 — a batalha é de 08/11/1620, perto de Praga. Região 'Leste Europeu' e não 'Alemanha': das 3 linhas do subtema, uma já usa 'Leste Europeu', e a Boêmia não é Alemanha. O catálogo não tem região para a Europa Central."
+  },
+  {
+    "video_id": "GDd_2tbt_A8",
+    "Ano": "1626 - 1629",
+    "Regiao": "Alemanha",
+    "Tema": "Guerra dos Trinta Anos",
+    "Subtema": "Intervenção Dinamarquesa",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Faixa no título: 1626-1629 — de Lutter à Paz de Lübeck. SUBTEMA NOVO 'Intervenção Dinamarquesa' (revisar), simétrico à 'Intervenção Sueca' e à 'Fase Boêmia' que o catálogo já tem no mesmo tema-raiz; cronologicamente fica entre as duas."
+  },
+  {
+    "video_id": "2aVshthzRuk",
+    "Ano": "1600 - 1620",
+    "Regiao": "Japão",
+    "Tema": "Xogunato do Japão",
+    "Subtema": "Período Edo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. William Adams chega ao Japão em 1600, vira conselheiro de Tokugawa Ieyasu e morre em 1620 — a faixa é a estada dele. Vai para 'Período Edo' e não 'Sengoku Jidai' porque a chegada coincide com Sekigahara e o serviço dele é todo sob o xogunato."
+  },
+  {
+    "video_id": "k9h4jOerIdc",
+    "Ano": "1809",
+    "Mes": "4",
+    "Dias": "22",
+    "Regiao": "Alemanha",
+    "Tema": "Guerras Napoleônicas",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Eckmühl, 1809 — a batalha é de 22/04/1809, na Baviera. Parte da Guerra da Quinta Coalizão."
+  },
+  {
+    "video_id": "tPmYpSVsLto",
+    "Ano": "1809",
+    "Mes": "5",
+    "Dias": "21",
+    "Regiao": "Áustria",
+    "Tema": "Guerras Napoleônicas",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Aspern-Essling, 1809 — a batalha é de 21-22/05/1809, perto de Viena, a primeira derrota de Napoleão em pessoa. A descrição nomeia a Quinta Coalizão."
+  },
+  {
+    "video_id": "IeAPkEl8hHg",
+    "Ano": "1915",
+    "Mes": "4",
+    "Regiao": "Turquia",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: a campanha de Galípoli de 1915, cujos desembarques são de 25/04/1915. Mês preenchido, sem dia, porque a campanha dura até janeiro de 1916. Região 'Turquia'."
+  },
+  {
+    "video_id": "CaIi-3huRLE",
+    "Ano": "1948",
+    "Mes": "5",
+    "Regiao": "Judeia",
+    "Tema": "Guerras Árabe-Israelenses",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a Primeira Guerra Árabe-Israelense, 1948 — começa em 15/05/1948, no dia seguinte à declaração de independência. Mês preenchido, sem dia, porque a guerra vai até 1949. Região 'Judeia', como a outra linha não-egípcia do tema. ATENÇÃO: a descrição cita a Guerra dos Seis Dias de 1967, que é de OUTRO vídeo."
+  },
+  {
+    "video_id": "2uwl0xEtwAI",
+    "Ano": "1950",
+    "Mes": "8",
+    "Regiao": "Coreia",
+    "Tema": "Guerra da Coreia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: 1950 — o avanço norte-coreano ao sul e o perímetro de Pusan, de agosto a setembro de 1950. Fica logo antes de Inchon, catalogado no lote 283."
+  },
+  {
+    "video_id": "DPxyCuzFGOQ",
+    "Ano": "1974",
+    "Mes": "7",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Guerra Fria",
+    "Subtema": "Crise de Chipre",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: a crise de Chipre de 1974 — o golpe é de 15/07 e a invasão turca de 20/07/1974. SUBTEMA NOVO 'Crise de Chipre' (revisar): o catálogo só tinha 'Guerra Fria > Macarthismo'. Região 'Mediterrâneo', como as outras linhas de Chipre ('Reinos de Chipre' e 'Império Otomano > Guerra de Chipre'); não há termo 'Chipre' na Lista B."
+  },
+  {
+    "video_id": "QD3fC39a1C0",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Estados Unidos",
+    "Tema": "Resenhas de ficção",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Ficção: análise da Batalha de Winterfell em Game of Thrones. Espelha as 43 linhas que o catálogo já tem no tema, todas em Ano '*' e período 'Aleatório'; Região 'Estados Unidos' como as 5 que não são de mídia japonesa."
+  }
+]

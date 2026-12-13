@@ -1,0 +1,259 @@
+[
+  {
+    "video_id": "gJF_lYSREgc",
+    "Ano": "1894 a.C. - 1750 a.C.",
+    "Regiao": "Oriente Médio",
+    "Tema": "Mesopotâmia Antiga",
+    "Subtema": "Período Paleobabilônico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Da fundação da dinastia amorita de Babilônia (1894 a.C.) à morte de Hamurabi (1750 a.C.). Subtema espelhado das 6 linhas que o catálogo já tem."
+  },
+  {
+    "video_id": "BVDZjLjIasA",
+    "Ano": "197 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "República Romana",
+    "Subtema": "Guerras Macedônicas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título: Cinocéfalas, 197 a.C. SUBTEMA NOVO 'Guerras Macedônicas' (revisar), pelo padrão com que o catálogo dá subtema a cada guerra da República (Púnicas, Gália). Não usei 'Macedônia Antiga', que existe com 8 linhas, porque o assunto é a intervenção romana. A descrição cita a batalha de Calínico de 171 a.C., que é de OUTRO vídeo da série."
+  },
+  {
+    "video_id": "59HLvgN8d4Q",
+    "Ano": "214 a.C. - 205 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "República Romana",
+    "Subtema": "Guerras Macedônicas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'First Roman Intervention in the Hellenic Affairs' é a Primeira Guerra Macedônica, de 214 a 205 a.C. (Paz de Fenice). Mesmo subtema novo do episódio de Cinocéfalas neste lote."
+  },
+  {
+    "video_id": "jhLXhrOiLmk",
+    "Ano": "104 a.C. - 100 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Guerras Servis",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Segunda Guerra Servil, na Sicília, vai de 104 a 100 a.C. SUBTEMA NOVO 'Guerras Servis' (revisar): o catálogo não tinha nada de revolta de escravos na Roma antiga — os temas com 'escravo' são o comércio eslavo e o tráfico transatlântico, outra coisa. Região 'Itália' porque é o que o catálogo usa para a Sicília republicana."
+  },
+  {
+    "video_id": "CqLgzHxlxKk",
+    "Ano": "509 a.C. - 27 a.C.",
+    "Regiao": "Itália",
+    "Tema": "Roma antiga",
+    "Subtema": "Exército Romano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio temático sobre poliorcética romana, da série 'Roman Armies and Tactics'. Faixa, tema, subtema e Região espelhados das 32 linhas que o catálogo já tem no par."
+  },
+  {
+    "video_id": "koVj0GwBWt8",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Roma antiga",
+    "Subtema": "Comércio Romano",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Panorama temático das relações e contatos entre Roma e a China, sem evento datável. Espelha a irmã direta que o catálogo já tem no mesmo par: 'How Far East Did the Romans Go? (India, Vietnam, China?)' (lote 172), também Ano '*', período 'Extra' e Região 'Global'. As 4 linhas do subtema são todas assim."
+  },
+  {
+    "video_id": "WzGrRWfExJM",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Roma antiga",
+    "Subtema": "Comércio Romano",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Mesmo arranjo do episódio irmão de comércio neste lote: panorama das rotas entre Roma, a Índia e os indo-partas, sem evento datável."
+  },
+  {
+    "video_id": "UtQCfQmhdNU",
+    "Ano": "235 - 284",
+    "Regiao": "Itália",
+    "Tema": "Império Romano",
+    "Subtema": "Crise do Século III",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Crise do Terceiro Século vai do assassinato de Severo Alexandre (235) à ascensão de Diocleciano (284). Subtema e Região espelhados das 10 linhas que o catálogo já tem (9 em 'Itália')."
+  },
+  {
+    "video_id": "JJWddbCUZLQ",
+    "Ano": "440 - 560",
+    "Regiao": "Ásia Central",
+    "Tema": "Heftalitas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Os Hunos Brancos (heftalitas) aparecem na Báctria por volta de 440 e são desfeitos pela aliança sassânida-gökturk por volta de 560. TEMA-RAIZ NOVO 'Heftalitas' (revisar): o catálogo não tinha nada deles — procurei por 'heftalita', 'hunos brancos', Sassânida e Pérsia na planilha inteira. Segue o padrão com que o catálogo dá raiz própria a povos da estepe, como 'Confederação Xiongnu'."
+  },
+  {
+    "video_id": "BChpoa_IuQs",
+    "Ano": "552 - 744",
+    "Regiao": "Ásia Central",
+    "Tema": "Canato Göktürk",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Canato Turco vai da revolta de Bumin contra os rouran (552) ao fim do segundo canato (744). TEMA-RAIZ NOVO 'Canato Göktürk' (revisar), pelo mesmo padrão da 'Confederação Xiongnu'; o catálogo só tinha 'Estepe Eurasiática' (2 linhas), genérico demais. A forma em português precisa de decisão: 'Canato Göktürk', 'Canato Turco' ou 'Khaganato Turco'."
+  },
+  {
+    "video_id": "x3QEQ7na1DA",
+    "Ano": "811",
+    "Mes": "7",
+    "Dias": "26",
+    "Regiao": "Bálcãs",
+    "Tema": "Primeiro Império Búlgaro",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Plisca, 811 — a batalha do passo de Vărbitsa é de 26/07/811, em que o cã Krum mata o imperador Nicéforo I. Tema e Região espelhados da linha que o catálogo já tem em 'Primeiro Império Búlgaro'. ATENÇÃO: a descrição fala do cerco omíada de Constantinopla em 717-718, que é de OUTRO vídeo."
+  },
+  {
+    "video_id": "PTcV-xegA0c",
+    "Ano": "813",
+    "Mes": "6",
+    "Dias": "22",
+    "Regiao": "Bálcãs",
+    "Tema": "Primeiro Império Búlgaro",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Versinikia, 813 — a batalha é de 22/06/813. A descrição confirma a sequência: é o rescaldo de Plisca (811), com Krum avançando. O episódio de Plisca está neste mesmo lote."
+  },
+  {
+    "video_id": "a2V50GGyXy8",
+    "Ano": "1189 - 1191",
+    "Regiao": "Oriente Médio",
+    "Tema": "Cruzadas",
+    "Subtema": "Terceira Cruzada",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A descrição dá a faixa: o cerco de Acre começa em 1189 e a cidade cai em 1191 (12 de julho). Tema, subtema e Região espelhados das 7 linhas existentes."
+  },
+  {
+    "video_id": "93Z3A_vmodc",
+    "Ano": "1191",
+    "Mes": "9",
+    "Dias": "7",
+    "Regiao": "Oriente Médio",
+    "Tema": "Cruzadas",
+    "Subtema": "Terceira Cruzada",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Arsuf, 1191 — a batalha é de 07/09/1191. A descrição a põe depois da queda de Acre, que é o episódio irmão neste mesmo lote."
+  },
+  {
+    "video_id": "rCtw2adDL3k",
+    "Ano": "1299",
+    "Regiao": "Índia",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Kili, 1299, entre o Canato Chagatai e o Sultanato de Déli. Região 'Índia' porque a série do canal usa o teatro de cada episódio; o catálogo não tem raiz para o Sultanato de Déli nem para o Chagatai."
+  },
+  {
+    "video_id": "ZQtfwjSMY3A",
+    "Ano": "1258 - 1288",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título: 1258-1288, confirmada pela descrição, que nomeia a batalha do rio Bach Dang de 1288. Região 'Sudeste Asiático', termo que o catálogo já usa. ATENÇÃO: a descrição também cita as invasões do Japão de 1274, que são de OUTRO vídeo."
+  },
+  {
+    "video_id": "t-s1K56UgM0",
+    "Ano": "1405 - 1433",
+    "Regiao": "China",
+    "Tema": "Dinastia Ming",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. As sete viagens da frota do tesouro de Zheng He vão de 1405 a 1433. TEMA-RAIZ NOVO 'Dinastia Ming' (revisar): o catálogo tem 'Dinastia Qing' com 3 pares, mas nada de Ming — procurei na planilha inteira, em Tema, Subtema e Título."
+  },
+  {
+    "video_id": "gcyzP8pxjJ8",
+    "Ano": "1565",
+    "Mes": "5",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Império Otomano",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: o Grande Cerco de Malta, 1565 — de maio a setembro. Mês preenchido no início do cerco; sem dia, porque o vídeo cobre os quatro meses. Região 'Mediterrâneo' para Malta. ATENÇÃO: a descrição lista Krbava, Otranto e Chaldiran, que são de OUTROS vídeos da série."
+  },
+  {
+    "video_id": "SilVXqdffw4",
+    "Ano": "1566",
+    "Mes": "8",
+    "Regiao": "Hungria",
+    "Tema": "Império Otomano",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Szigetvár, 1566 — o cerco vai de 06/08 a 08/09/1566, e Solimão I morre durante ele. Mês do início; sem dia, porque o vídeo cobre o cerco inteiro. Mesma advertência do Grande Cerco de Malta: a descrição recicla a lista Krbava/Otranto/Chaldiran."
+  },
+  {
+    "video_id": "56mj5OqcqdU",
+    "Ano": "1631",
+    "Mes": "9",
+    "Dias": "17",
+    "Regiao": "Alemanha",
+    "Tema": "Guerra dos Trinta Anos",
+    "Subtema": "Intervenção Sueca",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Breitenfeld, 1631 — a batalha é de 17/09/1631, a primeira grande vitória de Gustavo Adolfo. Subtema e Região espelhados das 9 linhas existentes."
+  },
+  {
+    "video_id": "gvbM9xO5LWI",
+    "Ano": "1632",
+    "Mes": "11",
+    "Dias": "16",
+    "Regiao": "Alemanha",
+    "Tema": "Guerra dos Trinta Anos",
+    "Subtema": "Intervenção Sueca",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Lützen, 1632 — a batalha é de 16/11/1632, em que Gustavo Adolfo morre. Fecha a Intervenção Sueca, cuja faixa no catálogo é 1611-1632."
+  },
+  {
+    "video_id": "zamiibdAyfw",
+    "Ano": "1643",
+    "Mes": "5",
+    "Dias": "19",
+    "Regiao": "França",
+    "Tema": "Guerra dos Trinta Anos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Rocroi, 1643 — a batalha é de 19/05/1643. Sem o subtema 'Intervenção Sueca': Rocroi é franco-espanhola, e a descrição diz isso ao citar o começo da Guerra Franco-Espanhola. ATENÇÃO: a descrição cita Lützen e Nördlingen (1634), que são de OUTROS vídeos — o de Lützen está neste mesmo lote."
+  },
+  {
+    "video_id": "Hh3G_HXnIWA",
+    "Ano": "1950",
+    "Mes": "9",
+    "Dias": "15",
+    "Regiao": "Coreia",
+    "Tema": "Guerra da Coreia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Inchon, 1950 — o desembarque é de 15/09/1950. Tema e Região espelhados da linha que o catálogo já tem (1951-1953); esta fica antes dela."
+  },
+  {
+    "video_id": "duQRGQeFkJw",
+    "Ano": "1950",
+    "Mes": "10",
+    "Regiao": "Coreia",
+    "Tema": "Guerra da Coreia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: a intervenção chinesa de 1950 — os voluntários do Exército Popular cruzam o Yalu em 19/10/1950. Mês preenchido, sem dia, porque o vídeo cobre a campanha e não um dia só."
+  },
+  {
+    "video_id": "82-lmGuTl_I",
+    "Ano": "1973",
+    "Mes": "10",
+    "Regiao": "Egito",
+    "Tema": "Guerras Árabe-Israelenses",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: a Guerra do Yom Kippur de 1973, que começa em 06/10. Mês preenchido, sem dia, porque o vídeo cobre a frente do Sinai inteira. Região 'Egito' como 4 das 5 linhas existentes do tema. O catálogo já tem uma linha de 1973 neste tema — provavelmente outra frente ou um panorama; não é duplicata de id."
+  }
+]

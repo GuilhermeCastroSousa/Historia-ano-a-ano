@@ -1,0 +1,249 @@
+[
+  {
+    "video_id": "MHpmLrWBjnM",
+    "Ano": "4500 a.C. - 2900 a.C.",
+    "Regiao": "Oriente Médio",
+    "Tema": "Mesopotâmia Antiga",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'Rise of Sumer: Cradle of Civilization' cobre do período de Uruk ao fim do Protodinástico. Sem subtema: o catálogo tem 'Panorama Sumério (curso)' (7000-2000 a.C.), mas aquele é material de curso do History with Cy e esta é uma narrativa do K&G."
+  },
+  {
+    "video_id": "evhDGp1KvPM",
+    "Ano": "2334 a.C. - 2154 a.C.",
+    "Regiao": "Oriente Médio",
+    "Tema": "Mesopotâmia Antiga",
+    "Subtema": "Império Acadiano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Império Acadiano vai de Sargão (2334 a.C.) ao colapso sob pressão dos gútios (2154 a.C.). Subtema espelhado das 3 linhas existentes."
+  },
+  {
+    "video_id": "Ed6UZtVTI64",
+    "Ano": "322 a.C. - 232 a.C.",
+    "Regiao": "Índia",
+    "Tema": "Império Máuria",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. De Chandragupta derrubando os Nanda (322 a.C.) à morte de Ashoka (232 a.C.). TEMA-RAIZ NOVO 'Império Máuria' (revisar): procurei 'máuria', 'maurya', 'ashoka' e 'asoka' em Tema, Subtema e Título na planilha inteira — nada. O catálogo tinha 'Império Gupta' e 'Civilização do Vale do Indo', mas nenhum Máuria."
+  },
+  {
+    "video_id": "_B0Wp-h0bFk",
+    "Ano": "307 a.C. - 272 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Épiro antigo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'Pyrrhus: Against Everyone' cobre a carreira inteira dele — primeira subida ao trono do Épiro (307 a.C.) até a morte em Argos (272 a.C.), incluindo Macedônia e Sicília. Fica em 'Épiro antigo' (4 linhas, 375-272 a.C.) e não na 'Guerra Pírrica', que o catálogo reserva à campanha italiana."
+  },
+  {
+    "video_id": "2EAcnatt5tQ",
+    "Ano": "307 a.C. - 281 a.C.",
+    "Regiao": "Grécia",
+    "Tema": "Épiro antigo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'Pyrrhus: Before Rome' é o recorte anterior à travessia para a Itália (280 a.C.): trono do Épiro, Ipso, Macedônia. Mesmo tema do 'Against Everyone' neste lote, faixa mais curta."
+  },
+  {
+    "video_id": "OpKg094sA_I",
+    "Ano": "280 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Guerra Pírrica",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Heracleia, 280 a.C. — a primeira batalha da Guerra Pírrica. Par espelhado da linha que o catálogo já tem com faixa 280-275 a.C."
+  },
+  {
+    "video_id": "9nD1KyD-j24",
+    "Ano": "280 a.C. - 275 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Guerra Pírrica",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. 'Pyrrhus vs. Romans and Carthaginians' é a campanha italiana e siciliana inteira, de 280 a 275 a.C. Mesma faixa da linha que o catálogo já tem no par."
+  },
+  {
+    "video_id": "brpk2TqOzh4",
+    "Ano": "52 a.C.",
+    "Regiao": "França",
+    "Tema": "República Romana",
+    "Subtema": "Guerra da Gália",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Gergóvia, 52 a.C. — a derrota de César antes de Alésia, que está no lote 283."
+  },
+  {
+    "video_id": "TrhMmnXsw9I",
+    "Ano": "55 a.C. - 54 a.C.",
+    "Regiao": "Europa Ocidental",
+    "Tema": "República Romana",
+    "Subtema": "Guerra da Gália",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição diz que entre 56 e 55 a.C. César venceu os vênetos e então partiu para novas campanhas — as duas expedições à Britânia são de 55 e 54 a.C., e a travessia do Reno de 55. Região 'Europa Ocidental' porque o vídeo cobre Britânia E Germânia; nenhuma região única serve."
+  },
+  {
+    "video_id": "HG77CHJEvUg",
+    "Ano": "27 a.C. - 312",
+    "Regiao": "Itália",
+    "Tema": "Roma antiga",
+    "Subtema": "Exército Romano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A Guarda Pretoriana vai da criação por Augusto (27 a.C.) à dissolução por Constantino depois da Ponte Mílvia (312). Mesma série 'Roman Armies and Tactics' do episódio de poliorcética (lote 283), mesmo par tema/subtema — mas DIVERGINDO da faixa que as 32 linhas do par usam (509-27 a.C., republicana), porque os pretorianos são uma instituição imperial."
+  },
+  {
+    "video_id": "S1cfOydQ5No",
+    "Ano": "16",
+    "Regiao": "Alemanha",
+    "Tema": "Guerras Germânicas de Roma",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Idistaviso e o Muro dos Angrivários, 16 d.C. — a campanha de Germânico. Tema e Região espelhados das 11 linhas existentes."
+  },
+  {
+    "video_id": "KE4hmrvZLIQ",
+    "Ano": "70",
+    "Regiao": "Judeia",
+    "Tema": "Cerco de Jerusalém (70 d.C.)",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: o cerco de Jerusalém, 70 d.C. A descrição dá o contexto — a Primeira Guerra Judaico-Romana começa em 66. Reaproveita o tema-raiz que o catálogo JÁ TEM com exatamente este nome e esta faixa."
+  },
+  {
+    "video_id": "BaCaFpAtm48",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Egito",
+    "Tema": "Roma antiga",
+    "Subtema": "Comércio Romano",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Panorama temático sobre a importância econômica do Egito para Roma — o abastecimento de grão —, sem evento datável. Mesmo par das outras linhas econômicas do catálogo; Região 'Egito' porque é o assunto."
+  },
+  {
+    "video_id": "iJGnnxPn7SU",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Roma antiga",
+    "Subtema": "Comércio Romano",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Panorama das rotas de comércio romanas com a África, sem evento datável. Mesmo arranjo dos episódios de comércio do lote 283."
+  },
+  {
+    "video_id": "eDTaOOVbxLs",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Roma antiga",
+    "Subtema": "Comércio Romano",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Panorama do comércio romano com a Índia e de como ele enriqueceu o império. Mesmo arranjo dos irmãos de comércio."
+  },
+  {
+    "video_id": "a1n0yNDODJI",
+    "Ano": "208",
+    "Regiao": "China",
+    "Tema": "Período dos Três Reinos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Penhascos Vermelhos e Jiangling, 208. Tema e Região espelhados das linhas existentes."
+  },
+  {
+    "video_id": "IsjKqvpZH2E",
+    "Ano": "195 - 200",
+    "Regiao": "China",
+    "Tema": "Período dos Três Reinos",
+    "Subtema": "Wu Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Sun Ce conquista o sudeste entre 195 e a morte dele em 200. SUBTEMA NOVO 'Wu Oriental' (revisar), simétrico a 'Shu Han' e 'Ascensão de Cao Cao', que o catálogo já tem no mesmo tema-raiz — os três reinos ficam com um subtema cada."
+  },
+  {
+    "video_id": "ZGo5ck2EEHg",
+    "Ano": "634",
+    "Mes": "8",
+    "Regiao": "Levante",
+    "Tema": "Califado Ortodoxo",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título: o cerco de Damasco, 634 — a cidade cai em setembro de 635 após o cerco iniciado em 634; o vídeo é sobre o cerco. TEMA-RAIZ NOVO 'Califado Ortodoxo' (revisar), paralelo ao 'Califado Abássida' e ao 'Califado Fatímida' que o catálogo já tem; procurei também 'ráxidun', 'conquistas árabes' e 'árabe-bizantino'. Região 'Levante' pela regra do vocabulário. A descrição recicla Talas e o cerco de Constantinopla de 717-718, que são de OUTROS vídeos."
+  },
+  {
+    "video_id": "QN535vSrvGg",
+    "Ano": "618 - 649",
+    "Regiao": "China",
+    "Tema": "Dinastia Tang",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Da fundação da Tang (618) à morte de Taizong (649). Reaproveita o tema-raiz que o catálogo já tem com 1 linha (874-884); esta fica bem antes dela."
+  },
+  {
+    "video_id": "fWcf9ur542o",
+    "Ano": "1529",
+    "Mes": "9",
+    "Regiao": "Áustria",
+    "Tema": "Império Otomano",
+    "Subtema": "Cercos de Viena",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: o cerco de Viena de 1529, de setembro a outubro. Reaproveita o subtema 'Cercos de Viena' que o catálogo já tem (3 linhas). Mesma advertência da lista reciclada Krbava/Otranto/Chaldiran."
+  },
+  {
+    "video_id": "QAME42prcGw",
+    "Ano": "1538",
+    "Mes": "9",
+    "Dias": "28",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Império Otomano",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição: Préveza, 1538 — a batalha naval é de 28/09/1538, entre a Liga Santa (Espanha, Habsburgos, Veneza, Gênova) e Barbarossa."
+  },
+  {
+    "video_id": "3e8Ms0pbPcw",
+    "Ano": "1982",
+    "Mes": "4",
+    "Regiao": "América do Sul",
+    "Tema": "Guerra das Malvinas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: a Guerra das Malvinas de 1982 — a invasão argentina é de 02/04/1982. TEMA-RAIZ NOVO 'Guerra das Malvinas' (revisar): procurei 'malvinas', 'falkland' e 'argentin' em Tema, Subtema e Título — nada. Região 'América do Sul', termo que o catálogo já usa; não há 'Atlântico Sul' na Lista B e 'Atlântico' existe mas é usado para a travessia."
+  },
+  {
+    "video_id": "y2Li_WrxBvc",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Estados Unidos",
+    "Tema": "Resenhas de ficção",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Ficção: a Batalha de Água Negra em Game of Thrones. Mesmo arranjo das 43 linhas do tema e do episódio de Winterfell, no lote 284."
+  },
+  {
+    "video_id": "ctHJ_vBTLdA",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Estados Unidos",
+    "Tema": "Resenhas de ficção",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Ficção: a Guerra dos Cinco Reis em Game of Thrones, com as batalhas do Forcalho Verde e Colina Sussurrante."
+  },
+  {
+    "video_id": "FmvSfXqYk7k",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Estados Unidos",
+    "Tema": "Resenhas de ficção",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Ficção: a Rebelião Fogonegro e a Batalha do Campo de Erva Vermelha, do passado de Westeros em Game of Thrones."
+  }
+]
