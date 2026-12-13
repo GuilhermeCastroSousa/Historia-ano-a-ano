@@ -1,0 +1,32 @@
+[
+  {
+    "video_id": "s4AsNcuAJrw",
+    "Ano": "63 a.C. - 51 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Crise da República tardia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "O título dá a ponta final: cônsul em 51 a.C. A ponta inicial vem do caso que a descrição e as tags nomeiam — o Pro Murena, em que Sulpício foi a acusação, de 63 a.C. Subtema espelhado do 'Quintus Lutatius Catulus' e do Pisão Cesonino do lote 269. NÃO usei consulado-até-morte (51-43 a.C.) como as linhas irmãs fazem, porque aqui o conteúdo anda para TRÁS do consulado: o Pro Murena e a repressão aos catilinários são anteriores a 51. DIVERGÊNCIA COM A FONTE: a descrição chama Sulpício de 'um dos dois cônsules que presidiram a caça aos catilinários remanescentes', mas ele foi cônsul em 51 a.C. e a repressão aos catilinários é de 62 a.C., sob Silano e Murena — os dois nomes aparecem nas tags. Vale o fato; a faixa cobre os dois eventos de qualquer jeito."
+  },
+  {
+    "video_id": "0M9-beh57zI",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Global",
+    "Tema": "Cultura de internet",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Não é história: é um ensaio em vídeo criticando o podcast Deep Fat Fried, sucessor do Drunken Peasants, e propondo o que o canal deveria mudar. Vai para 'Cultura de internet', tema-raiz que o catálogo já tem com 2 linhas deste mesmo canal, ambas em Ano '*' e período 'Aleatório'. NÃO é 'Avisos do canal', que o catálogo reserva para notícias do canal DELE, nem 'Historiografia', onde moram as resenhas dele do Graham Hancock — essas pelo menos discutem história."
+  },
+  {
+    "video_id": "DZ5Demx4RqA",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Historiografia",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Aula introdutória de método do curso HIS 2202 do autor, postada no YouTube só porque o Carmen Connect da universidade estava com problema — a própria descrição diz isso. Sem conteúdo histórico datável: é método. ESPELHA A LINHA IRMÃ EXATA que o catálogo já tem, 'HIS 2202 The Legacy of Rome (Lecture 1.5)', também em Historiografia, Ano '*', período 'Extra', Região 'Global' e confiança 'n/a'. Registro a opção que não tomei: o catálogo dá subtema próprio às aulas de 'HIS 2210' (3 linhas), e por simetria as de HIS 2202 pediriam um subtema 'HIS 2202'. Não criei porque a linha antiga está travada e ficaria sozinha fora do subtema novo — anotado nas sobreposições. As aulas de CONTEÚDO do mesmo curso (Lecture 2.1, a queda do Império) estão em temas históricos com faixa real, e essa distinção está certa."
+  }
+]

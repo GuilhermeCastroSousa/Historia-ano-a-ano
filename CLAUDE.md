@@ -19,7 +19,7 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ## Estado: 21 canais, todos encerrados, **tudo aprovado e travado**
 
-`verificar.py` (sem `--anterior`) confere limpo: **6058 linhas, 0 `revisar`,
+`verificar.py` (sem `--anterior`) confere limpo: **6061 linhas, 0 `revisar`,
 checklist ok**. **Nenhum canal está `em andamento`** — a próxima sessão precisa
 adotar um canal novo ou reabrir um dos 21 antes de rodar `/lote` ou `/rodada`.
 
@@ -47,7 +47,7 @@ O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
 | Kings and Generals | 0-76, 232-233 | `@KingsandGenerals` |
-| Thersites the Historian | 40-75, 234-235 | `@ThersitestheHistorian` |
+| Thersites the Historian | 40-75, 234-235, 269, 282 | `@ThersitestheHistorian` — **esgotado de verdade** |
 | Ancient Americas | 77-78, 236 | `@AncientAmericas` |
 | Historia Civilis | 79-82 | `@HistoriaCivilis` |
 | Cambrian Chronicles | 83-84, 237 | `@CambrianChronicles` |
@@ -110,12 +110,20 @@ linha antiga.
   17/11/2026, então esse canal **não está mais em dia** (os outros 19 não foram
   reconferidos nessa passada).
   **Atualizado em 13/12/2026:** os 21 canais foram auditados de novo, todos, com
-  varredura completa. Os 4 vídeos novos do K&G entraram (lote 268) e **o acervo
-  antigo continua idêntico — 1009 no Invicta, 209 no K&G e 3 no Thersites, 1221
-  ao todo.** Os 3 do Thersites estão pendentes desde 17/11/2026 e são o único
-  buraco pequeno o bastante para fechar num lote só. Quanto a material novo,
-  **os 21 canais estão em dia**: a auditoria de confirmação, rodada depois dos
-  lotes 268-281, deu 0 novos em todos.
+  varredura completa. Os 4 vídeos novos do K&G entraram (lote 268), **o buraco do
+  Thersites foi fechado** (lote 282, 3 linhas — ver abaixo) e **sobram 1218:
+  1009 no Invicta e 209 no K&G.** Quanto a material novo, **os 21 canais estão em
+  dia**: a auditoria de confirmação, rodada depois dos lotes 268-281, deu 0 novos
+  em todos.
+- **Para coletar acervo ANTIGO, não use `encerrado` nem `--desde`** — os dois
+  escondem exatamente o que você quer. O `status: encerrado` para a varredura na
+  primeira página inteiramente conhecida, e o `--desde` encerra quando aparece
+  página só com vídeos anteriores ao corte. O caminho é pôr o canal em
+  `em andamento` e rodar `coletar.py @Handle` **sem corte de data**: aí ele
+  percorre o uploads inteiro. Foi assim que os 3 do Thersites entraram em
+  13/12/2026 — 967 vídeos em 24 chamadas, 3 aprovados —, e o `auditar.py` depois
+  deu **0 desconhecidos, 0 novos, 0 antigos**, que é o primeiro esgotamento
+  provado sem circularidade deste canal.
   Conferido por título: não são reupload. A causa é estrutural — ver a armadilha
   "esgotamento que se auto-confirma" no `protocolo.md`. Os outros 18 canais
   foram auditados com varredura completa e estão íntegros. Reabrir esse acervo é
@@ -280,9 +288,12 @@ linha antiga.
   `Extra`/`Aleatório` por padrão — só administrivia real do canal vira
   `Avisos do canal`. Fixado com o humano nos canais de filosofia e esoterismo;
   ver `protocolo.md`. **Atenção ao nome:** até 13/12/2026 esta linha dizia
-  "`Extra > Avisos do canal`", e a planilha nunca fez isso. São 92 linhas com
-  **tema-raiz** `Avisos do canal`, Região `Global`, Ano `*` e Século/Período
-  **`Aleatório`** — não `Extra`. A planilha é a fonte de verdade.
+  "`Extra > Avisos do canal`", e isso está errado — `Avisos do canal` é
+  **tema-raiz**, não subtema de `Extra`. São 93 linhas, todas em Região `Global`
+  e Ano `*`. O Século/Período é **misto: 63 `Extra` e 30 `Aleatório`**. Antes de
+  classificar, olhe a planilha: `Historiografia` com Ano `*` é `Extra` nas 249
+  linhas, `Cultura de internet` é `Aleatório` nas 2, e `Jogos de estratégia` é
+  `Aleatório` nas 50. Não há regra geral — há precedente por tema.
 - **O `coletar.py` tira o número do próximo lote da PLANILHA, não do disco.**
   Então não dá para encadear coletas de vários canais numa tacada: o segundo
   `coletar.py` morre com "lote-NNN.md já existe no disco mas seria o próximo lote
