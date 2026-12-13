@@ -1,0 +1,61 @@
+[
+  {
+    "video_id": "0_nXggTWnCY",
+    "Ano": "44 a.C. - 40 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Segundo Triunvirato",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título: 44-40 a.C. Região 'Norte da África' porque o cargo é o governo da África, como o catálogo já faz com os procônsules africanos da Primeira Guerra Púnica. Subtema 'Segundo Triunvirato' porque Sextius disputa a província contra Cornifício na guerra civil pós-César."
+  },
+  {
+    "video_id": "8oo4uMXlIb0",
+    "Ano": "41 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Segundo Triunvirato",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: 41 a.C. Mesmo arranjo do episódio anterior da série — governador da África no conflito do Segundo Triunvirato."
+  },
+  {
+    "video_id": "z6Plbwfi74s",
+    "Ano": "350 - 364",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Historiografia",
+    "Subtema": "Historiadores gregos",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Livro III da Nova História de Zósimo cobre Constâncio II e sobretudo Juliano — a campanha persa, a morte dele em 363 e Joviano em 364. Tema, subtema e Região espelhados do 'Zosimus, The New History, Book I' que o catálogo já tem (180-305), e a faixa continua a dele sem buraco."
+  },
+  {
+    "video_id": "DRYGa4-CEAw",
+    "Ano": "58 a.C. - 50 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Crise da República tardia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Faixa tirada dos dois cargos que o próprio título nomeia: cônsul em 58 e censor em 50 a.C. Pisão viveu até cerca de 43 a.C., mas não estiquei a ponta — o título é a evidência e o catálogo não permite estender por inferência de formato biográfico. Subtema espelhado do 'Quintus Lutatius Catulus, Consul 102 BCE'."
+  },
+  {
+    "video_id": "Ewc3_mbR_yA",
+    "Ano": "1959 - 1995",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título: 1959-1995, a vida inteira. A descrição confirma o evento — o 'San Diego Tank Rampage of 1995'. Sem subtema: não é Política nem Candidatos Derrotados, as duas gavetas que o canal mais usa nos episódios americanos."
+  },
+  {
+    "video_id": "2oLwWyzzKZE",
+    "Ano": "305 - 350",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Historiografia",
+    "Subtema": "Historiadores gregos",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O Livro II de Zósimo vai da abdicação de Diocleciano (305) à morte de Constante (350), passando pela ascensão de Constantino e pelas guerras civis. Pega exatamente onde o Livro I (180-305) para."
+  }
+]

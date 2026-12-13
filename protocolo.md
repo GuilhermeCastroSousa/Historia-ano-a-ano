@@ -320,6 +320,38 @@ decisões pendentes, bugs abertos e termos aguardando aprovação.
 
 ## Armadilhas conhecidas
 
+**Busca de duplicata filtrada pelo canal que você está classificando.** Na
+revisita de 13/12/2026 propus o tema-raiz `Galloglasses` para um documentário da
+Invicta sobre a infantaria irlandesa. **Já existia `Galloglass`, no singular,
+desde o lote 105** — SandRhoman History, 1200-1600, Irlanda, linha travada. A
+busca que eu rodei estava certa no padrão (`gallowglass|galloglass|mercen`) e
+errada no escopo: eu tinha montado a lista de linhas como
+`[r for r in rows if r['Canal'] == 'Invicta']` para olhar a convenção do canal, e
+reusei essa mesma lista filtrada na checagem de vocabulário. A linha antiga era
+de outro canal e nunca apareceu.
+
+O CLAUDE.md já avisava "procure na Lista C **inteira**, não só no ciclo em
+andamento". Isto acrescenta a outra metade: **nem só no canal em andamento**. As
+duas checagens são distintas e não compartilham a lista de linhas —
+*como o canal classifica* se olha filtrando pelo canal; *se o termo já existe* se
+olha na planilha inteira, e para isso existe o `consultar.py`.
+
+Conserto: a linha nova (não travada, escrita na mesma sessão) passou de
+`Galloglasses` para `Galloglass`, uma célula só, com `verificar.py --anterior`
+confirmando que nenhuma linha travada mudou. As duas faixas ficaram diferentes de
+propósito — 1200-1600 a antiga, 1300-1600 a nova —, porque são vídeos diferentes
+e a regra do reupload vale aqui também: reavaliar a faixa de forma independente,
+não copiar a do par.
+
+**Encadear coletas de canais diferentes sem gravar cada lote.** O `coletar.py`
+tira o número do próximo lote da **planilha**, não dos arquivos no disco. Então o
+segundo `coletar.py` de uma sequência morre com "lote-NNN.md já existe no disco
+mas seria o próximo lote (NNN) pela planilha" — o primeiro lote gerou o arquivo,
+mas enquanto ele não for gravado a planilha continua achando que NNN é o próximo.
+Tentei coletar os 14 canais da revisita de 13/12/2026 num laço só e levei 13
+erros seguidos; o primeiro canal tinha funcionado. O portão está certo (ele
+impede sobrescrever um lote ainda não gravado), e o ciclo é mesmo um de cada vez.
+
 **Estender a ponta de uma faixa por inferência de gênero/formato do
 episódio, sem nenhuma palavra da evidência sustentando o novo limite.**
 Achado na parada dos lotes 216-219 (canal ESOTERICA, comando `/rodada`): o

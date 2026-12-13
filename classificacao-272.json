@@ -1,0 +1,32 @@
+[
+  {
+    "video_id": "QzRySnV_Np0",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Administrivia real do canal — o autor conta como chegou ao ESOTERICA e agradece. Espelha as 92 linhas que o catálogo já tem em 'Avisos do canal', todas Global, Ano '*' e período 'Aleatório'."
+  },
+  {
+    "video_id": "WJft9lWYRhU",
+    "Ano": "1500 a.C. - 540 a.C.",
+    "Regiao": "Levante",
+    "Tema": "Religião e misticismo",
+    "Subtema": "Religião Cananeia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A descrição põe Iahweh 'entre os deuses antigos de Canaã', com perfis teológicos distintos conforme o lugar — é religião cananeia, não judaísmo já formado, então Região 'Levante' e não 'Judeia', pela regra do vocabulário. Faixa, tema e subtema espelhados das 4 linhas que o catálogo já tem em 'Religião Cananeia' (1500 a.C. - 540 a.C.), que cobre exatamente da entrada de Iahweh no registro à consolidação monoteísta."
+  },
+  {
+    "video_id": "gscO0xDzrfs",
+    "Ano": "1 - 100",
+    "Regiao": "Oriente Médio",
+    "Tema": "Filosofia Judaica Medieval",
+    "Subtema": "Misticismo Merkavah (Hekhalot)",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência — a descrição só diz que a palestra foi dada no Flint Institute of Arts. O assunto é Paulo lido contra a tradição da Merkavá, e o século I bate com os dois. Faixa, tema, subtema e Região espelhados das 25 linhas que o catálogo já tem nessa série do canal. Registro que o tema-raiz 'Filosofia Judaica Medieval' é anacrônico para um assunto do século I, mas é o arranjo que as 25 linhas existentes já usam e não cabe reabrir isso aqui."
+  }
+]

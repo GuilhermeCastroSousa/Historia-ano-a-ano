@@ -1,0 +1,20 @@
+[
+  {
+    "video_id": "1JZOebHpQmE",
+    "Ano": "1345 - 1347",
+    "Regiao": "Leste Europeu",
+    "Tema": "Peste Negra",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa no título: 1345-47. Vai para 'Peste Negra' porque é esse cerco que põe a peste na Europa, e a linha fica contígua às 3 que o catálogo já tem no tema (1347-1351) — o catálogo não tem tema para a Horda de Ouro nem para Gênova além dos 'Balestreiros Genoveses'. Região 'Leste Europeu' e não 'Europa' como as outras três: Caffa fica na Crimeia."
+  },
+  {
+    "video_id": "haU-nt6-c90",
+    "Ano": "1300 - 1600",
+    "Regiao": "Europa",
+    "Tema": "Mercenários",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A descrição dá o arco: 'as the Middle Ages gave way to the early modern period', com os mercenários virando peça central dos exércitos europeus — faixa dos séculos XIV ao XVI. Reaproveita o tema-raiz 'Mercenários' que o catálogo já tem (2 linhas, Europa, 1100-1300); esta linha o estende para a frente, cobrindo o período dos Condottieri, dos Suíços e dos Landsknechts, que têm raiz própria."
+  }
+]

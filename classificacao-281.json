@@ -1,0 +1,36 @@
+[
+  {
+    "video_id": "OZgs2vE_Ros",
+    "Ano": "1167",
+    "Mes": "7",
+    "Dias": "8",
+    "Regiao": "Bálcãs",
+    "Tema": "Império Bizantino",
+    "Subtema": "Dinastia Comnena",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Sirmium, 1167 — a batalha é de 08/07/1167, Manuel I Comneno contra a Hungria. Tema e subtema espelhados dos episódios #1 a #6 da série, que o catálogo já tem. DUAS DIVERGÊNCIAS CONSCIENTES em relação aos irmãos: (1) Região 'Bálcãs' e não 'Turquia' — Sírmio fica na Sírmia, no Danúbio, e a Região é escolhida episódio a episódio, não herdada da série; (2) mês e dia preenchidos, que os irmãos deixam em '*' — é batalha única com data firme, e a regra manda preencher nesse caso."
+  },
+  {
+    "video_id": "epX1Vx1VKhI",
+    "Ano": "1942",
+    "Mes": "12",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A Operação Wintergewitter (Tempestade de Inverno), a tentativa de Manstein de socorrer Stalingrado, vai de 12 a 23/12/1942. O título nomeia a operação, e pela regra registrada o evento nomeado decide o mês, não a semana da convenção dos 84 anos — que aqui aponta para a mesma coisa: publicado em 07/12/2026, ou seja, a semana de 07/12/1942. Dias em branco, como nos episódios #75 a #79 da mesma série."
+  },
+  {
+    "video_id": "YGPJrWzMb3o",
+    "Ano": "1757",
+    "Mes": "6",
+    "Dias": "23",
+    "Regiao": "Índia",
+    "Tema": "Guerra dos Sete Anos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Plassey, 1757 — a batalha é de 23/06/1757, em Bengala. Região 'Índia' porque a série usa o teatro de cada episódio e não um país fixo: o #2 está em 'Estados Unidos', o #1 em 'Europa', o #3 e o #4 em 'Leste Europeu'. Sem subtema, como #1, #3 e #4; só o #2 tem um ('Guerra Franco-Indígena'), e o equivalente indiano seria a Terceira Guerra Carnática, termo que o catálogo não tem e que não vale criar por uma linha. Fica contíguo ao #4 (Kolin, 18/06/1757), cinco dias antes."
+  }
+]

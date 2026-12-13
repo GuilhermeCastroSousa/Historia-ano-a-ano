@@ -17,11 +17,15 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: 21 canais, todos encerrados, **tudo aprovado e travado**
+## Estado: 21 canais, todos encerrados, **41 linhas esperando `/aprovar`**
 
-`verificar.py` (sem `--anterior`) confere limpo: **6017 linhas, 0 `revisar`,
+`verificar.py` (sem `--anterior`) confere limpo: **6058 linhas, 21 `revisar`,
 checklist ok**. **Nenhum canal está `em andamento`** — a próxima sessão precisa
 adotar um canal novo ou reabrir um dos 21 antes de rodar `/lote` ou `/rodada`.
+
+As 21 `revisar` são dos lotes 268-281, a revisita de 13/12/2026. **O `/aprovar`
+desses lotes ainda não rodou**: os dossiês estão em `paradas/parada-268-271.md`,
+`parada-272-275.md` e `parada-276-281.md`.
 
 O `/aprovar` dos lotes 250-267 rodou em 03/12/2026 sobre as 450 linhas do acervo
 de membro do K&G: travou todas, incorporou **13 termos novos** à Lista C (482 →
@@ -57,7 +61,12 @@ O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 | Invicta | 172-183, 247 | `@invictahistory` |
 | History of Philosophy Without Any Gaps | 184-214, 248 | `@HistoryofPhilosophywithoutGaps` |
 | ESOTERICA | 215-230, 249 | `@TheEsotericaChannel` |
-| Kings and Generals (Membros) | 250-267 | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
+| Kings and Generals (Membros) | 250-267, 281 | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
+
+Os lotes de 268 a 281 são a revisita de 13/12/2026 — um lote por canal que tinha
+material novo, na ordem: K&G 268, Thersites 269, Invicta 270, HPI 271, ESOTERICA
+272, SandRhoman 273, Shogunate 274, Cambrian 275, Byzantium 276, The Histories
+277, HistoryMarche 278, History with Cy 279, Epic History 280, K&G Membros 281.
 
 Detalhe de cada canal — séries longas, buracos de lote, temas introduzidos,
 correções de aprovação, o relato da reabertura — em `canais.json`.
@@ -95,6 +104,13 @@ linha antiga.
   auditoria achou **4 vídeos novos** do K&G, publicados depois do corte de
   17/11/2026, então esse canal **não está mais em dia** (os outros 19 não foram
   reconferidos nessa passada).
+  **Atualizado em 13/12/2026:** os 21 canais foram auditados de novo, todos, com
+  varredura completa. Os 4 vídeos novos do K&G entraram (lote 268) e **o acervo
+  antigo continua idêntico — 1009 no Invicta, 209 no K&G e 3 no Thersites, 1221
+  ao todo.** Os 3 do Thersites estão pendentes desde 17/11/2026 e são o único
+  buraco pequeno o bastante para fechar num lote só. Quanto a material novo,
+  **os 21 canais estão em dia**: a auditoria de confirmação, rodada depois dos
+  lotes 268-281, deu 0 novos em todos.
   Conferido por título: não são reupload. A causa é estrutural — ver a armadilha
   "esgotamento que se auto-confirma" no `protocolo.md`. Os outros 18 canais
   foram auditados com varredura completa e estão íntegros. Reabrir esse acervo é
@@ -256,9 +272,18 @@ linha antiga.
   filtros que bastam para um canal podem deixar passar metade de outro.
 - **Conteúdo biográfico/conceitual sem evento datável vai para a linha do tempo**
   (vida inteira do pensador, ou faixa ampla do conceito cross-era), nunca
-  `Extra`/`Aleatório` por padrão — só administrivia real do canal vira `Extra >
-  Avisos do canal`. Fixado com o humano nos canais de filosofia e esoterismo; ver
-  `protocolo.md`.
+  `Extra`/`Aleatório` por padrão — só administrivia real do canal vira
+  `Avisos do canal`. Fixado com o humano nos canais de filosofia e esoterismo;
+  ver `protocolo.md`. **Atenção ao nome:** até 13/12/2026 esta linha dizia
+  "`Extra > Avisos do canal`", e a planilha nunca fez isso. São 92 linhas com
+  **tema-raiz** `Avisos do canal`, Região `Global`, Ano `*` e Século/Período
+  **`Aleatório`** — não `Extra`. A planilha é a fonte de verdade.
+- **O `coletar.py` tira o número do próximo lote da PLANILHA, não do disco.**
+  Então não dá para encadear coletas de vários canais numa tacada: o segundo
+  `coletar.py` morre com "lote-NNN.md já existe no disco mas seria o próximo lote
+  (NNN) pela planilha". O ciclo é mesmo um de cada vez — coletar, classificar,
+  gravar, coletar o próximo. Descoberto na revisita de 13/12/2026, ao tentar
+  coletar os 14 canais de uma vez.
 - **Reupload é comum** (mesmo título/número, `video_id` diferente) e não é bug de
   dedup — visto no Byzantium, Revolutions, Shogunate, Ryan M Reeves, Magistra
   Vitae. Reavalie a faixa de forma independente, não copie a do par.
@@ -434,6 +459,11 @@ preencher a célula com a sugestão marcada `revisar`, seguir em frente. A lista
 completa sai na parada do quarto lote — não pare a rodada por causa disso. Antes
 de propor tema-raiz novo, procure sinônimos e traduções alternativas na Lista C
 **inteira**, não só no ciclo em andamento: já houve duplicata dos dois jeitos.
+**E não filtre a busca pelo canal.** Em 13/12/2026 criei `Galloglasses` tendo
+`Galloglass` no catálogo desde o lote 105, porque procurei só nas linhas do canal
+que estava classificando — e a linha antiga era de outro canal. Singular contra
+plural não é o único risco: o `consultar.py` existe justamente para varrer Tema,
+Subtema e Título da planilha inteira.
 
 **Só erro crítico interrompe.** A lista está no `protocolo.md`, seção "Rotina de
 quatro lotes". Fora dela, acumula.

@@ -1,240 +1,97 @@
 [
   {
-    "video_id": "9S7C1fuR9wE",
-    "Ano": "425 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
+    "video_id": "16X8x9WBZBk",
+    "Ano": "2026",
+    "Mes": "11",
+    "Regiao": "Rússia",
+    "Tema": "Guerra Russo-Ucraniana",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Pilos e Esfactéria, 425 a.C., onde espartanos se rendem pela primeira vez. **DUPLICATA CONFIRMADA:** o público é 'Battle of Pylos 425 BC - Peloponnesian War #3 History 4K' (`GhQufEEzYdA`, lote 17), publicado em 20/07/2023 — 161 dias depois deste. Faixa, tema e região copiados da linha pública. Mantida por decisão do humano. Vídeo exclusivo de membro."
+    "notas": "A descrição diz 'updates of November 2026'. Ano e Região espelhados das outras linhas de atualização do tema, que o catálogo mantém em `Rússia` mesmo quando o episódio é sobre o avanço ucraniano — a coluna é chave de agrupamento da guerra."
   },
   {
-    "video_id": "wBh_cpe2-IY",
-    "Ano": "429 a.C. - 427 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O cerco de Plateias foi de 429 a 427 a.C., terminando com a execução dos defensores. Vídeo exclusivo de membro."
+    "video_id": "b2L000Cw1iY",
+    "Ano": "1803 - 1812",
+    "Regiao": "Estados Unidos",
+    "Tema": "Guerra Anglo-Americana de 1812",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data no título. Os capítulos dão o arco: Louisiana, bloqueios e o caminho para a guerra — ou seja, da Compra da Luisiana (1803) à declaração de guerra em 1812. O catálogo já tem 'The Real Causes of the War of 1812' em 1783-1812 no mesmo tema."
   },
   {
-    "video_id": "bEPIPGg9UTQ",
-    "Ano": "432 a.C.",
-    "Regiao": "Grécia",
-    "Tema": "Guerra do Peloponeso",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Potideia, 432 a.C. — um dos incidentes que precipitam a guerra, e onde Sócrates lutou. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "QVSZzZ8ZmwQ",
-    "Ano": "*",
-    "periodo": "Extra",
-    "Regiao": "Global",
-    "Tema": "Avisos do canal",
-    "confianca": "n/a",
-    "status": "ok",
-    "notas": "Administrivia do canal: balanço de 2022, patrocinadores, planos e séries novas para 2023. Segundo e último `Extra` dos 425 vídeos do acervo de membros — o outro é o 'Meet the team' do lote 265. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "OypmmR5V9KE",
-    "Ano": "1611 - 1673",
-    "Regiao": "França",
-    "Tema": "Mosqueteiros do Rei",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Charles de Batz de Castelmore d'Artagnan viveu de cerca de 1611 à morte em Maastricht, em 1673. O catálogo já tem `Mosqueteiros do Rei` (França, 1600-1700), que é exatamente o lugar. Classifiquei o homem histórico, não o personagem: a pergunta do vídeo é o que há de real atrás da ficção. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "frbQr9L4TrA",
-    "Ano": "1882 - 1912",
+    "video_id": "0S6OiiRvAZk",
+    "Ano": "149 a.C. - 146 a.C.",
     "Regiao": "Norte da África",
-    "Tema": "Risorgimento",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A colonização italiana na África vai da compra de Assab e da ocupação da Eritreia (1882) à conquista da Líbia (1911-12) — o desdobramento imperial do Estado unificado, que é como a série o apresenta. Região 'Norte da África' pelo teatro líbio e eritreu. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "V0zC17YOAII",
-    "Ano": "1866",
-    "Mes": "6",
-    "Dias": "24",
-    "Regiao": "Itália",
-    "Tema": "Risorgimento",
+    "Tema": "República Romana",
+    "Subtema": "Terceira Guerra Púnica",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: Custoza, 24/06/1866 — derrota italiana que não impediu a anexação do Vêneto, ganha pela vitória prussiana em Königgrätz. Vídeo exclusivo de membro."
+    "notas": "A descrição dá a faixa: 'The Third Punic War (149-146 BC)'. Reaproveita o subtema que o catálogo já usa."
   },
   {
-    "video_id": "YpSKguGlkYk",
-    "Ano": "1860",
-    "Mes": "10",
-    "Dias": "01",
-    "Regiao": "Itália",
-    "Tema": "Risorgimento",
+    "video_id": "nGJ_ceyHuBw",
+    "Ano": "768 - 814",
+    "Regiao": "França",
+    "Tema": "Império Franco",
+    "Subtema": "Carlos Magno",
     "confianca": "alta",
     "status": "ok",
-    "notas": "Data no título: o Volturno, 01/10/1860 — a última batalha de Garibaldi na campanha do Sul. Vídeo exclusivo de membro."
+    "notas": "O reinado de Carlos Magno vai de 768 à morte dele em 814. Usei a faixa do reinado inteiro e não a das linhas existentes do subtema (768-800, que param na coroação imperial), porque o assunto aqui é o governo dele por inteiro — listas, vigilância, administração."
   },
   {
-    "video_id": "btJ0VdZBOBk",
-    "Ano": "1859",
-    "Mes": "6",
-    "Dias": "24",
-    "Regiao": "Itália",
-    "Tema": "Risorgimento",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Solferino, 24/06/1859 — a carnificina que levou Henri Dunant a fundar a Cruz Vermelha. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "S81qbbMyYLI",
-    "Ano": "1849",
-    "Mes": "3",
-    "Dias": "23",
-    "Regiao": "Itália",
-    "Tema": "Risorgimento",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "Data no título: Novara, 23/03/1849 — a derrota piemontesa que encerra a primeira guerra de independência e faz Carlos Alberto abdicar. É onde a faixa de `Risorgimento` do catálogo termina. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "8dHZiZ3pre8",
-    "Ano": "1815 - 1848",
-    "Regiao": "Itália",
-    "Tema": "Risorgimento",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio '#0' de armação: do Congresso de Viena (1815), que restaura os estados italianos, às revoluções de 1848 que abrem a primeira guerra de independência. Coincide com a faixa que o catálogo usa em `Revoluções de 1848` para a Itália. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "HhyzF_ZdDlQ",
-    "Ano": "100 - 600",
-    "Regiao": "China",
-    "Tema": "Budismo na China",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A chegada do budismo à China vai das primeiras traduções no século I-II (An Shigao, Lokaksema) à consolidação sob as dinastias do Norte e do Sul, no século VI. TEMA-RAIZ NOVO 'Budismo na China' (revisar): o catálogo tem `Declínio do Budismo na Índia` e o budismo dentro de `Filosofia Indiana`, mas nada para a transmissão à China. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "ykXMp19e2Ac",
-    "Ano": "1941 - 1944",
-    "Regiao": "Pacífico",
-    "Tema": "Segunda Guerra Mundial",
-    "Subtema": "Guerra do Pacífico",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "**DUPLICATA CONFIRMADA:** o catálogo já tem a linha pública 'USS Hornet: The Legendary Aircraft Carrier' em `Segunda Guerra Mundial > Guerra do Pacífico`, Pacífico, 1941-1944 — faixa, tema, subtema e região copiados dela. Cobre os dois Hornets, do CV-8 (Doolittle, Midway, Santa Cruz) ao CV-12. Mantida por decisão do humano. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "h9r_hmdOQZw",
-    "Ano": "1014",
-    "Regiao": "Turquia",
-    "Tema": "Império Bizantino",
-    "Subtema": "Basílio II",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A cegueira dos prisioneiros búlgaros é atribuída a Basílio II depois de Clidion, em julho de 1014 — e é essa atribuição que o vídeo questiona. Usei `Império Bizantino > Basílio II`, que o catálogo já tem com 14 linhas, em vez de `Historiografia`: aqui a pergunta é sobre um evento datado, não sobre a historicidade de uma tradição inteira (que é o caso de Troia e do Mahābhārata). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "kaiaksUKOlQ",
-    "Ano": "1300 - 1700",
-    "Regiao": "Global",
-    "Tema": "Mundo persianizado",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. A persianização dos otomanos e dos mogóis — a língua, a corte, a poesia e a administração de modelo persa adotadas das duas pontas — vai da formação dos dois estados ao século XVII. TEMA-RAIZ NOVO 'Mundo persianizado' (revisar), na forma que a historiografia usa ('Persianate world'): o catálogo tem `Império Otomano` e `Império Mogol` em separado, e o assunto aqui é justamente o que atravessa os dois. Região 'Global' pela regra da Lista B de subir um nível, já que cobre Anatólia e Índia. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "mwko9iRWn84",
-    "Ano": "1206 - 1368",
-    "Regiao": "Global",
-    "Tema": "Império Mongol",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio de desmistificação sobre os mongóis: entra pela faixa do império, 1206-1368. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "UgmWU55zDME",
-    "Ano": "1206 - 1368",
-    "Regiao": "Global",
-    "Tema": "Império Mongol",
-    "confianca": "média",
-    "status": "revisar",
-    "notas": "Sem data na evidência. Episódio sobre a administração do império mongol — o yam, o censo, a tolerância religiosa, os governos locais: faixa do império, 1206-1368. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "wOgWSVXaBW8",
-    "Ano": "320 - 550",
-    "Regiao": "Índia",
-    "Tema": "Civilização do Vale do Indo",
-    "Subtema": "Índia antiga",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "O Império Gupta vai de Chandragupta I (c. 320) ao colapso diante dos hunas, por volta de 550. Usei `Civilização do Vale do Indo > Índia antiga`, que é onde a fusão de temas de 26/11/2026 pôs a antiguidade indiana e que o catálogo já tem com exatamente a faixa 320-550. RESSALVA DE VOCABULÁRIO: pôr os Gupta sob 'Civilização do Vale do Indo' é estranho — a civilização do Indo é de 3300-1300 a.C. Vale olhar na parada. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "iLWWXn0Tcng",
-    "Ano": "450 - 550",
-    "Regiao": "Inglaterra",
-    "Tema": "Lenda Arturiana",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "As raízes históricas de Lancelot entram pela faixa que o catálogo já usa em `Lenda Arturiana` (Inglaterra, 450-550), o período sub-romano em que a lenda situa Artur. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "BiY3sGS5ewU",
-    "Ano": "869 - 883",
+    "video_id": "SZeCCTEIw90",
+    "Ano": "600 - 1100",
     "Regiao": "Oriente Médio",
-    "Tema": "Rebelião Zanje",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Rebelião Zanje contra o Califado Abássida foi de 869 a 883. Reaproveita o tema-raiz e a região que o catálogo já tem com exatamente essa faixa. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "dCKNbV1rEjo",
-    "Ano": "800 - 1500",
-    "Regiao": "Indonésia",
-    "Tema": "Indianização do Sudeste Asiático",
+    "Tema": "Sabeus",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O subak balinês — a gestão da irrigação por redes de templos de água — é documentado em inscrições desde o século IX. Entra no tema-raiz criado no lote 265, porque o sistema é parte da herança hindu-balinesa, e não criei tema próprio para Bali. RESSALVA: o subak existe até hoje e é patrimônio da UNESCO, então a ponta final de 1500 é a janela do tema, não a da prática. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. Os capítulos vão da menção corânica aos sabeus às fontes árabes: faixa da primeira atestação (séc. VII) ao desaparecimento da comunidade de Harran (séc. XI). TEMA-RAIZ NOVO 'Sabeus' (revisar) — o catálogo não tinha nada, nem para os sabeus corânicos nem para os de Harran."
   },
   {
-    "video_id": "bxfi_ZhBUi4",
-    "Ano": "1253 - 1255",
-    "Regiao": "Ásia Central",
-    "Tema": "Império Mongol",
+    "video_id": "yq-un2QqHl8",
+    "Ano": "1135 - 1154",
+    "Regiao": "Inglaterra",
+    "Tema": "Anarquia Inglesa",
     "confianca": "alta",
     "status": "ok",
-    "notas": "A viagem de Guilherme de Rubruck à corte de Möngke em Caracórum foi de 1253 a 1255 — a descrição diz que ele precedeu Marco Polo. Região 'Ásia Central' pelo destino, e não o 'Global' das outras linhas de `Império Mongol`, porque este episódio tem rota e destino determinados. Vídeo exclusivo de membro."
+    "notas": "A Anarquia vai da morte de Henrique I (1135) à ascensão de Henrique II (1154). **DUPLICATA, e com uma reviravolta:** é a versão pública do `Anarchy FULL DOCUMENTARY` de membro (`aB0C4OemqHo`, lote 250), publicado em 10/10/2026 — 50 dias atrás. E a descrição daquele vídeo dizia explicitamente que ele NÃO sairia público ('Decided to release it for the members and not publicly and tease the non-members with episode #1'). O canal mudou de ideia em 50 dias. Faixa e tema iguais aos da linha de membro. Mantida por decisão do humano de aceitar duplicata."
   },
   {
-    "video_id": "fxMOXpMMsLg",
-    "Ano": "500 a.C. - 300 a.C.",
+    "video_id": "p5xloHaYmvU",
+    "Ano": "800 - 1600",
+    "Regiao": "Global",
+    "Tema": "Historiografia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Pergunta comparativa, não narrativa: os capítulos comparam o feudalismo europeu com o japonês e perguntam se o samurai era o cavaleiro do Japão. Entra em `Historiografia` pelo mesmo padrão das outras perguntas de método do catálogo, com faixa ampla dos dois períodos feudais comparados e Região 'Global' porque cobre Europa e Japão."
+  },
+  {
+    "video_id": "Ye8WocCrnH0",
+    "Ano": "1745",
+    "Mes": "5",
+    "Dias": "11",
+    "Regiao": "Países Baixos",
+    "Tema": "Guerra de Sucessão Austríaca",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título: Fontenoy, 11/05/1745. **DUPLICATA PREVISTA E CONFIRMADA:** é a versão pública do `War of Austrian Succession #6 - Fontenoy 1745` de membro (`8w8YRkbwwl0`, lote 254), publicado em 09/01/2026 — **319 dias** atrás. Na nota daquela linha eu havia registrado que este vídeo estava entre os pendentes da auditoria de 28/11/2026 e que o par era datado; agora ele entrou. Faixa, mês e dia iguais. Mantida por decisão do humano."
+  },
+  {
+    "video_id": "2vMW4yFup1A",
+    "Ano": "1861 - 1865",
+    "Regiao": "Estados Unidos",
+    "Tema": "Guerra Civil Americana",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Compilação de mais de 8 horas, com capítulos de Fort Sumter à rendição. Faixa da guerra, 1861-1865: o primeiro capítulo trata das causas, mas o catálogo já tem `Guerra Civil Americana > Prelúdio` para isso (1776-1861) e esta linha é a guerra."
+  },
+  {
+    "video_id": "zcB5KlHrczo",
+    "Ano": "1200 a.C. - 700 a.C.",
     "Regiao": "Grécia",
-    "Tema": "Grécia antiga",
+    "Tema": "Período homérico",
     "confianca": "média",
     "status": "revisar",
-    "notas": "Sem data na evidência. O gineceu, a parte da casa grega reservada às mulheres, é documentado para a Atenas clássica — faixa dos séculos V e IV a.C. Ficou em `Grécia antiga` sem subtema, como as outras 14 linhas do tema, em vez de eu criar um subtema para um vídeo só. Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "yxxP2dmF6PY",
-    "Ano": "1076 - 1122",
-    "Regiao": "Itália",
-    "Tema": "Querela das Investiduras",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "A Querela das Investiduras vai da excomunhão de Henrique IV por Gregório VII (1076) à Concordata de Worms (1122). O catálogo já tem o tema-raiz com a linha de Canossa (1077). Vídeo exclusivo de membro."
-  },
-  {
-    "video_id": "s-NFxpOHyJQ",
-    "Ano": "1320 - 1394",
-    "Regiao": "Itália",
-    "Tema": "Condottieri",
-    "Subtema": "Companhias Livres",
-    "confianca": "alta",
-    "status": "ok",
-    "notas": "John Hawkwood viveu de cerca de 1320 à morte em Florença, em 1394. Reaproveita `Condottieri > Companhias Livres`, que o catálogo já tem com 4 linhas, Itália, 1300-1400 — exatamente o mundo dele. Vídeo exclusivo de membro."
+    "notas": "Sem data na evidência. A Questão Homérica — autoria, composição oral e a transmissão ateniense. Vai para `Período homérico` com a faixa que o catálogo já usa nas 4 linhas do tema, e não para `Historiografia`: é onde o próprio catálogo pôs 'Odysseus: Historicity, Inspirations and...', que é a mesma espécie de pergunta."
   }
 ]

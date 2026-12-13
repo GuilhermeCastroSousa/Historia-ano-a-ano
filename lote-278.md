@@ -1,0 +1,19 @@
+# Lote 278 — HistoryMarche
+
+lote: 278
+coletado em: 2026-12-13
+1 videos · 0 sem nenhuma data na evidencia · 0 descartados
+
+---
+
+### gvCZPp5-jek · Ego, Arrogance, and Ruin: Battle of Muret (1213)
+publicado: 2026-11-30 · duracao: PT43M26S
+descricao: Head to with our paid partner, BetterHelp. For BetterHelp members in the U.S., therapy may cost less with insurance options available through select health plans. Many BetterHelp members pay $15 or less. Some pay $0. If you don’t have insurance or you live outside the U.S., you can still get 10% off your first month. *Insurance availability, coverage, and cost may vary by state, plan, provider network, therapist availability, and deductible status.* 🚩 Related videos: Los Navas de Tolosa (1212): Flodden (1513) 🔔 Subscribe for more history 📢 Narrated by David McCallion 🎼 Music: EpidemicSound Filmstro Kevin MacLeod 📖 Sources and Citations: The Occitan War: A Military and Political History of the Albigensian Crusade, 1209–1218 by Laurence W. Marvin The new Concise history of the Crusades (2006), by Thomas F. Madden. Published by Lanham, Md. : Rowman & Littlefield.[1] The Art of Warfare in Western Europe During the Middle Ages: From the Eighth Century to 1340 by J.F. Verbruggen The Inquisition: A Political and Military Study of Its Establishment by Hoffman Nickerson. The Oxford Encyclopaedia of Medieval Warfare and Military Technology, volumes 1-3 (Clifford J. Rogers, William Caferro etc.).
+tags: Battle of Muret · Battle of Muret 1213 · Muret 1213 · Albigensian Crusade · Simon de Montfort · Peter II of Aragon · Raymond VI of Toulouse · Cathar Crusade · Cathars · Crown of Aragon · medieval history · military history · medieval battles · medieval warfare · HistoryMarche · History Marche · history documentary · animated history · Occitania · Languedoc · Toulouse · Pope Innocent III · crusades · medieval knights · battle documentary
+datas citadas:
+  - …BetterHelp. For BetterHelp members in the U.S., therapy may cost less with insurance options available through select…
+  - …status.* 🚩 Related videos: Los Navas de Tolosa (1212): Flodden (1513) 🔔 Subscribe for more history 📢…
+  - …Military and Political History of the Albigensian Crusade, 1209–1218 by Laurence W. Marvin The new Concise history…
+  - …Marvin The new Concise history of the Crusades (2006), by Thomas F. Madden. Published by Lanham, Md.…
+  - …the Middle Ages: From the Eighth Century to 1340 by J.F. Verbruggen The Inquisition: A Political and…
+  - …Encyclopaedia of Medieval Warfare and Military Technology, volumes 1-3 (Clifford J. Rogers, William Caferro etc.).…

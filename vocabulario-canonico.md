@@ -871,6 +871,44 @@ A regeneração anterior foi na aprovação dos lotes 232-249 (reabertura dos vi
 
 ### Sobreposições ainda por resolver
 
+**Revisita de 13/12/2026 (lotes 268-281, 41 linhas).** Duas raízes novas
+(`Sabeus`, `Colonialismo britânico`) e seis subtemas novos (`Erudição Han`,
+`Hugo Grócio`, `Diáspora grega`, `Tebas`, `Leões de Tsavo`, mais a correção do
+`Galloglass`). O `/aprovar` desses lotes ainda não rodou. Pendências abertas:
+
+- **`Colonialismo britânico` × `Índia Britânica`.** Criei a raiz genérica pelo
+  precedente de `Colonialismo italiano`, para poder catalogar a África Oriental
+  Britânica (os Leões de Tsavo). Mas o catálogo usa os dois padrões ao mesmo
+  tempo: raiz genérica por potência (`Colonialismo italiano`) e raiz específica
+  por possessão (`Índia Britânica`, com `Companhia das Índias Orientais` e
+  `Rebelião Indiana de 1857`). A genérica pode querer engolir a específica mais
+  tarde. A alternativa consistente seria `África Oriental Britânica`. **Não
+  resolvida: 1 linha só, e a decisão vale mais quando houver uma segunda.**
+- **Plassey: `Guerra dos Sete Anos` × `Índia Britânica > Companhia das Índias
+  Orientais`.** Plassey (1757) é o evento fundador do domínio da Companhia em
+  Bengala, e o catálogo tem a gaveta. **Decidido pela Guerra dos Sete Anos**, com
+  os episódios irmãos #1 a #4 da série do K&G, por dois motivos: não há conflito
+  de data (1757 cai dentro de 1756-1763, diferente do caso `Risorgimento #5`, que
+  foi movido porque a faixa não cabia) e a v3 agrupa por tema, de modo que
+  separar o #5 quebraria a leitura da série. **Registrada como sobreposição real,
+  não como dúvida.**
+- **`Filosofia Judaica Medieval` continua abrigando 26 linhas do século I** (as
+  25 de `Misticismo Merkavah (Hekhalot)` mais "Paul and the Merkavah", do lote
+  272). O nome do tema-pai é anacrônico para o conteúdo — a mesma espécie de
+  problema que o `/aprovar` de 06/12 resolveu criando `Império Gupta` para tirar
+  2 linhas de dentro de `Civilização do Vale do Indo`. **Espelhei o arranjo
+  existente em vez de abrir raiz nova**, porque mexer nisso é reclassificar 25
+  linhas travadas.
+- **`Tebas` como subtema de `Beócia antiga`, contra o padrão da série.** The
+  Histories dá raiz própria a cada povo de "Who were the X?" (`Filisteus`,
+  `Etruscos`, `Citas`, `Lídios`, `Gauleses`, `Pictos`, `Hunos`, `Vândalos`,
+  `Pechenegues`, `Cátaros`...), e pelo padrão "Who were the Thebans?" pediria
+  `Tebas antiga`. Não criei, para não ter duas raízes sobrepostas na mesma
+  região. **Se o humano preferir o padrão da série, é uma célula.**
+- **`Galloglass` tem duas linhas com faixas diferentes** — 1200-1600 (lote 105,
+  travada) e 1300-1600 (lote 270). É de propósito: vídeos diferentes, faixas
+  reavaliadas de forma independente. Não é pendência, é registro.
+
 **Triagem de 06/12/2026 ("aprovar as pendências").** As quatro pendências que o
 `/aprovar` de 03/12/2026 abriu foram decididas: duas aplicadas, duas mantidas
 com o motivo escrito. **Decidir "não fazer" é decisão** — o que não vale é deixar

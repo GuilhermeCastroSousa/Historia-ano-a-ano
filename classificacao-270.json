@@ -1,0 +1,54 @@
+[
+  {
+    "video_id": "aMPDwX1EsRg",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Global",
+    "Tema": "Jogos de estratégia",
+    "Subtema": "Lore de ficção",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Lore do Warhammer 40.000 — a Marinha Imperial no 41º milênio. Ficção, sem período histórico: espelha as 16 linhas que o catálogo já tem no mesmo par tema/subtema, todas com Ano '*' e período 'Aleatório'."
+  },
+  {
+    "video_id": "jAOfADk140c",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Global",
+    "Tema": "Jogos de estratégia",
+    "Subtema": "Total War",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Análise de mecânica de cerco do Total War: Medieval 3 — jogo, não história. Mesmo arranjo das 11 linhas de Total War que o catálogo já tem."
+  },
+  {
+    "video_id": "SoDgSZHY62E",
+    "Ano": "*",
+    "periodo": "Aleatório",
+    "Regiao": "Global",
+    "Tema": "Jogos de estratégia",
+    "Subtema": "Total War",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Companhias mercenárias e unidades de apoio no Total War: Medieval 3 — mecânica de jogo. Mesmo arranjo do episódio irmão, publicado no mesmo dia."
+  },
+  {
+    "video_id": "YxvFnlZul0E",
+    "Ano": "146 a.C.",
+    "Regiao": "Norte da África",
+    "Tema": "República Romana",
+    "Subtema": "Terceira Guerra Púnica",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Data no título: 146 a.C. A descrição diz que este episódio continua a série que o canal já fez sobre a Terceira Guerra Púnica — por isso o subtema é o mesmo das 11 linhas que o catálogo já tem, e não 'Cartago antiga'. NÃO estiquei a ponta final: o último capítulo chama-se 'Carthage Reborn' e aponta para a refundação romana da cidade, mas nem o título nem a descrição dão data para ela, e estender por inferência é justamente o que o protocolo proíbe."
+  },
+  {
+    "video_id": "7miz8wuEjh4",
+    "Ano": "1300 - 1600",
+    "Regiao": "Irlanda",
+    "Tema": "Galloglasses",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Faixa do título: 'c 1300-1600'. A descrição diz 'the Irish Galloglasses of the 13-17th century', que é mais larga nas duas pontas — fiquei com o título, que é a moldura do próprio vídeo, e registro o conflito. Os capítulos sustentam o miolo: Invasão Normanda, Batalha de Knockdoe (1504) e Invasão Tudor. TEMA-RAIZ NOVO 'Galloglasses' (revisar), pelo mesmo padrão com que o catálogo deu raiz própria aos 'Balestreiros Genoveses' — é a série 'Units of History' do canal. A forma em português precisa de decisão: 'Galloglasses' (como no título), 'Gallowglasses' ou o irlandês 'Gallóglaigh'."
+  }
+]
