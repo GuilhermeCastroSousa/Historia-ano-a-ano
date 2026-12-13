@@ -17,15 +17,20 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: 21 canais, todos encerrados, **41 linhas esperando `/aprovar`**
+## Estado: 21 canais, todos encerrados, **tudo aprovado e travado**
 
-`verificar.py` (sem `--anterior`) confere limpo: **6058 linhas, 21 `revisar`,
+`verificar.py` (sem `--anterior`) confere limpo: **6058 linhas, 0 `revisar`,
 checklist ok**. **Nenhum canal está `em andamento`** — a próxima sessão precisa
 adotar um canal novo ou reabrir um dos 21 antes de rodar `/lote` ou `/rodada`.
 
-As 21 `revisar` são dos lotes 268-281, a revisita de 13/12/2026. **O `/aprovar`
-desses lotes ainda não rodou**: os dossiês estão em `paradas/parada-268-271.md`,
-`parada-272-275.md` e `parada-276-281.md`.
+O `/aprovar` dos lotes 268-281 rodou em 13/12/2026 sobre as 41 linhas da revisita
+de material novo: travou todas, levou a Lista C de 493 para **495 temas-raiz**
+(1117 pares de subtema) sem precisar de termo novo na Lista B, e aplicou **uma
+correção antes da trava** — `nGJ_ceyHuBw` ("The Brutal Reality of Charlemagne's
+Rule") caiu de `alta` para `média`, porque a faixa 768-814 não tem nenhuma data
+na evidência e ainda diverge das 4 linhas irmãs do subtema, que param em 800.
+Os dossiês estão em `paradas/parada-268-271.md`, `parada-272-275.md` e
+`parada-276-281.md`.
 
 O `/aprovar` dos lotes 250-267 rodou em 03/12/2026 sobre as 450 linhas do acervo
 de membro do K&G: travou todas, incorporou **13 termos novos** à Lista C (482 →

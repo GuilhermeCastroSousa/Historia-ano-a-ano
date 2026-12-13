@@ -320,6 +320,23 @@ decisões pendentes, bugs abertos e termos aguardando aprovação.
 
 ## Armadilhas conhecidas
 
+**Regex míope na CHECAGEM, não só no parser.** O projeto já registra duas vezes
+o detector de datas cego (anos de três dígitos, `centuries` no plural). No
+`/aprovar` de 13/12/2026 a mesma cegueira apareceu num lugar novo: escrevi, na
+hora, uma varredura para achar linha com `confiança alta` e nenhuma data na
+evidência, com o padrão `\b\d{3,4}\s*(?:BC|BCE|AD|CE)\b`. Ele **não casa ano de
+dois dígitos**, então acusou "Titus Sextius, Governor of the Africas, **44-40
+BCE**" e "Gaius Fuficius Fango, ... **41 BCE**" como linhas sem data — tendo a
+faixa no próprio título. Dois falso-positivos em cinco apontados.
+
+E antes disso a mesma varredura deu **zero** apontados, resultado bom demais: eu
+estava varrendo o bloco inteiro do `lote-NN.md`, que contém `publicado:
+2026-12-04` — o ano da publicação casava com o padrão em todo vídeo. Duas
+lições: **regex de checagem se testa contra a faixa inteira do catálogo igual a
+regex de parser**, e **varredura que não acha nada é para desconfiar antes de
+comemorar** — neste projeto, o primeiro resultado limpo quase sempre significa
+que o escopo está errado.
+
 **Busca de duplicata filtrada pelo canal que você está classificando.** Na
 revisita de 13/12/2026 propus o tema-raiz `Galloglasses` para um documentário da
 Invicta sobre a infantaria irlandesa. **Já existia `Galloglass`, no singular,
