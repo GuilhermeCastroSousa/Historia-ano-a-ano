@@ -1,0 +1,40 @@
+[
+  {
+    "video_id": "uFOj7KOjXEk",
+    "Ano": "4400 a.C. - 2686 a.C.",
+    "Regiao": "Egito",
+    "Tema": "Egito antigo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Os capítulos vão da cultura Badariana (c. 4400 a.C.) a Khasekhemuy e a aurora do Reino Antigo (fim da II Dinastia, c. 2686 a.C.). Sem subtema: o catálogo tem 'Dinastia 0' (5 linhas), mas o vídeo é mais largo que isso — Pré-dinástico, Dinastia 0, I e II Dinastias. Fica entre as 13 linhas de panorama do tema, ao lado da irmã direta 'Before the Pharaohs and Pyramids' (5000-3000 a.C.)."
+  },
+  {
+    "video_id": "tlODYUe1eLo",
+    "Ano": "1914 - 1919",
+    "Regiao": "Oriente Médio",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Frente do Oriente Médio",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Compilado de 4h17 sobre a guerra otomana inteira. Os capítulos dão as pontas: da entrada no conflito (o ataque ao Mar Negro, outubro de 1914) ao Armistício de Mudros (outubro de 1918) e à última resistência de Medina, que só se rende em janeiro de 1919. Reaproveita o subtema que o catálogo já tem com 3 linhas."
+  },
+  {
+    "video_id": "FNEQ1i0B5pU",
+    "Ano": "1936 - 1937",
+    "Mes": "11",
+    "Regiao": "Península Ibérica",
+    "Tema": "Guerra Civil Espanhola",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data na descrição: Franco esperava que Madri caísse em 1936 — o assalto começa em novembro. Os capítulos fecham na queda de Málaga, que a descrição data de fevereiro de 1937. Mês do início do cerco; sem dia, porque o vídeo cobre o inverno inteiro. Fica logo depois da linha de prelúdio que o catálogo já tem (1931-1936)."
+  },
+  {
+    "video_id": "Gnx8nlloxXM",
+    "Ano": "1980 - 1988",
+    "Regiao": "Oriente Médio",
+    "Tema": "Guerra Irã-Iraque",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa na descrição: 'the Iran-Iraq War (1980-1988)', e os capítulos vão da invasão iraquiana ao cessar-fogo. Compilado da série: o catálogo já tem 2 linhas do tema, uma delas 'Saddam Expected a Quick Victory Against Iran' (1980-1982), que é a primeira parte desta mesma série."
+  }
+]
