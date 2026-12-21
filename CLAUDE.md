@@ -17,11 +17,31 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: 21 canais, todos encerrados, **tudo aprovado e travado**
+## Estado: **6170 linhas, 109 por aprovar** (lotes 283-291)
 
-`verificar.py` (sem `--anterior`) confere limpo: **6061 linhas, 0 `revisar`,
-checklist ok**. **Nenhum canal está `em andamento`** — a próxima sessão precisa
-adotar um canal novo ou reabrir um dos 21 antes de rodar `/lote` ou `/rodada`.
+**O Kings and Generals está `em andamento`** e é o canal da vez. Os outros 20
+seguem `encerrado`.
+
+`verificar.py` passa limpo, mas os lotes **283 a 291 não foram aprovados** — são
+109 linhas destravadas, 51 delas em `revisar`. Rode o `/aprovar 283 ... 291`
+antes de considerar o catálogo fechado. As paradas estão em
+`paradas/parada-283-286.md` e `parada-287-291.md`.
+
+**Duas frentes abertas, e elas se confundem fácil:**
+
+1. **O acervo antigo do K&G** (lotes 283-286, 100 linhas em 20/12/2026). Eram 209
+   vídeos de 2017-2019; **sobram 110**. Coleta **sem corte de data** e com o canal
+   em `em andamento` — nunca `--desde`, que esconde exatamente o que se quer.
+2. **Material novo publicado desde 13/12** (lotes 287-291, 9 linhas). A auditoria
+   de 20/12 achou 12 novos em 9 canais; **faltam 4**, um por canal:
+   HistoryMarche `Rg8byr95qd0`, Epic History `A6iSPvZq5RU`, HPI `8_I737dUIC0`,
+   ESOTERICA `OBn8SDUQbEs`. Coleta **com `--desde`**.
+
+**A cota diária da YouTube Data API acaba, e acabou em 20/12** no meio da rodada,
+depois de ~90 chamadas. O `coletar.py` morre com "cota diária da API esgotada" e
+ela reseta à meia-noite no horário do Pacífico. Um lote do acervo antigo do K&G
+custa ~38 chamadas, porque percorre 1800 vídeos do uploads para achar 25
+desconhecidos — então dá para uns dois por dia, não mais.
 
 O `/aprovar` dos lotes 268-281 rodou em 13/12/2026 sobre as 41 linhas da revisita
 de material novo: travou todas, levou a Lista C de 493 para **495 temas-raiz**
@@ -46,15 +66,15 @@ O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 
 | Canal | Lotes | Chave / comando de reabertura |
 |---|---|---|
-| Kings and Generals | 0-76, 232-233 | `@KingsandGenerals` |
-| Thersites the Historian | 40-75, 234-235, 269, 282 | `@ThersitestheHistorian` — **esgotado de verdade** |
-| Ancient Americas | 77-78, 236 | `@AncientAmericas` |
+| Kings and Generals | 0-76, 232-233, 268, 283-287 | `@KingsandGenerals` |
+| Thersites the Historian | 40-75, 234-235, 269, 282, 288 | `@ThersitestheHistorian` — **esgotado de verdade** |
+| Ancient Americas | 77-78, 236, 289 | `@AncientAmericas` |
 | Historia Civilis | 79-82 | `@HistoriaCivilis` |
 | Cambrian Chronicles | 83-84, 237 | `@CambrianChronicles` |
 | The History of Rome (Mike Duncan) | 85-86 | `--playlist PLe1Vkrjzhwzq1an-AHk4lljmnkiUN2WUe` |
 | The History of Byzantium Podcast | 87-102, 238 | `@TheHistoryofByzantiumPodcast` |
-| SandRhoman History | 103-109, 239 | `@SandRhomanHistory` |
-| The Shogunate | 110-121, 240 | `@theshogunate` |
+| SandRhoman History | 103-109, 239, 273, 290 | `@SandRhomanHistory` |
+| The Shogunate | 110-121, 240, 274, 291 | `@theshogunate` |
 | The Histories | 122, 241 | `@TheHistoriesYT` |
 | GatesOfKilikien | 123-124, 242 | `@gatesofkilikien` |
 | Revolutions (Mike Duncan) | 125-138 | `--playlist PLIjP3HEQ0F-8B6x_9l4bJef2q4hFvb9s0` |
@@ -109,12 +129,14 @@ linha antiga.
   auditoria achou **4 vídeos novos** do K&G, publicados depois do corte de
   17/11/2026, então esse canal **não está mais em dia** (os outros 19 não foram
   reconferidos nessa passada).
-  **Atualizado em 13/12/2026:** os 21 canais foram auditados de novo, todos, com
-  varredura completa. Os 4 vídeos novos do K&G entraram (lote 268), **o buraco do
-  Thersites foi fechado** (lote 282, 3 linhas — ver abaixo) e **sobram 1218:
-  1009 no Invicta e 209 no K&G.** Quanto a material novo, **os 21 canais estão em
-  dia**: a auditoria de confirmação, rodada depois dos lotes 268-281, deu 0 novos
-  em todos.
+  **Atualizado em 20/12/2026:** os lotes 283-286 tiraram **100 dos 209** do K&G,
+  então **sobram 1119: 1009 no Invicta e 110 no K&G** (a conta previa 109; a
+  auditoria diz 110, e a linha de diferença não foi investigada). O buraco do
+  Thersites já tinha sido fechado no lote 282.
+  **Os canais NÃO estão mais em dia quanto a material novo:** a auditoria de
+  20/12 achou 12 vídeos novos publicados na semana desde o corte de 13/12, em 9
+  canais. Nove entraram (lotes 287-291) e **faltam 4** — os ids estão no Estado,
+  no topo deste arquivo. A lição é que uma semana basta para o "em dia" vencer.
 - **Para coletar acervo ANTIGO, não use `encerrado` nem `--desde`** — os dois
   escondem exatamente o que você quer. O `status: encerrado` para a varredura na
   primeira página inteiramente conhecida, e o `--desde` encerra quando aparece
