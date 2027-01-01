@@ -25,7 +25,7 @@ Extra History, History Matters, The Armchair Historian). Os outros seguem
 `encerrado`.
 
 `verificar.py` passa limpo, mas **nada de 283 a 310 foi aprovado** — são 327
-linhas destravadas, 218 delas em `revisar`. Rode o `/aprovar` antes de
+linhas destravadas, 231 delas em `revisar`. Rode o `/aprovar` antes de
 considerar o catálogo fechado. As paradas estão em `paradas/parada-283-286.md`,
 `parada-287-291.md`, `parada-292-295.md` e `parada-296-300.md`; **os lotes 301 a
 310 ainda não têm parada** — são 28 linhas e precisam de uma antes da aprovação.
