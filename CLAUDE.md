@@ -17,16 +17,30 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: **6360 linhas, 299 por aprovar** (lotes 283-300)
+## Estado: **6388 linhas, 327 por aprovar** (lotes 283-310)
 
-São **28 canais**. Cinco estão `em andamento`: Kings and Generals e os quatro
-canais novos que sobraram com acervo (Icles Rodrigues, Extra History, History
-Matters, The Armchair Historian). Os outros 23 seguem `encerrado`.
+São **29 canais** mais 3 playlists. Cinco estão `em andamento`: Kings and
+Generals e os quatro canais novos que sobraram com acervo (Icles Rodrigues,
+Extra History, History Matters, The Armchair Historian). Os outros seguem
+`encerrado`.
 
-`verificar.py` passa limpo, mas **nada de 283 a 300 foi aprovado** — são 299
-linhas destravadas, 217 delas em `revisar`. Rode o `/aprovar` antes de
+`verificar.py` passa limpo, mas **nada de 283 a 310 foi aprovado** — são 327
+linhas destravadas, 218 delas em `revisar`. Rode o `/aprovar` antes de
 considerar o catálogo fechado. As paradas estão em `paradas/parada-283-286.md`,
-`parada-287-291.md`, `parada-292-295.md` e `parada-296-300.md`.
+`parada-287-291.md`, `parada-292-295.md` e `parada-296-300.md`; **os lotes 301 a
+310 ainda não têm parada** — são 28 linhas e precisam de uma antes da aprovação.
+
+**MATERIAL NOVO ESTÁ EM DIA, e desta vez foi conferido canal por canal.** Em
+01/01/2027 a varredura completa dos 29 canais e das 3 playlists achou **19
+vídeos novos**, todos catalogados (lotes 302-310): K&G 5, K&G Membros 5,
+Thersites 2, HPI 2, e um cada em Magistra Vitae, HistoryMarche, Epic History,
+Invicta e ESOTERICA. A reconferência depois deu **0 novos em todos**. Os 4 ids
+que o CLAUDE.md listava como pendentes desde 20/12 entraram nos lotes 305, 306,
+308 e 309.
+
+O que sobra é **só acervo antigo: 3174 vídeos** — 1009 no Invicta, 998 no Extra
+History, 461 no Icles Rodrigues, 345 no History Matters, 252 no Armchair
+Historian e 109 no K&G.
 
 **Em 01/01/2027 entraram sete canais novos (lotes 292-300, 190 linhas).** Três
 deles já estão esgotados e provados: Premodernist (28 linhas), Fall of
@@ -38,15 +52,32 @@ expuseram buracos grandes: o catálogo não tinha **Brasil**, **Vietnã**,
 **história da ciência/tecnologia**. As duas paradas registram o que ficou
 pendente de decisão.
 
-**Duas frentes abertas, e elas se confundem fácil:**
+**Só há uma frente aberta agora: acervo antigo.** A frente de material novo foi
+fechada em 01/01/2027 e conferida por reauditoria. Sobram seis canais com
+buraco, todos cobrados da mesma forma — canal em `em andamento` e coleta **sem
+corte de data**, nunca `--desde`, que esconde exatamente o que se quer:
 
-1. **O acervo antigo do K&G** (lotes 283-286, 100 linhas em 20/12/2026). Eram 209
-   vídeos de 2017-2019; **sobram 110**. Coleta **sem corte de data** e com o canal
-   em `em andamento` — nunca `--desde`, que esconde exatamente o que se quer.
-2. **Material novo publicado desde 13/12** (lotes 287-291, 9 linhas). A auditoria
-   de 20/12 achou 12 novos em 9 canais; **faltam 4**, um por canal:
-   HistoryMarche `Rg8byr95qd0`, Epic History `A6iSPvZq5RU`, HPI `8_I737dUIC0`,
-   ESOTERICA `OBn8SDUQbEs`. Coleta **com `--desde`**.
+| Canal | Pendentes | Lotes aprox. |
+|---|---|---|
+| Invicta | 1009 | ~41 |
+| Extra History | 998 | ~40 |
+| Icles Rodrigues (História FM) | 461 | ~19 |
+| History Matters | 345 | ~14 |
+| The Armchair Historian | 252 | ~11 |
+| Kings and Generals | 109 | ~5 |
+
+O K&G é o único com parte do caminho andada (100 de 209 saíram nos lotes
+283-286) e o único cujo acervo o humano já mandou atacar.
+
+**A auditoria de `playlist:` quer a chave do `canais.json`, não a flag.** Rodar
+`auditar.py --playlist PLxxx` dá `ERRO: '--playlist' não está em canais.json`; o
+certo é `auditar.py playlist:PLxxx`. Foi assim que as três playlists ficaram de
+fora da varredura de 01/01 na primeira passada.
+
+**E `auditar.py` não sabe de `--incluir-exclusivos`.** Na playlist de membros do
+K&G ele reportou `0 novos` e `5 exclusivo` entre os descartáveis — mas vídeo de
+membro ENTRA neste catálogo. Os 5 eram material novo de verdade e viraram o lote
+310. Em playlist de membros, leia a contagem de `exclusivo`, não a de `novos`.
 
 **A cota diária da YouTube Data API acaba, e acabou em 20/12** no meio da rodada,
 depois de ~90 chamadas. O `coletar.py` morre com "cota diária da API esgotada" e
@@ -105,6 +136,12 @@ O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 | Fall of Civilizations | 296, 300 | `@FallofCivilizations` — **esgotado e provado** |
 | The Armchair Historian | 297 | `@TheArmchairHistorian` — **252 antigos pendentes** |
 | OverSimplified | 298 | `@OverSimplified` — **esgotado e provado** |
+| David Crowther (The History of England) | 301 | `@historyofengland` — **esgotado e provado** |
+
+Os lotes **302 a 310** são a varredura de material novo de 01/01/2027, um lote
+por canal que tinha publicado desde o corte anterior: K&G 302, Thersites 303,
+Magistra Vitae 304, HistoryMarche 305, Epic History 306, Invicta 307, HPI 308,
+ESOTERICA 309, K&G Membros 310.
 
 Os lotes de 268 a 281 são a revisita de 13/12/2026 — um lote por canal que tinha
 material novo, na ordem: K&G 268, Thersites 269, Invicta 270, HPI 271, ESOTERICA
@@ -151,10 +188,13 @@ linha antiga.
   então **sobram 1119: 1009 no Invicta e 110 no K&G** (a conta previa 109; a
   auditoria diz 110, e a linha de diferença não foi investigada). O buraco do
   Thersites já tinha sido fechado no lote 282.
-  **Os canais NÃO estão mais em dia quanto a material novo:** a auditoria de
-  20/12 achou 12 vídeos novos publicados na semana desde o corte de 13/12, em 9
-  canais. Nove entraram (lotes 287-291) e **faltam 4** — os ids estão no Estado,
-  no topo deste arquivo. A lição é que uma semana basta para o "em dia" vencer.
+  **Atualizado em 01/01/2027: material novo VOLTOU a estar em dia**, e desta vez
+  com reauditoria provando. A varredura dos 29 canais e das 3 playlists achou 19
+  novos, todos catalogados nos lotes 302-310, e a reconferência deu 0 em todos.
+  A lição anterior continua valendo: **uma semana basta para o "em dia" vencer**
+  — entre 13/12 e 20/12 apareceram 12 vídeos, e entre 20/12 e 01/01 outros 19.
+  Conferir material novo é barato (a varredura inteira custou ~250 chamadas de
+  cota) e deve ser rotina, não exceção.
 - **Para coletar acervo ANTIGO, não use `encerrado` nem `--desde`** — os dois
   escondem exatamente o que você quer. O `status: encerrado` para a varredura na
   primeira página inteiramente conhecida, e o `--desde` encerra quando aparece

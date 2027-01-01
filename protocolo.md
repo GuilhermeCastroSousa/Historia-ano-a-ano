@@ -337,6 +337,31 @@ resultado do `consultar.py`, nunca para substituí-lo. E o `consultar.py` quer o
 **radical**, não o termo inteiro: foi `Dinamarquesa` que achou as duas, e
 `Sociedade` que mostrou que `Roma antiga > Sociedade Romana` já tinha 21 linhas.
 
+**A MESMA armadilha voltou em 01/01/2027, por outra porta: o corte do
+`most_common`.** No lote 296 rodei uma varredura para saber se `Dinastia Han`
+existia, com o padrão `(?i)dinastia han|^han$|china antiga|dinastia` — e imprimi
+só `most_common(4)`. O ramo solto `dinastia` encheu as quatro primeiras posições
+com `Dinastia Zhou`, `Dinastia júlio-claudia`, `Dinastia Comnena` e `Dinastia
+Paleóloga`, todas com dezenas de linhas, e empurrou `Dinastia Han` — que tinha 7
+linhas, da série de filosofia chinesa do HPI, com os subtemas `Filosofia Han` e
+`Erudição Han` — para fora da tela. Li a lista cortada como "não existe" e
+anotei "TEMA-RAIZ NOVO" em duas linhas. O **tema estava certo**; só as notas
+mentiam, e foram corrigidas no lote 308, quando o HPC 67 caiu na mesma raiz e o
+erro apareceu.
+
+São duas lições distintas, e a segunda é nova:
+
+1. **Um padrão com ramo genérico (`dinastia`, `guerra`, `império`) não serve para
+   decidir existência** — ele casa o catálogo inteiro e o que você procura afunda.
+2. **Nunca decida "não existe" a partir de uma lista truncada.** Se a varredura
+   imprime `most_common(N)`, ela responde "quais são os maiores", não "existe ou
+   não". Para existência, a pergunta é um teste de pertinência sobre o conjunto
+   inteiro, ou o `consultar.py`.
+
+O sintoma é sempre o mesmo e é fácil de reconhecer: **a varredura devolve uma
+resposta confortável para uma pergunta de vocabulário.** Quando isso acontecer,
+rode o `consultar.py` com o radical antes de escrever "novo" em qualquer nota.
+
 **Regex míope na CHECAGEM, não só no parser.** O projeto já registra duas vezes
 o detector de datas cego (anos de três dígitos, `centuries` no plural). No
 `/aprovar` de 13/12/2026 a mesma cegueira apareceu num lugar novo: escrevi, na

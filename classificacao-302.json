@@ -1,0 +1,50 @@
+[
+  {
+    "video_id": "OcuwBINc2h0",
+    "Ano": "660 a.C. - 1868",
+    "Regiao": "Japão",
+    "Tema": "Xogunato do Japão",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Os capítulos dão o percurso: 'Divine Origins: Amaterasu and Jimmu' (a fundação mítica, 660 a.C.), 'Himiko and Japan's Shaman Queens', 'Yamato and the Rise of Imperial Power'. O assunto é a divisão de poder entre imperador e xogum, que acaba na Restauração Meiji. RESSALVA DE TEMA: nenhuma raiz do catálogo cobre esse panorama — 'Xogunato do Japão' vai de 1185 a 1573 e 'Formação do Japão Guerreiro' de 300 a 900. Pus no Xogunato porque é onde a pergunta do título mora; a faixa DIVERGE muito das 21 linhas da raiz. Se a revisão quiser, o caso pede uma raiz neutra de história do Japão — não criei porque o protocolo avisa contra criar neutro por conta própria."
+  },
+  {
+    "video_id": "4ZFSQ7O3ux4",
+    "Ano": "1365 - 1600",
+    "Regiao": "Turquia",
+    "Tema": "Império Otomano",
+    "Subtema": "Exército Otomano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Os capítulos nomeiam o assunto: 'Timarli Sipahis: Land, Cavalry, and Battle Tactics' e 'Akıncı Raiders: Terror on Europe's Frontier' — o exército provincial por trás das conquistas. A faixa cobre o sistema de timar, da organização sob Murad I ao declínio da cavalaria provincial. SUBTEMA NOVO 'Exército Otomano' (revisar), ao lado de 'Janízaros' (1363-1826), que é o exército permanente — os dois juntos cobrem a força otomana."
+  },
+  {
+    "video_id": "desrbv2D4w4",
+    "Ano": "1483 - 1526",
+    "Regiao": "Índia",
+    "Tema": "Império Mogol",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Os capítulos traçam a vida de Babur — 'Babur: King at Eleven', 'The Fight for Samarkand', 'Betrayal, Defeat, and Exile', 'Kabul' — e a descrição diz que 'by 1525, the stage is set' para o confronto com o Sultanato de Déli. Faixa do nascimento de Babur a Panipat. Reaproveita o tema-raiz, que tinha 2 linhas (Akbar e Malik Ambar), mesma Região."
+  },
+  {
+    "video_id": "yNXvNLvOWf0",
+    "Ano": "1600 - 1858",
+    "Regiao": "Índia",
+    "Tema": "Índia Britânica",
+    "Subtema": "Companhia das Índias Orientais",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Título e capítulos dão o arco inteiro: 'The Corporation That Conquered India', 'Pirates, Spices and the First Voyages', 'Seringapatam: The Fall of Tipu Sultan' (1799), 'The Marathas Fight Back'. Faixa da carta régia de 1600 ao Government of India Act, que dissolveu a Companhia. Reaproveita o par que o catálogo já tem com 2 linhas (faixa 1600-1757); esta vai até o fim porque o vídeo é o panorama completo."
+  },
+  {
+    "video_id": "u4m5SNIMji8",
+    "Ano": "1992",
+    "Mes": "4",
+    "Regiao": "Bálcãs",
+    "Tema": "Guerras Iugoslavas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Ano no título e capítulos densos: 'Bosnia's Political Breakdown', 'The First Battles and Ethnic Cleansing', 'Sarajevo Under Siege', 'Operation Corridor 92', 'The Fall of Jajce', 'Allies Turn Enemies: The Croat-Bosniak...'. O cerco de Sarajevo começou em abril de 1992. Sem dia porque o vídeo cobre os meses seguintes. Reaproveita o tema-raiz com 2 linhas e mesma Região; aquelas têm faixa 1945-1991, que é o prelúdio."
+  }
+]

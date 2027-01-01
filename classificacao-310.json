@@ -1,0 +1,55 @@
+[
+  {
+    "video_id": "0jPpmWB2rcs",
+    "Ano": "458 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Conquista romana da Itália",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Episódio 8 da série. Ano no título: Monte Álgido, 458 a.C. — o episódio da ditadura de Cincinato contra os équos. Reaproveita o par que os episódios 2 a 7 já usam, mesma Região. ATENÇÃO: a descrição deste vídeo é aviso de canal ('o período de festas está uma loucura, o vídeo longo da Guerra Russo-Japonesa sai no começo de janeiro'), não conteúdo — o assunto vem do título."
+  },
+  {
+    "video_id": "irDsVGtRa-s",
+    "Ano": "437 a.C.",
+    "Regiao": "Itália",
+    "Tema": "República Romana",
+    "Subtema": "Conquista romana da Itália",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Episódio 9. Ano no título: Fidenas, 437 a.C. A descrição é só 'Previous episode:' depois de limpar os links, que é o padrão desta série. Mesmo par dos episódios anteriores."
+  },
+  {
+    "video_id": "UVR1ku_BjUI",
+    "Ano": "1942",
+    "Mes": "12",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Eastern Front #81. A descrição é só 'Previous episode:', mas o título nomeia a Operação Pequeno Saturno, lançada em 16 de dezembro de 1942. Bate com a convenção do canal de publicar cada episódio 84 anos depois da semana tratada (publicado em 14/12/2026). Reaproveita o par dos episódios #77-#80, mesma Região."
+  },
+  {
+    "video_id": "egrVJjKGd7U",
+    "Ano": "1942",
+    "Mes": "12",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Eastern Front #82. Sem evidência nenhuma: a descrição é só 'Previous episode:' e o título ('Paulus' Hopes Fade') não nomeia evento datável. A data sai inteiramente da convenção de 84 anos — publicado em 20/12/2026, logo a semana de 20/12/1942, quando o 6º Exército em Stalingrado perdeu a chance de socorro. Por ser data de convenção e não de evidência, fica em 'média', como o protocolo manda para esta série."
+  },
+  {
+    "video_id": "72Za9pyT8Xg",
+    "Ano": "1942",
+    "Mes": "12",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Eastern Front #83. Caso raro nesta série: a descrição NÃO é 'Previous episode:' — é uma errata do próprio autor sobre uma frase do vídeo, e ela traz data explícita: 'On December 27th, the 3rd Guards and 13th Mechanised Corps shattered the Romanian 5th cavalry and 4th Infantry Divisions, advancing up to 60km by nightfall'. Isso confirma dezembro de 1942 por evidência, não só pela convenção de 84 anos (publicado em 28/12/2026)."
+  }
+]
