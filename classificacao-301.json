@@ -1,0 +1,87 @@
+[
+  {
+    "video_id": "F0S2zcCm3Vs",
+    "Ano": "495 - 560",
+    "Regiao": "Inglaterra",
+    "Tema": "Inglaterra anglo-saxã",
+    "Subtema": "Reino de Wessex",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição nomeia o assunto: a chegada de Cerdic e da tribo saxã dos Gewisse, que criaram o reino de Wessex. Tags: history, england, saxon, anglo, wessex. A faixa vai da chegada tradicional de Cerdic (495) à consolidação do reino sob Ceawlin. SUBTEMA NOVO 'Reino de Wessex' (revisar), pelo padrão de subtema por reino que a raiz já usa (Reino de Kent, Wihtwara, Hwicce)."
+  },
+  {
+    "video_id": "8wW1Bp2pyyE",
+    "Ano": "1430 - 1500",
+    "Regiao": "Inglaterra",
+    "Tema": "Guerra das Rosas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A descrição diz que Ewelme, hoje um lugar pacato ao pé dos Chilterns, já foi a casa da família mais poderosa da Inglaterra, os duques de Suffolk — os de la Pole, cuja ascensão e queda atravessam a Guerra das Rosas. A faixa vai da chegada de Alice Chaucer a Ewelme ao fim da linhagem. Reaproveita o tema-raiz com 2 linhas e mesma Região."
+  },
+  {
+    "video_id": "wwaC7jfqv4A",
+    "Ano": "1485",
+    "Regiao": "Inglaterra",
+    "Tema": "Dinastia Tudor",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "A descrição inteira é 'A ramble about the episode' — zero evidência. O título dá o número do episódio, e a própria página do podcast no Spotify diz que 'a partir do episódio 196 estamos nos Tudor', o que põe este vídeo na virada para 1485. ATENÇÃO: essa página do Spotify NÃO é evidência admissível pelo protocolo (título, capítulos, descrição e tags), então a datação é externa e vai como 'chute'. TEMA-RAIZ NOVO 'Dinastia Tudor' (revisar): o catálogo só tinha 'Reforma Protestante > Henrique VIII e o Anglicanismo'."
+  },
+  {
+    "video_id": "-mwsnfLV-O4",
+    "Ano": "1605 - 1615",
+    "Regiao": "Inglaterra",
+    "Tema": "Dinastia Stuart",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Faixa no próprio título ('AAG 1605 1615') e confirmada pela descrição: o fim da lua de mel de Jaime I, os gastos dele, o Grande Contrato de Robert Cecil e o escândalo Overbury. TEMA-RAIZ NOVO 'Dinastia Stuart' (revisar): o catálogo tem 'História do Cristianismo Moderno > Inglaterra dos Stuart' (1603-1714), mas aquele subtema está sob uma raiz de cristianismo e este vídeo é de finança de corte e escândalo, não de religião."
+  },
+  {
+    "video_id": "p-nWh0axOys",
+    "Ano": "1720 - 1793",
+    "Regiao": "Inglaterra",
+    "Tema": "História da ciência",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "A descrição fala da beleza, geografia e história de Selborne, em East Hampshire, e da ligação da aldeia com Gilbert White — o naturalista cuja 'Natural History of Selborne' (1789) é o motivo de o lugar ser conhecido. A faixa é a vida dele. Reaproveita o tema-raiz criado no lote 292. Cabia também em história local, que o catálogo não tem; a faixa é escolha minha a partir do nome citado, daí 'chute'."
+  },
+  {
+    "video_id": "AERs5jVI4_0",
+    "Ano": "1640 - 1799",
+    "Regiao": "Europa Ocidental",
+    "Tema": "Historiografia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Q&A de 1h35 em que Will Clark (French Revolutions Podcast) e o autor respondem perguntas dos ouvintes sobre COMO as revoluções francesa e inglesa se comparam. Por ser comparação entre duas revoluções, e não narrativa de uma delas, vai para 'Historiografia' em vez de 'Guerra Civil Inglesa' ou 'Revolução Francesa' — escolher uma das duas seria arbitrar qual é o assunto. A faixa cobre as duas, do Longo Parlamento ao 18 de Brumário. Região 'Europa Ocidental' pelo mesmo motivo."
+  },
+  {
+    "video_id": "fxzMfYyiFGw",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Relato da turnê anual de ouvintes do podcast, em 2024, por Norfolk e Suffolk. Cita cidades planejadas medievais e prodigy houses, mas é diário de viagem da comunidade do canal, não episódio de história: administrivia real. Nasce travada por design."
+  },
+  {
+    "video_id": "F6PU1Yv8QMU",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Mesma coisa do anterior, turnê de 2023 pela fronteira anglo-galesa, de Chester a Chepstow, com 25 ouvintes. Administrivia do canal."
+  },
+  {
+    "video_id": "zA_5O4-pCbU",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Anúncio do aplicativo do podcast para membros. Administrivia pura."
+  }
+]
