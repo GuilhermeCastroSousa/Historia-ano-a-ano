@@ -77,7 +77,7 @@ a linha fica.
 
 ---
 
-## Lista B — Região (62 termos)
+## Lista B — Região (64 termos)
 
 Regra: a região que o vídeo cobre **por inteiro**. Se cobre várias, sobe um nível
 (Inglaterra + França → Europa Ocidental). Se é global, `Global`.
@@ -99,10 +99,10 @@ Américas · Estados Unidos · América do Norte · América do Sul · México �
 América Central · Brasil · Bolívia · Haiti · Caribe
 
 **África**
-Sudão · África Austral · África Ocidental · Norte da África · África Oriental
+África · Sudão · África Austral · África Ocidental · Norte da África · África Oriental
 
 **Oceanos e Oceania**
-Atlântico · Pacífico · Índico · Ártico · Melanésia
+Atlântico · Pacífico · Índico · Ártico · Melanésia · Oceania
 
 **Genérico**
 Global
@@ -121,6 +121,26 @@ levantina, Ugarit e Filisteia; `Judeia` segue para o que é especificamente
 judaico; `Oriente Médio` para Mesopotâmia e o que a atravessa. A região subiu
 de 80% para 84% de acerto contra a planilha ordenada à mão, e a concordância de
 pares de +0,676 para **+0,700**.
+
+**`África` e `Oceania` entraram em 01/01/2027**, na adoção dos sete canais dos
+lotes 292-300, e as duas pelo mesmo motivo de mecanismo do `Américas`: não havia
+termo para o recorte que o vídeo pedia.
+
+`África` (lote 294, 2 linhas) é para **processo que atravessa o continente
+inteiro** — os dois vídeos do History Matters sobre a Partilha da África ("Why
+didn't the Dutch also scramble Africa?", "Why did France get so much of
+Africa?"). Os quatro termos sub-regionais (`Norte da África`, `África Ocidental`,
+`África Oriental`, `África Austral`) continuam sendo a escolha certa para
+assunto localizado, e **`África` não entra na `REGIAO_POR_TEMA`** pelo mesmo
+motivo que `Américas` não entrou: a referência quer o termo sub-regional na
+maioria das linhas. O lote 295 usou `África` numa terceira linha (por que a
+África pré-colonial não tinha a roda), que também é transcontinental.
+
+`Oceania` (lote 298, 1 linha) é para **Austrália, Nova Zelândia e o continente**,
+e entrou porque a Guerra dos Emus não tinha onde cair. `Melanésia` (76 linhas) é
+o acervo do Pacífico na Segunda Guerra e não serve; `Pacífico` designa o teatro
+oceânico, não a terra. Ilha da Polinésia segue em `Pacífico` — foi onde Rapa Nui
+ficou no lote 300.
 
 **`Américas` entrou em 27/11/2026**, pelo mesmo motivo de mecanismo do
 `Levante`: a coluna `Região` não tinha termo continental combinado, e a nota de

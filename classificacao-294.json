@@ -1,0 +1,239 @@
+[
+  {
+    "video_id": "uw8sjn7z0Ls",
+    "Ano": "1274 - 1281",
+    "Regiao": "Japão",
+    "Tema": "Invasões Mongóis do Japão",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Reaproveita o tema-raiz que o catálogo já tem com exatamente esta faixa e esta Região (3 linhas)."
+  },
+  {
+    "video_id": "AgaY0Zvkd8I",
+    "Ano": "1519 - 1556",
+    "Regiao": "Europa",
+    "Tema": "Casa de Habsburgo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição descreve a extensão dos domínios de Carlos V na Europa e no Império Espanhol das Américas. A faixa é o reinado imperial dele, da eleição (1519) à abdicação (1556), que é o assunto do título. Reaproveita 'Casa de Habsburgo' (4 linhas, faixa 1020-1356) — DIVERGE da faixa daquelas, que tratam da ascensão medieval da dinastia."
+  },
+  {
+    "video_id": "ynhI5fZ_Uhk",
+    "Ano": "1835 - 1902",
+    "Regiao": "África Austral",
+    "Tema": "Guerras dos Bôeres",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição diz que os bôeres viveram em atrito com os britânicos 'throughout the 19th century'. A faixa vai do Grande Trek (1835) ao fim da Segunda Guerra dos Bôeres (1902). TEMA-RAIZ NOVO 'Guerras dos Bôeres' (revisar): nada de bôer ou África do Sul na planilha."
+  },
+  {
+    "video_id": "_qD2qcZrFAE",
+    "Ano": "1831 - 1841",
+    "Regiao": "Egito",
+    "Tema": "Egito de Muhammad Ali",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título (1840) e na descrição ('após rebelar-se contra o Império Otomano nos anos 1830'). A faixa são as duas Guerras Egípcio-Otomanas, de 1831 à Convenção de Londres que forçou a devolução do território. TEMA-RAIZ NOVO 'Egito de Muhammad Ali' (revisar): das 146 linhas de Região 'Egito', nenhuma trata do Egito do século XIX."
+  },
+  {
+    "video_id": "rxV9Jx7fx3c",
+    "Ano": "1799 - 1815",
+    "Regiao": "Europa",
+    "Tema": "Guerras Napoleônicas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição fala da 'sequência vitoriosa de 13 anos' de Napoleão, o que datado de trás para frente põe o início no 18 de Brumário (1799) e o fim em Waterloo. Reaproveita o tema-raiz com 32 linhas; a faixa daquelas é 1792-1815, e esta começa depois porque o vídeo trata do Napoleão no poder, não das guerras revolucionárias."
+  },
+  {
+    "video_id": "zIknCgPbRyc",
+    "Ano": "1898",
+    "Regiao": "Caribe",
+    "Tema": "Guerra Hispano-Americana",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: a Guerra Hispano-Americana de 1898. TEMA-RAIZ NOVO 'Guerra Hispano-Americana' (revisar) — cuidado, o catálogo tem 'Guerras de Independência Hispano-Americanas' (28 linhas), que é outra coisa: as independências da América do Sul, 1492-1700 na faixa registrada."
+  },
+  {
+    "video_id": "CoxRduAbxRs",
+    "Ano": "1881 - 1914",
+    "Regiao": "África",
+    "Tema": "Partilha da África",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição situa a corrida pela África 'in the late 19th century' e explica por que os holandeses ficaram de fora. A faixa é a Partilha canônica, da ocupação britânica do Egito à Primeira Guerra. TEMA-RAIZ NOVO 'Partilha da África' (revisar): o catálogo só tinha colonialismos por nacionalidade ('Colonialismo italiano', 'Colonialismo britânico'), nenhum tema do processo em si. REGIÃO NOVA 'África' (revisar): não há termo continental na Lista B, e o assunto atravessa o continente — mesmo critério que criou 'Américas'."
+  },
+  {
+    "video_id": "KKgpIukWJdM",
+    "Ano": "1881 - 1914",
+    "Regiao": "África",
+    "Tema": "Partilha da África",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Mesma faixa e mesmo tema-raiz novo do episódio sobre os holandeses: a descrição usa a mesma moldura ('when Africa was Scrambled by the European powers (and Belgium) in the late 19th century') e pergunta por que a França ficou com tanto."
+  },
+  {
+    "video_id": "0n7N5HjH12Q",
+    "Ano": "1861",
+    "Regiao": "Estados Unidos",
+    "Tema": "Guerra Civil Americana",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição nomeia os quatro estados fronteiriços (Delaware, Maryland, Kentucky e Missouri) e a escolha que tiveram de fazer, que é a de 1861. Reaproveita o tema-raiz com 21 linhas."
+  },
+  {
+    "video_id": "IcO9cQZKhF0",
+    "Ano": "1914 - 1918",
+    "Regiao": "Bálcãs",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência, mas a descrição é explícita quanto ao assunto: o que Princip pensou depois de ter desencadeado a guerra. A faixa vai do atentado (1914) à morte dele na prisão (1918). Região 'Bálcãs', de onde ele era e onde foi preso — não 'Europa', porque o recorte é ele, não a guerra."
+  },
+  {
+    "video_id": "H63wgtmW8fQ",
+    "Ano": "1914",
+    "Mes": "8",
+    "Regiao": "Inglaterra",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O assunto é a decisão britânica de entrar na guerra, que é de agosto de 1914. A descrição discute o saldo (baixas, custo financeiro) para responder se valeu a pena, mas o período tratado é a decisão."
+  },
+  {
+    "video_id": "nVFqq1a1r_s",
+    "Ano": "1914 - 1918",
+    "Regiao": "Áustria",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O assunto é o desempenho austro-húngaro na guerra inteira, daí a faixa completa. Região 'Áustria', que o catálogo já usa em 21 linhas, em vez de 'Europa' — o recorte é o império, não a frente."
+  },
+  {
+    "video_id": "HZpyTTsx0xw",
+    "Ano": "1917",
+    "Regiao": "Estados Unidos",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição situa depois da entrada dos EUA na guerra, quando Roosevelt se ofereceu para voltar ao exército: 1917. Sem mês porque a recusa de Wilson se arrasta pelo ano."
+  },
+  {
+    "video_id": "I3b_Fwofa_w",
+    "Ano": "1918",
+    "Mes": "11",
+    "Regiao": "Alemanha",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: a abdicação de Guilherme II em 1918, logo antes do armistício — portanto novembro."
+  },
+  {
+    "video_id": "QFrzGhlRAkw",
+    "Ano": "1919 - 1939",
+    "Regiao": "Europa",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Tratados de paz",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição diz que a paz de Versalhes deveria durar 'mais de 20 anos' e não durou — o que dá a faixa: de 1919 à eclosão da Segunda Guerra. SUBTEMA NOVO 'Tratados de paz' (revisar) dentro da raiz de 31 linhas; o catálogo não tinha nada de Versalhes nem de entreguerras."
+  },
+  {
+    "video_id": "_W91vYZETPM",
+    "Ano": "1919 - 1920",
+    "Regiao": "Europa",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Tratados de paz",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O assunto são as reparações dos demais Impérios Centrais, fixadas nos tratados de Saint-Germain, Neuilly, Trianon e Sèvres, assinados entre 1919 e 1920. Mesmo subtema novo do episódio sobre Versalhes."
+  },
+  {
+    "video_id": "YuYDi5dh_70",
+    "Ano": "1935 - 1939",
+    "Regiao": "Alemanha",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição lista as anexações que o vídeo cobre — Sarre, Áustria e as seguintes —, o que põe a faixa de 1935 (plebiscito do Sarre) a 1939. Reaproveita o subtema 'Prelúdio', que tem 31 linhas."
+  },
+  {
+    "video_id": "b_H7jLFKJuU",
+    "Ano": "1939",
+    "Mes": "8",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Prelúdio",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data exata na descrição: agosto de 1939, a assinatura do Pacto Molotov-Ribbentrop."
+  },
+  {
+    "video_id": "EanhxpMDfDc",
+    "Ano": "1940",
+    "Mes": "5",
+    "Regiao": "Inglaterra",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: 1940. Churchill assumiu em 10 de maio; sem dia porque o episódio trata da crise política que levou a isso, não da posse."
+  },
+  {
+    "video_id": "DvVqcgBiddc",
+    "Ano": "1941 - 1942",
+    "Regiao": "Global",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição ancora em Pearl Harbor e na decisão de Roosevelt sobre a prioridade. A faixa é a vigência da estratégia 'Germany First', de dezembro de 1941 ao longo de 1942. Região 'Global' porque o assunto é a escolha entre dois teatros, não um deles."
+  },
+  {
+    "video_id": "RgI-hR82Jss",
+    "Ano": "1945",
+    "Mes": "8",
+    "Dias": "14",
+    "Regiao": "Japão",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: 1945, no momento em que o governo japonês confirmou a intenção de se render. É o Incidente Kyūjō, na noite de 14 para 15 de agosto. Reaproveita o subtema com 221 linhas."
+  },
+  {
+    "video_id": "0cxMrCykadY",
+    "Ano": "1895 - 1952",
+    "Regiao": "Taiwan",
+    "Tema": "Taiwan",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição dá a ponta inicial explicitamente: o Japão perdeu 'tudo o que ganhara desde 1895', ano em que tomou Taiwan. O fim é o Tratado de São Francisco, em que o Japão renuncia à ilha sem dizer a quem. Reaproveita o tema-raiz 'Taiwan' (4 linhas)."
+  },
+  {
+    "video_id": "T_OqU3ONq3w",
+    "Ano": "1927 - 1949",
+    "Regiao": "China",
+    "Tema": "China Moderna",
+    "Subtema": "Guerra Civil Chinesa",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição diz que os comunistas começaram em desvantagem. A Guerra Civil Chinesa vai de 1927 à proclamação da República Popular. SUBTEMA NOVO 'Guerra Civil Chinesa' (revisar) dentro de 'China Moderna', que tinha 1 linha só, com faixa 1839-2026."
+  },
+  {
+    "video_id": "49s1EHBzmFQ",
+    "Ano": "1917 - 1947",
+    "Regiao": "Global",
+    "Tema": "Guerra Fria",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência: a descrição lista as características da Guerra Fria e o título pergunta quando ela realmente começou — ou seja, o vídeo percorre candidatos a marco inicial. A faixa cobre os candidatos usuais, da Revolução Russa à Doutrina Truman, e é portanto arbitrada por mim: 'chute'."
+  },
+  {
+    "video_id": "QdmJsqDceV4",
+    "Ano": "1959 - 1991",
+    "Regiao": "Caribe",
+    "Tema": "Guerra Fria",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição diz 'ao longo da Guerra Fria' e que Castro nunca reconheceu a posse estadunidense de Guantánamo. A faixa vai da tomada do poder por Castro ao fim da Guerra Fria."
+  }
+]

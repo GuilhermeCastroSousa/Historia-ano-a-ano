@@ -1,0 +1,245 @@
+[
+  {
+    "video_id": "KGbhGFLH8Kg",
+    "Ano": "3000 a.C. - 2026",
+    "Regiao": "Global",
+    "Tema": "História do Perfume",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O título promete 'millennia long' e a descrição diz que sacerdotes usavam aroma 'across the world', o que põe a ponta inicial no incenso ritual do Egito/Mesopotâmia. TEMA-RAIZ NOVO 'História do Perfume' (revisar), pelo padrão de 'História da Pimenta'. A faixa é arbitrada pelas pontas do gênero, não lida na evidência — por isso 'chute'."
+  },
+  {
+    "video_id": "A0II-xDeW6o",
+    "Ano": "868 - 1500",
+    "Regiao": "Global",
+    "Tema": "Jogos de tabuleiro e cartas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição dá o trajeto: origem na Ásia, difusão pelo Oriente Médio e chegada à Europa, até os naipes e figuras atuais. 868 é a primeira menção chinesa a cartas; o fim é a fixação dos naipes europeus. Reaproveita o tema-raiz que o catálogo já tem com 2 linhas, mas aquelas estão em Ano '*' e esta entra na linha do tempo, porque aqui há difusão datável."
+  },
+  {
+    "video_id": "n4OH4-NZXCg",
+    "Ano": "1492 - 1700",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Piratas Judeus",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição nomeia Sinan Reis (que serviu com Barba-Ruiva, morto em 1546) e Samuel Pallache (1550-1616); as tags trazem o Decreto de Alhambra (1492) e a Jamaica. TEMA-RAIZ NOVO 'Piratas Judeus' (revisar): o catálogo tem três temas de pirataria e este é de época fechada, como 'Piratas Berberes' — não cabe em 'História da pirataria', que é o transversal."
+  },
+  {
+    "video_id": "2CRV8i4WYLE",
+    "Ano": "1122 - 1204",
+    "Regiao": "França",
+    "Tema": "Leonor da Aquitânia",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição ancora em 1137, quando ela se casa com Luís após a morte do pai. A faixa é a vida dela (1122-1204). TEMA-RAIZ NOVO 'Leonor da Aquitânia' (revisar), pelo padrão de raiz por pessoa de 'Napoleão Bonaparte'; o catálogo não tinha nada de Aquitânia, Plantageneta nem Angevinos."
+  },
+  {
+    "video_id": "jUrseGoOJYc",
+    "Ano": "1293 - 1527",
+    "Regiao": "Indonésia",
+    "Tema": "Império Majapahit",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Reaproveita o tema-raiz que o catálogo já tem com exatamente esta faixa e esta Região."
+  },
+  {
+    "video_id": "Ow48wSZNP04",
+    "Ano": "1605 - 1682",
+    "Regiao": "Inglaterra",
+    "Tema": "História da ciência",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a faixa é a vida de Thomas Browne (1605-1682), que o título situa no século XVII. Reaproveita o tema-raiz criado no lote 292 — Browne desmontando crenças populares é exatamente o assunto daquela raiz."
+  },
+  {
+    "video_id": "5eIzVwS8z4o",
+    "Ano": "1712 - 1786",
+    "Regiao": "Alemanha",
+    "Tema": "História da Prússia",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Compilado completo da série sobre Frederico, o Grande; a faixa é a vida dele (1712-1786), e a descrição cobre da infância sob Frederico Guilherme I ao reinado. Reaproveita o tema-raiz com 10 linhas, cuja faixa é 1226-1525 — DIVERGE, porque aquelas tratam da Ordem Teutônica e esta do reino setecentista."
+  },
+  {
+    "video_id": "AG5jzaocy4I",
+    "Ano": "1742 - 1776",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "Subtema": "Nathanael Greene",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Episódio 1 da série. Sem data na evidência: a descrição é o bloco padrão 'Recommended Reading & Extra Context', reciclado entre os quatro episódios. A faixa vai do nascimento de Greene (1742) à entrada dele no Exército Continental. SUBTEMA NOVO 'Nathanael Greene' (revisar) dentro da raiz de 36 linhas."
+  },
+  {
+    "video_id": "rBnn4LGtx6A",
+    "Ano": "1778 - 1780",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "Subtema": "Nathanael Greene",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Episódio 2, 'Logistics of War': é o período em que Greene foi intendente-geral do Exército Continental (1778-1780). Descrição reciclada, igual à dos outros episódios da série — a faixa vem do título, não dela."
+  },
+  {
+    "video_id": "7dfTW0sOs-4",
+    "Ano": "1780 - 1781",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "Subtema": "Nathanael Greene",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Episódio 3, 'Savior of the South': a campanha do Sul sob comando de Greene, de outubro de 1780 a 1781. Descrição reciclada. Fecho em 1781 e não em 1783 porque o título é sobre a campanha, não sobre o fim da guerra."
+  },
+  {
+    "video_id": "vjRVKTDLvnM",
+    "Ano": "1742 - 1783",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "Subtema": "Nathanael Greene",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Vídeo 'Extra Context': o canal responde perguntas sobre a série toda e admite erros. Por cobrir a série inteira, leva a faixa completa — da vida de Greene ao fim da guerra — e não a de um episódio. A descrição lista as perguntas (quacres, afro-americanos na Revolução) e não traz data nenhuma."
+  },
+  {
+    "video_id": "9WdRURcLLgM",
+    "Ano": "1819 - 1821",
+    "Regiao": "Pacífico",
+    "Tema": "História da Baleação",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição situa a indústria baleeira no século XIX e as tags dizem 'whaling ships 1800s' e 'essex'. O Essex zarpou em 1819, foi afundado por um cachalote em novembro de 1820 e os sobreviventes foram resgatados em 1821. TEMA-RAIZ NOVO 'História da Baleação' (revisar): nada de baleia ou baleação na planilha. Região 'Pacífico', onde o naufrágio aconteceu."
+  },
+  {
+    "video_id": "b_QX5em9qUw",
+    "Ano": "1839 - 1937",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Era Dourada",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a faixa é a vida de Rockefeller (1839-1937), que a descrição cobre do petróleo à filantropia. SUBTEMA NOVO 'Era Dourada' (revisar) dentro da raiz, que até aqui só tinha 'Igreja Negra e Direitos Civis'. As tags trazem a Greve de Homestead e Henry Clay Frick, que são contexto do episódio, não o assunto."
+  },
+  {
+    "video_id": "szvRHq5gPQk",
+    "Ano": "1872 - 1892",
+    "Regiao": "Estados Unidos",
+    "Tema": "História da ciência",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição nomeia a rivalidade entre Marsh e Cope nas Montanhas Rochosas. As Guerras dos Ossos vão do início dos anos 1870 à morte de Cope. Reaproveita o tema-raiz criado no lote 292 em vez de abrir uma raiz de paleontologia — nada de fóssil ou dinossauro existe na planilha."
+  },
+  {
+    "video_id": "HqxpwMJpkPA",
+    "Ano": "1872",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Escândalos do governo Grant",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Episódio 2 da série sobre corrupção presidencial. O escândalo ferroviário é o Crédit Mobilier, revelado em 1872. A descrição é quase toda publicidade ('Helix Sleep 4th of July Sale') e não traz data — cuidado com esse canal, o bloco comercial vem antes do conteúdo. SUBTEMA NOVO 'Escândalos do governo Grant' (revisar)."
+  },
+  {
+    "video_id": "CGI60W8MOb4",
+    "Ano": "1875",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Escândalos do governo Grant",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Episódio 3. A descrição diz 'By the mid-1870s'; o Whiskey Ring foi exposto em 1875. Mesmo subtema novo do episódio anterior."
+  },
+  {
+    "video_id": "RGxDtMMVEoQ",
+    "Ano": "1869 - 1877",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Escândalos do governo Grant",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Vídeo 'Extra Context' da série: cobre os dois mandatos de Grant (1869-1877), não um escândalo só, e por isso leva a faixa inteira. Descrição sem data, só a campanha do calendário e as perguntas respondidas."
+  },
+  {
+    "video_id": "WCPEypa2CjA",
+    "Ano": "1790 - 1800",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "O assunto é a residência presidencial de Washington na Filadélfia e as pessoas escravizadas que viviam nela — as tags trazem Ona Judge, que fugiu em 1796. A faixa é a ocupação da casa (1790-1800). ATENÇÃO: a descrição abre pela remoção da exposição em janeiro de 2026, que é o gancho de atualidade, não o período tratado — catalogado pelo assunto, como manda o protocolo."
+  },
+  {
+    "video_id": "J0xO8NNNELE",
+    "Ano": "1914 - 1923",
+    "Regiao": "Oriente Médio",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Frente do Oriente Médio",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Compilado completo. A descrição descreve o colapso otomano e a divisão dos territórios por Gra-Bretanha e França, com os povos locais lutando por independência: de 1914 ao Tratado de Lausanne (1923). Reaproveita o par que o lote 287 já usou para o compilado otomano da Primeira Guerra; DIVERGE da faixa daquelas 4 linhas (1914-1919) porque a partilha vai além do armistício."
+  },
+  {
+    "video_id": "hLRzMV18-fw",
+    "Ano": "1970",
+    "Mes": "4",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Massacre de Kent State",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Episódio 1. Data na descrição: 30 de abril de 1970, o pronunciamento de Nixon sobre o Camboja. Sem dia porque o episódio cobre a reação dos dias seguintes, não só o discurso. SUBTEMA NOVO 'Massacre de Kent State' (revisar)."
+  },
+  {
+    "video_id": "p4DRbMRrL-k",
+    "Ano": "1970",
+    "Mes": "5",
+    "Dias": "4",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Massacre de Kent State",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Episódio 2. Data exata na descrição: 4 de maio de 1970, quando a Guarda Nacional de Ohio atirou. Mesmo subtema novo."
+  },
+  {
+    "video_id": "ue4tGASgjEM",
+    "Ano": "1970",
+    "Mes": "5",
+    "Dias": "8",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Massacre de Kent State",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Episódio 3. Sem data na evidência: a descrição é o bloco reciclado da série. O Hard Hat Riot foi em 8 de maio de 1970, em Nova York, quatro dias depois de Kent State — data posta por mim, não lida, por isso 'média'."
+  },
+  {
+    "video_id": "LAIJclA8nD0",
+    "Ano": "1970",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Massacre de Kent State",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Vídeo 'Extra Context' da série: as tags dizem '1970' e a descrição lista as perguntas respondidas (isenção de alistamento para universitários, se a salva foi coordenada, o uso de baionetas). Fica no ano sem mês porque cobre a série toda."
+  },
+  {
+    "video_id": "_dGGgBNJIbY",
+    "Ano": "800 - 1924",
+    "Regiao": "Global",
+    "Tema": "História dos Feriados",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Compilado de quatro histórias que a descrição lista: o Bode de Yule (nórdico, daí a ponta em 800), as disputas inglesa e americana em torno do Natal (séculos XVII-XIX), o Motim do Eggnog em West Point (1826) e a parada do Macy's (1924). A faixa cobre as quatro, mas só duas têm data na evidência — por isso 'chute'. Reaproveita o tema-raiz que o catálogo já tem com 'Halloween'."
+  },
+  {
+    "video_id": "LPfiVI1YEq4",
+    "Ano": "1840 - 1991",
+    "Regiao": "Rússia",
+    "Tema": "História dos Feriados",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência — a descrição só descreve a figura (barba, manto azul, cajado). O título diz 'The Soviet Santa', então o miolo é a reinvenção soviética de Ded Moroz (1935-1991); a ponta inicial é a fixação literária da figura no século XIX. Faixa arbitrada nas duas pontas, daí 'chute'. Mesmo tema-raiz do compilado de feriados."
+  }
+]

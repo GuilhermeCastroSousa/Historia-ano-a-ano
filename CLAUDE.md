@@ -17,15 +17,26 @@ e, aqui, no máximo uma linha se houver uma **armadilha operacional** nova.
 
 ---
 
-## Estado: **6170 linhas, 109 por aprovar** (lotes 283-291)
+## Estado: **6360 linhas, 299 por aprovar** (lotes 283-300)
 
-**O Kings and Generals está `em andamento`** e é o canal da vez. Os outros 20
-seguem `encerrado`.
+São **28 canais**. Cinco estão `em andamento`: Kings and Generals e os quatro
+canais novos que sobraram com acervo (Icles Rodrigues, Extra History, History
+Matters, The Armchair Historian). Os outros 23 seguem `encerrado`.
 
-`verificar.py` passa limpo, mas os lotes **283 a 291 não foram aprovados** — são
-109 linhas destravadas, 51 delas em `revisar`. Rode o `/aprovar 283 ... 291`
-antes de considerar o catálogo fechado. As paradas estão em
-`paradas/parada-283-286.md` e `parada-287-291.md`.
+`verificar.py` passa limpo, mas **nada de 283 a 300 foi aprovado** — são 299
+linhas destravadas, 217 delas em `revisar`. Rode o `/aprovar` antes de
+considerar o catálogo fechado. As paradas estão em `paradas/parada-283-286.md`,
+`parada-287-291.md`, `parada-292-295.md` e `parada-296-300.md`.
+
+**Em 01/01/2027 entraram sete canais novos (lotes 292-300, 190 linhas).** Três
+deles já estão esgotados e provados: Premodernist (28 linhas), Fall of
+Civilizations (45) e OverSimplified (17). Os outros quatro têm **2056 vídeos de
+acervo antigo pendentes** — ver a tabela de canais. Os sete estrearam **35
+temas-raiz, 10 subtemas e 2 regiões** (`África` e `Oceania`, já na Lista B), e
+expuseram buracos grandes: o catálogo não tinha **Brasil**, **Vietnã**,
+**nazismo/Alemanha nazista**, **fascismo italiano**, **pré-história** nem
+**história da ciência/tecnologia**. As duas paradas registram o que ficou
+pendente de decisão.
 
 **Duas frentes abertas, e elas se confundem fácil:**
 
@@ -87,6 +98,13 @@ O K&G público tem 4 vídeos novos e 209 antigos pendentes (ver Ressalvas).
 | History of Philosophy Without Any Gaps | 184-214, 248 | `@HistoryofPhilosophywithoutGaps` |
 | ESOTERICA | 215-230, 249 | `@TheEsotericaChannel` |
 | Kings and Generals (Membros) | 250-267, 281 | `--playlist PLaBYW76inbX7ohi5Dz_U5d8inHnC8jsSS --incluir-exclusivos` |
+| Icles Rodrigues (História FM) | 292 | `@icles.rodrigues` — **461 antigos pendentes** |
+| Extra History | 293 | `@extrahistory` — **998 antigos pendentes** |
+| History Matters | 294 | `@HistoryMatters` — **345 antigos pendentes** |
+| Premodernist | 295, 299 | `@premodernist_history` — **esgotado e provado** |
+| Fall of Civilizations | 296, 300 | `@FallofCivilizations` — **esgotado e provado** |
+| The Armchair Historian | 297 | `@TheArmchairHistorian` — **252 antigos pendentes** |
+| OverSimplified | 298 | `@OverSimplified` — **esgotado e provado** |
 
 Os lotes de 268 a 281 são a revisita de 13/12/2026 — um lote por canal que tinha
 material novo, na ordem: K&G 268, Thersites 269, Invicta 270, HPI 271, ESOTERICA
@@ -516,14 +534,23 @@ Estão detalhadas no `protocolo.md`. As que mais reincidiram:
   Já apareceram tags de Vicksburg/1863 num vídeo de Atlanta/1864. **Capítulos
   ganham de tags e de descrição sempre que houver conflito.** Cuidado também com
   número real citado no bloco "Related Videos:", que descreve *outro* vídeo.
+  **O limite disso é o The Armchair Historian** (lote 297): 15 de 25 vídeos com a
+  mesma descrição de patrocínio, e as tags são um bloco fixo que diz `the second
+  world war` em **todos** eles — inclusive no do Genocídio de Ruanda e no da
+  Batalha de Hemmingstedt. Num canal assim, tag não é evidência: sobra o título.
 - **Desalinhamento de tupla ao montar linhas em lote.** Já custou 14 linhas sem
   `publicado`/`Título`, e mais 3 linhas apagadas durante a correção. Conte os
   campos de cada linha **antes** de montar a planilha, e confira o conjunto de
   ids contra o `lote-NN.md`.
 - **Regex de data míope.** Já ignorou anos de três dígitos e `centuries` no
   plural. Todo padrão novo de data se testa contra a faixa inteira do catálogo,
-  de 20000 a.C. a hoje (o limite mudou de 3300 a.C. na adoção do canal Ancient
-  Americas, lote 77 — povoamento das Américas).
+  **de 500000 a.C. a hoje**. Este arquivo dizia "20000 a.C." até 01/01/2027 e
+  estava errado: o menor `ano_inicio` real é **-500000**, na linha `Origens da
+  guerra`. O piso foi descendo por adoção de canal — 3300 a.C. até o lote 77
+  (Ancient Americas, povoamento das Américas) e depois mais fundo. A Idade da
+  Pedra do lote 299 ficou presa nesse piso: o período real começa há ~3,3 milhões
+  de anos, mas a linha foi cortada em 500000 a.C. para não flutuar sozinha na
+  ponta da v3 (ver `paradas/parada-296-300.md`).
 - **Frase evocativa não é data, e ponta de faixa não se estende por inferência**
   de gênero ou formato do episódio. Ache o evento real por trás da frase.
 - **A fonte erra.** Quando o vídeo contradiz o fato conhecido, vale o fato, e a

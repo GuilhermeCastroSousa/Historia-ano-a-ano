@@ -1,0 +1,240 @@
+[
+  {
+    "video_id": "oWWeQEGHisc",
+    "Ano": "476 - 800",
+    "Regiao": "Europa",
+    "Tema": "Império Romano",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem evidência nenhuma: a descrição é só patrocínio (boot.dev) e as tags são o bloco reciclado do canal. O título 'Rome: After the Fall' situa o vídeo no mundo pós-476; a faixa vai da deposição de Rômulo Augústulo à coroação de Carlos Magno, que é o recorte usual desse panorama. Arbitrada por mim, daí 'chute'."
+  },
+  {
+    "video_id": "RSjMtbHBJDQ",
+    "Ano": "1500",
+    "Mes": "2",
+    "Dias": "17",
+    "Regiao": "Alemanha",
+    "Tema": "República de Ditmarschen",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência: descrição só com links, tags recicladas, zero datas. A Batalha de Hemmingstedt, em que os camponeses de Ditmarschen derrotaram o exército dinamarquês-holsteiniano, foi em 17 de fevereiro de 1500 — data posta por mim a partir do nome da batalha, não lida. TEMA-RAIZ NOVO 'República de Ditmarschen' (revisar): nada de Dinamarca, Holstein ou Ditmarschen na planilha."
+  },
+  {
+    "video_id": "XglWLZfpYh8",
+    "Ano": "1556 - 1714",
+    "Regiao": "Península Ibérica",
+    "Tema": "Império Espanhol",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Vídeo contrafactual ('How to Save the Spanish Empire') patrocinado pelo Europa Universalis V, o que sugere recorte de Época Moderna. A faixa é o declínio dos Habsburgos espanhóis, de Filipe II ao fim da Guerra de Sucessão. TEMA-RAIZ NOVO 'Império Espanhol' (revisar). Nada na evidência sustenta a faixa: 'chute'."
+  },
+  {
+    "video_id": "pp7l-JQQ2IY",
+    "Ano": "1700 - 1721",
+    "Regiao": "Leste Europeu",
+    "Tema": "Grande Guerra do Norte",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título nomeia a guerra. Reaproveita o tema-raiz com 10 linhas e mesma Região; aquelas têm faixa 1700, esta cobre a guerra inteira até Nystad, porque é um panorama."
+  },
+  {
+    "video_id": "b_aL0-R2z3Y",
+    "Ano": "1809 - 1826",
+    "Regiao": "América do Sul",
+    "Tema": "Guerras de Independência Hispano-Americanas",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título nomeia o conjunto de guerras. Faixa dos primeiros levantes (1809) à rendição de Callao (1826). Reaproveita o tema-raiz com 28 linhas e mesma Região — DIVERGE muito da faixa registrada naquelas (1492-1700), que parece ser do período colonial anterior, não das guerras."
+  },
+  {
+    "video_id": "IimJjMT7JjI",
+    "Ano": "1919 - 1943",
+    "Regiao": "Itália",
+    "Tema": "Fascismo italiano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência (descrição de patrocínio, tags recicladas). As Camicie Nere vão da fundação dos Fasci di Combattimento à queda de Mussolini. TEMA-RAIZ NOVO 'Fascismo italiano' (revisar): nada de fascismo ou Mussolini na planilha, apesar das 646 linhas de Região 'Itália'."
+  },
+  {
+    "video_id": "EtGLIBsJuec",
+    "Ano": "1910 - 1945",
+    "Regiao": "Coreia",
+    "Tema": "Coreia sob domínio japonês",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título dá o assunto e ele tem faixa canônica: da anexação em 1910 à rendição japonesa. TEMA-RAIZ NOVO 'Coreia sob domínio japonês' (revisar): das 17 linhas de Região 'Coreia', as que têm tema são 'Guerra da Coreia' (1950), que é o período seguinte."
+  },
+  {
+    "video_id": "nc4tcJL6-W0",
+    "Ano": "1915 - 1918",
+    "Regiao": "Inglaterra",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. O desenvolvimento do tanque britânico vai do Comitê dos Navios Terrestres (1915) ao fim da guerra. Reaproveita o tema-raiz com 50 linhas."
+  },
+  {
+    "video_id": "hqt96HLH6PM",
+    "Ano": "1914 - 1918",
+    "Regiao": "Oriente Médio",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Frente do Oriente Médio",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título nomeia a frente. Reaproveita o subtema com 6 linhas e mesma Região. Fica em 1918 e não em 1919 porque o título é sobre o teatro de guerra, não sobre a partilha posterior."
+  },
+  {
+    "video_id": "zIrOhD5YPMQ",
+    "Ano": "1936 - 1939",
+    "Regiao": "Península Ibérica",
+    "Tema": "Guerra Civil Espanhola",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título nomeia a guerra, que vai de julho de 1936 a abril de 1939. Reaproveita o tema-raiz com 4 linhas e mesma Região; a faixa registrada naquelas é 1931-1936, que é o prelúdio republicano."
+  },
+  {
+    "video_id": "p-gleC7WxNY",
+    "Ano": "1939 - 1945",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título dá o assunto e a faixa: a ocupação alemã da Polônia, de setembro de 1939 à libertação. Sem subtema — o catálogo não tem um de ocupação ou vida civil."
+  },
+  {
+    "video_id": "MHluyfOJRSo",
+    "Ano": "1939 - 1945",
+    "Regiao": "Hungria",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência além do título, que promete a guerra inteira pela ótica húngara. Região 'Hungria', que o catálogo já usa em 16 linhas."
+  },
+  {
+    "video_id": "-B1emleGujk",
+    "Ano": "1941 - 1945",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. O colaboracionismo soviético (Vlasov, os Hiwis, as legiões orientais) começa com a Barbarossa e acaba com a guerra. Reaproveita o subtema com 89 linhas."
+  },
+  {
+    "video_id": "vcg1WMzr9xw",
+    "Ano": "1943 - 1945",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. O salto de ilha em ilha estadunidense vai de Cartwheel (1943) a Okinawa. Reaproveita o subtema com 222 linhas."
+  },
+  {
+    "video_id": "0s0N8BrxCok",
+    "Ano": "1944 - 1945",
+    "Regiao": "Alemanha",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência; o ano está no título. As unidades de última hora (Volkssturm, divisões Volksgrenadier) foram criadas a partir de setembro de 1944, então a faixa abre em 1944 apesar do '1945' do título."
+  },
+  {
+    "video_id": "CtPGZxaSnv4",
+    "Ano": "1944",
+    "Mes": "12",
+    "Dias": "17",
+    "Regiao": "Europa Ocidental",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. O Massacre de Malmedy foi em 17 de dezembro de 1944, na ofensiva das Ardenas — data posta por mim a partir do nome, não lida. Região 'Europa Ocidental' (Bélgica)."
+  },
+  {
+    "video_id": "cqMouZcoWMA",
+    "Ano": "1994",
+    "Mes": "4",
+    "Regiao": "África Oriental",
+    "Tema": "Genocídio de Ruanda",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O título nomeia o evento, que começou em 6 de abril de 1994 e durou cem dias. Sem dia porque cobre os cem dias. TEMA-RAIZ NOVO 'Genocídio de Ruanda' (revisar): o catálogo só tinha 'Genocídio Circassiano'. ATENÇÃO: as tags deste vídeo dizem 'the second world war' — é o bloco reciclado do canal, não tem nada a ver com o assunto."
+  },
+  {
+    "video_id": "o9sr8sviSIs",
+    "Ano": "1968",
+    "Mes": "3",
+    "Dias": "16",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Guerra do Vietnã",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. O Massacre de Mỹ Lai foi em 16 de março de 1968 — data posta por mim a partir do nome. TEMA-RAIZ NOVO 'Guerra do Vietnã' (revisar): nada de Vietnã na planilha, o que é um buraco grande para um catálogo de 6 mil linhas."
+  },
+  {
+    "video_id": "kOCFX3-EgYs",
+    "Ano": "1981 - 2011",
+    "Regiao": "Norte da África",
+    "Tema": "Líbia de Gaddafi",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. A Guarda Revolucionária Feminina de Gaddafi foi formada no início dos anos 1980 e dissolvida com a queda dele em 2011. TEMA-RAIZ NOVO 'Líbia de Gaddafi' (revisar): nada de Líbia na planilha."
+  },
+  {
+    "video_id": "-sJhk8qscSs",
+    "Ano": "1961",
+    "Mes": "12",
+    "Regiao": "Índia",
+    "Tema": "Descolonização do Império Britânico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. A anexação indiana de Goa foi em dezembro de 1961. Reaproveita o tema-raiz 'Descolonização do Império Britânico', que tem 1 linha (Global, 1900-1956) — RESSALVA: Goa era portuguesa, não britânica, então o nome do tema não encaixa direito. Pus aqui porque é a única raiz de descolonização do catálogo; se a revisão preferir, cabe renomear a raiz para 'Descolonização' e ganhar as duas."
+  },
+  {
+    "video_id": "xbsfefeYLF8",
+    "Ano": "1947 - 1997",
+    "Regiao": "Global",
+    "Tema": "Descolonização do Império Britânico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência além do título. A faixa vai da independência da Índia à devolução de Hong Kong. Reaproveita o tema-raiz e a Região 'Global' da linha existente, cuja faixa é 1900-1956 — esta vai além, porque o título promete o fim do império."
+  },
+  {
+    "video_id": "u9prmUWFRxY",
+    "Ano": "2013 - 2019",
+    "Regiao": "Oriente Médio",
+    "Tema": "Conflitos no Oriente Médio",
+    "Subtema": "Estado Islâmico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência. A ascensão e queda do Estado Islâmico vai da proclamação em 2013 à perda de Baghuz em 2019. SUBTEMA NOVO 'Estado Islâmico' (revisar) dentro da raiz que o catálogo já tem com 1 linha (1948-2025), mesma Região."
+  },
+  {
+    "video_id": "J9H_BOe5suY",
+    "Ano": "1880 - 1902",
+    "Regiao": "África Austral",
+    "Tema": "Guerras dos Bôeres",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Documentário completo das duas guerras, de 1880-81 e 1899-1902. Reaproveita o TEMA-RAIZ NOVO criado no lote 294, mesma Região — aquela linha (History Matters) vai de 1835 porque trata do Grande Trek; esta começa na primeira guerra."
+  },
+  {
+    "video_id": "WqdgGMnW2HE",
+    "Ano": "1812 - 1815",
+    "Regiao": "Europa",
+    "Tema": "Guerras Napoleônicas",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Vídeo contrafactual ('What If? Napoleon'), patrocinado. Nada na evidência diz qual é o ponto de divergência; pus a faixa nos dois candidatos usuais — a campanha da Rússia e Waterloo. É especulação sobre período real, então vai para a linha do tempo, não para 'Extra'. Faixa inteiramente arbitrada: 'chute'."
+  },
+  {
+    "video_id": "kbrjnNq3aoQ",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Avisos do canal",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Aviso do canal: o autor anuncia que 2026 é o último ano dele no YouTube. Administrivia real, não trata de período nenhum. Século/Período 'Extra' pela maioria das 93 linhas do tema. Nasce travada por design."
+  }
+]

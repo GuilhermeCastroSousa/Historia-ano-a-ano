@@ -1,0 +1,233 @@
+[
+  {
+    "video_id": "pAjQLjXnOYg",
+    "Ano": "200 - 1900",
+    "Regiao": "Europa",
+    "Tema": "História da ciência",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Panorama da relação entre cristianismo e ciência 'ao longo dos séculos', da patrística ao século XIX. TEMA-RAIZ NOVO 'História da ciência' (revisar): procurei 'história da ciência' e 'ciência e religião' na planilha inteira — nada. A faixa é arbitrada pelas pontas que a descrição sugere e por isso vai como 'chute', não 'média'."
+  },
+  {
+    "video_id": "SMRZy00UHo8",
+    "Ano": "1500 - 2026",
+    "Regiao": "Global",
+    "Tema": "Geopolítica",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Panorama dos estreitos de Ormuz, Malaca, Bósforo e Bab-el-Mandeb, do domínio das rotas na Época Moderna à disputa atual por energia e frotas. TEMA-RAIZ NOVO 'Geopolítica' (revisar). Faixa arbitrada: o vídeo é explicitamente contemporâneo no desfecho mas começa 'ao longo da história'."
+  },
+  {
+    "video_id": "kTyVHn-9xIc",
+    "Ano": "1648 - 2026",
+    "Regiao": "Global",
+    "Tema": "Geopolítica",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A descrição lista as transformações que o vídeo cobre — formação dos Estados modernos, expansão colonial, guerras mundiais —, o que põe a ponta inicial na Paz de Vestfália (1648). Mesmo tema-raiz novo dos Estreitos Famosos: os dois são panorama de sistema internacional, não de evento."
+  },
+  {
+    "video_id": "RM6rQKS5JQA",
+    "Ano": "1600 - 1789",
+    "Regiao": "Europa",
+    "Tema": "Absolutismo",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Episódio conceitual sobre o absolutismo como categoria historiográfica, centrado na Época Moderna — da consolidação das monarquias seiscentistas à Revolução Francesa. TEMA-RAIZ NOVO 'Absolutismo' (revisar): nada de 'absolutismo', 'Época Moderna' ou 'Antigo Regime' na planilha."
+  },
+  {
+    "video_id": "ja67h93ThqU",
+    "Ano": "284 - 476",
+    "Regiao": "Itália",
+    "Tema": "Império Romano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição ancora na deposição de Rômulo Augústulo em 476 e situa o processo 'ao longo da Antiguidade Tardia', que o catálogo faz começar em 250. Peguei 284, a ascensão de Diocleciano, que é a ponta convencional da Antiguidade Tardia política. Sem subtema: o vídeo questiona a própria ideia de queda, então não é a 'Crise do Século III'."
+  },
+  {
+    "video_id": "Diz6daA_SWw",
+    "Ano": "802 - 1431",
+    "Regiao": "Sudeste Asiático",
+    "Tema": "Império Khmer",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Reaproveita o tema-raiz que o catálogo já tem com exatamente esta faixa e esta Região. A descrição confirma o declínio 'a partir do século XIV', coerente com a queda de Angkor em 1431."
+  },
+  {
+    "video_id": "6hIuYx0BRJ0",
+    "Ano": "1304 - 1369",
+    "Regiao": "Global",
+    "Tema": "Ibn Battuta",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição situa no século XIV e diz que ele nasceu em Tânger; a faixa é a vida dele (1304-1369). TEMA-RAIZ NOVO 'Ibn Battuta' (revisar), pelo padrão de raiz por pessoa que o catálogo já usa em 'Napoleão Bonaparte'. Região 'Global' porque as viagens cobrem África, Ásia e Europa — o ponto de partida é âncora, não recorte."
+  },
+  {
+    "video_id": "U9Ns2FEe5gY",
+    "Ano": "1381",
+    "Regiao": "Inglaterra",
+    "Tema": "Revolta dos Camponeses de 1381",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data no título e na descrição. Reaproveita o tema-raiz que o catálogo já tem com 2 linhas, mesma Região e mesmo ano."
+  },
+  {
+    "video_id": "ZsPt9I3G3EM",
+    "Ano": "1639 - 1688",
+    "Regiao": "Inglaterra",
+    "Tema": "Guerra Civil Inglesa",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A descrição dá as pontas: 'Entre as décadas de 1630 e 1680', da Guerra dos Três Reinos à Revolução Gloriosa, passando pela restauração. Precisei em 1639 (Guerras dos Bispos) e 1688. O catálogo tem o tema com 22 linhas e faixa 1609-1674; esta estica o fim até a Gloriosa, que é o que o título promete."
+  },
+  {
+    "video_id": "sAD4ifEZ6_4",
+    "Ano": "1826 - 1900",
+    "Regiao": "Europa",
+    "Tema": "História da Fotografia",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição situa a invenção no século XIX. Peguei 1826, a heliografia de Niépce, até o fim do século. TEMA-RAIZ NOVO 'História da Fotografia' (revisar), pelo padrão de nome que o catálogo já usa em 'História da Pimenta' e 'História da Prússia'."
+  },
+  {
+    "video_id": "RiQEtUHawYU",
+    "Ano": "1780 - 1831",
+    "Regiao": "Alemanha",
+    "Tema": "Evolução da guerra",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a faixa é a vida de Clausewitz (1780-1831), que a descrição situa 'em meio às transformações provocadas pelas Guerras Napoleônicas'. Reaproveita o tema-raiz 'Evolução da guerra' que o catálogo já tem (1450-1650) em vez de criar uma raiz só para ele — DIVERGE da faixa daquela linha, porque o pensamento militar moderno é posterior."
+  },
+  {
+    "video_id": "a3LruFY_Z08",
+    "Ano": "1939 - 1975",
+    "Regiao": "Península Ibérica",
+    "Tema": "Ditadura Franquista",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição abre na Guerra Civil de 1936, mas o título diz 'os anos de Francisco Franco no poder' — a ditadura vai do fim da guerra (1939) à morte dele (1975). TEMA-RAIZ NOVO 'Ditadura Franquista' (revisar): o catálogo tem 'Guerra Civil Espanhola' com 4 linhas e faixa 1931-1936, que é a guerra, não o regime."
+  },
+  {
+    "video_id": "tc3z45q6k1k",
+    "Ano": "1914 - 1917",
+    "Regiao": "Rússia",
+    "Tema": "Primeira Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "A descrição nomeia as Revoluções de 1917 e a queda dos Romanov como desfecho; o título diz 'os últimos anos da dinastia'. Subtema e Região espelhados das 3 linhas existentes."
+  },
+  {
+    "video_id": "RyjkdxvzawM",
+    "Ano": "1917 - 1919",
+    "Regiao": "França",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Os Estados Unidos entram na guerra em 1917 e o 369º Regimento volta em 1919. Região 'França' porque é onde os Harlem Hellfighters combateram, sob comando francês — embora o assunto seja a segregação racial nas forças armadas estadunidenses, e por isso 'Estados Unidos' também se defenderia."
+  },
+  {
+    "video_id": "YHzXXJTTMVo",
+    "Ano": "1922 - 1979",
+    "Regiao": "Brasil",
+    "Tema": "História do Brasil",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Faixa no próprio título: 1922-1979, do nascimento de Brizola à volta do exílio. TEMA-RAIZ NOVO 'História do Brasil' (revisar): o catálogo inteiro não tinha NADA de Brasil além de um subtema 'Abolicionismo no Brasil' dentro de 'Filosofia Africana'. Nome pelo padrão de 'História da Prússia'. São 3 linhas de Brasil neste lote e o canal é brasileiro, então a raiz vai crescer."
+  },
+  {
+    "video_id": "QK5AmYtTM-I",
+    "Ano": "1914 - 1977",
+    "Regiao": "Brasil",
+    "Tema": "História do Brasil",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição só diz 'política brasileira do século XX'. A faixa é a vida de Carlos Lacerda (1914-1977). Mesmo tema-raiz novo de Brizola."
+  },
+  {
+    "video_id": "dEE5qbiZmeE",
+    "Ano": "1964",
+    "Mes": "3",
+    "Regiao": "Brasil",
+    "Tema": "História do Brasil",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data no título e na descrição: a Operação Brother Sam é de 1964, montada em torno do golpe de 31 de março contra João Goulart. Mês do golpe; sem dia, porque a operação se estende por dias. Mesmo tema-raiz novo dos outros dois episódios brasileiros."
+  },
+  {
+    "video_id": "BitIQNQp1Z8",
+    "Ano": "1940 - 1945",
+    "Regiao": "França",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Virginia Hall atua na França ocupada de 1940 até a libertação. Região 'França', que a descrição nomeia. Sem subtema: o catálogo não tem um de espionagem ou resistência."
+  },
+  {
+    "video_id": "zSIBH5IW0hk",
+    "Ano": "1942 - 1943",
+    "Regiao": "Leste Europeu",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Frente Oriental",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Faixa na descrição: 'travada entre 1942 e 1943'. Subtema e Região espelhados das 88 linhas existentes."
+  },
+  {
+    "video_id": "c1azk4rx08k",
+    "Ano": "1944",
+    "Mes": "9",
+    "Regiao": "Pacífico",
+    "Tema": "Segunda Guerra Mundial",
+    "Subtema": "Guerra do Pacífico",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição não nomeia ninguém — diz que um homem quase foi capturado e canibalizado pelos japoneses e depois virou presidente. É o incidente de Chichijima, 02/09/1944, em que George H. W. Bush foi abatido e resgatado. Identificação minha, não da evidência, por isso 'média'. Episódio curto da série 'História FM Drops', não numerado como os outros."
+  },
+  {
+    "video_id": "7jdVdOzzZ8I",
+    "Ano": "1982 - 1984",
+    "Regiao": "Inglaterra",
+    "Tema": "História na cultura popular",
+    "Subtema": "Cinema",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição situa 'no início da década de 1980' o mercado britânico de vídeo de terror. O pânico das 'video nasties' vai da campanha de 1982 ao Video Recordings Act de 1984. Reaproveita o par que o catálogo já usa para cinema."
+  },
+  {
+    "video_id": "rPRblJjCT24",
+    "Ano": "1947 - 1952",
+    "Regiao": "Europa",
+    "Tema": "Guerra Fria",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Data na descrição: o Plano Marshall é lançado em 1947 e o programa vai até 1952. Reaproveita o tema-raiz 'Guerra Fria', que até agora só tinha 'Macarthismo' e 'Crise de Chipre'."
+  },
+  {
+    "video_id": "aZ8LNE20pUc",
+    "Ano": "1890 - 1970",
+    "Regiao": "França",
+    "Tema": "Charles de Gaulle",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição diz 'século XX' e 'oficial do Exército francês durante a Primeira Guerra'. A faixa é a vida dele (1890-1970). TEMA-RAIZ NOVO 'Charles de Gaulle' (revisar), pelo padrão de raiz por pessoa de 'Napoleão Bonaparte'; o catálogo não tem nada de França do século XX."
+  },
+  {
+    "video_id": "9be3nKej8ZM",
+    "Ano": "1865 - 1930",
+    "Regiao": "Estados Unidos",
+    "Tema": "Guerra Civil Americana",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição diz 'após o fim da Guerra Civil Americana' e que os efeitos ultrapassam o século XIX. Peguei de 1865 ao auge da construção de monumentos confederados (anos 1920-30); a descrição menciona que o debate segue vivo hoje, então a ponta final é escolha, não leitura."
+  },
+  {
+    "video_id": "MUlVUI17rqI",
+    "Ano": "1994 - 2026",
+    "Regiao": "Ásia Central",
+    "Tema": "Talibã",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição diz que o Talibã surgiu 'no início da década de 1990'; o movimento se organiza em 1994 e segue no poder. TEMA-RAIZ NOVO 'Talibã' (revisar): nada de 'Talibã' nem 'Afeganistão' na planilha. Região 'Ásia Central' porque a Lista B não tem 'Afeganistão'."
+  }
+]

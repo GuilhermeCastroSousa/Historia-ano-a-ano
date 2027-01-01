@@ -1,0 +1,157 @@
+[
+  {
+    "video_id": "26EivpCPHnQ",
+    "Ano": "184 - 280",
+    "Regiao": "China",
+    "Tema": "Período dos Três Reinos",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O título nomeia o período e as tags confirmam ('three kingdoms', 'china'). Reaproveita o tema-raiz com 10 linhas, exatamente a faixa e a Região das 4 linhas sem subtema. A descrição é só o link de afiliado do Total War: Three Kingdoms."
+  },
+  {
+    "video_id": "Jl3K63Rbygw",
+    "Ano": "1066",
+    "Regiao": "Inglaterra",
+    "Tema": "Conquista normanda da Inglaterra",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "O título esconde o assunto ('The War that Changed the English Language'), mas as tags dizem tudo: 1066, Hastings, Stamford Bridge, Inglaterra, Normandia. Reaproveita o tema-raiz com 7 linhas, mesmo ano e mesma Região."
+  },
+  {
+    "video_id": "8qRZcXIODNU",
+    "Ano": "1789 - 1799",
+    "Regiao": "França",
+    "Tema": "Revolução Francesa",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags confirmam o assunto. Nada na evidência diz onde a Parte 1 termina, então as duas partes levam a faixa inteira da Revolução, dos Estados Gerais ao 18 de Brumário — dividir seria inferência. Reaproveita o tema-raiz com 57 linhas."
+  },
+  {
+    "video_id": "EQmjXM4VK2U",
+    "Ano": "1789 - 1799",
+    "Regiao": "França",
+    "Tema": "Revolução Francesa",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 2 de 2, mesma faixa da Parte 1 pelo mesmo motivo. A descrição é só o anúncio do Raid: Shadow Legends."
+  },
+  {
+    "video_id": "gzALIXcY4pg",
+    "Ano": "1765 - 1783",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags trazem 'Independence', 'George Washington', 'Founding...'. Faixa da Lei do Selo ao Tratado de Paris; as duas partes levam a faixa inteira, porque a evidência não diz onde a primeira acaba. Reaproveita o tema-raiz com 45 linhas."
+  },
+  {
+    "video_id": "rtYC2jx1LM0",
+    "Ano": "1765 - 1783",
+    "Regiao": "Estados Unidos",
+    "Tema": "Revolução Americana",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 2 de 2, mesma faixa da Parte 1."
+  },
+  {
+    "video_id": "ATlila3e9dM",
+    "Ano": "1889 - 1933",
+    "Regiao": "Alemanha",
+    "Tema": "Adolf Hitler",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags ('Weimar', 'WW1', '1900s') indicam que esta parte cobre a formação e a ascensão: do nascimento em 1889 à nomeação como chanceler. TEMA-RAIZ NOVO 'Adolf Hitler' (revisar), pelo padrão de raiz por pessoa de 'Napoleão Bonaparte'. O catálogo NÃO TEM nenhum tema de nazismo, Terceiro Reich ou Alemanha nazista, o que é um buraco grande — cabe à revisão decidir se a raiz certa é a pessoa ou o regime."
+  },
+  {
+    "video_id": "Dd1JUTA7Ijc",
+    "Ano": "1933 - 1945",
+    "Regiao": "Alemanha",
+    "Tema": "Adolf Hitler",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Parte 2 de 2. As tags acrescentam 'Rise', 'Power' e 'WW2' às da Parte 1, o que sustenta o corte na chancelaria: daqui vai até 1945. Ao contrário das outras séries deste lote, aqui a evidência dá base para dividir as duas partes."
+  },
+  {
+    "video_id": "dHSQAEam2yc",
+    "Ano": "1914 - 1918",
+    "Regiao": "Europa",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags trazem '1914'. As duas partes levam a faixa inteira da guerra: a evidência não diz onde a primeira termina. Reaproveita o tema-raiz com 51 linhas e a Região das 31 linhas sem subtema."
+  },
+  {
+    "video_id": "Mun1dKkc_As",
+    "Ano": "1914 - 1918",
+    "Regiao": "Europa",
+    "Tema": "Primeira Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 2 de 2, mesma faixa da Parte 1."
+  },
+  {
+    "video_id": "BXpu6tbFCsI",
+    "Ano": "1932",
+    "Mes": "11",
+    "Regiao": "Oceania",
+    "Tema": "Guerra dos Emus",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência: a descrição é só o anúncio do Vikings: War of Clans. A Guerra dos Emus foi a operação do exército australiano contra emus na Austrália Ocidental, de novembro a dezembro de 1932 — data posta por mim a partir do nome. TEMA-RAIZ NOVO 'Guerra dos Emus' (revisar). REGIÃO NOVA 'Oceania' (revisar): a Lista B não tem Austrália nem Oceania; o mais próximo era 'Melanésia' (76 linhas), que é outra coisa."
+  },
+  {
+    "video_id": "_uk_6vfqwTA",
+    "Ano": "1939 - 1945",
+    "Regiao": "Europa",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags listam Reino Unido, Alemanha, Itália, França. As duas partes levam a faixa inteira da guerra, pelo mesmo motivo das outras séries deste lote. Sem subtema: é panorama, não frente."
+  },
+  {
+    "video_id": "fo2Rb9h788s",
+    "Ano": "1939 - 1945",
+    "Regiao": "Europa",
+    "Tema": "Segunda Guerra Mundial",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 2 de 2, mesma faixa da Parte 1."
+  },
+  {
+    "video_id": "I79TpDe3t2g",
+    "Ano": "1947 - 1991",
+    "Regiao": "Global",
+    "Tema": "Guerra Fria",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 1 de 2. As tags trazem 'Space Race', 'Satellites'. Faixa da Doutrina Truman à dissolução da URSS; as duas partes levam a faixa inteira. Reaproveita o tema-raiz, que depois dos lotes 292 e 294 tem 5 linhas."
+  },
+  {
+    "video_id": "OIYy32RuHao",
+    "Ano": "1947 - 1991",
+    "Regiao": "Global",
+    "Tema": "Guerra Fria",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Parte 2 de 2, mesma faixa da Parte 1."
+  },
+  {
+    "video_id": "W12vb_Crf00",
+    "Ano": "1969",
+    "Mes": "7",
+    "Regiao": "América Central",
+    "Tema": "Guerra do Futebol",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem evidência nenhuma: este vídeo não tem descrição nem tags. A Guerra do Futebol entre El Salvador e Honduras foi em julho de 1969 — data posta por mim a partir do nome. TEMA-RAIZ NOVO 'Guerra do Futebol' (revisar): nada de El Salvador ou Honduras na planilha."
+  },
+  {
+    "video_id": "BiDvLshi9CY",
+    "Ano": "1982",
+    "Regiao": "América do Sul",
+    "Tema": "Guerra das Malvinas",
+    "confianca": "alta",
+    "status": "ok",
+    "notas": "Sem descrição nem tags, mas o título nomeia o conflito. Reaproveita o tema-raiz que o catálogo já tem com 1 linha, mesmo ano e mesma Região."
+  }
+]

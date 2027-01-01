@@ -1,0 +1,234 @@
+[
+  {
+    "video_id": "hAkyxgqf5Ac",
+    "Ano": "10000 a.C. - 2022",
+    "Regiao": "Global",
+    "Tema": "Demografia histórica",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição dá a forma da curva: população global pequena 'por milênios' até a explosão recente. A ponta inicial é o Neolítico, de onde as estimativas partem; a final é a publicação (os 8 bilhões foram alcançados em novembro de 2022). TEMA-RAIZ NOVO 'Demografia histórica' (revisar): a planilha só tinha 'Peste Negra' no campo."
+  },
+  {
+    "video_id": "BRnwg3dpboc",
+    "Ano": "200 - 1800",
+    "Regiao": "Global",
+    "Tema": "História da tecnologia",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O carrinho de mão é só o exemplo: a descrição diz que o assunto são os limites de generalizar sobre história da tecnologia. A faixa cobre da invenção chinesa do carrinho (séculos II-III) à difusão pré-industrial. TEMA-RAIZ NOVO 'História da tecnologia' (revisar): nada de tecnologia ou invenção na planilha. Faixa arbitrada, daí 'chute'."
+  },
+  {
+    "video_id": "91SvDE-6HtY",
+    "Ano": "200 - 1800",
+    "Regiao": "África",
+    "Tema": "História da tecnologia",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência — a descrição abre com uma citação sobre o caráter racialista da explicação convencional. Mesma faixa e mesmo tema-raiz novo do vídeo do carrinho de mão: são os dois episódios de método sobre difusão de técnica. Usa a REGIÃO NOVA 'África' estreada no lote 294."
+  },
+  {
+    "video_id": "M4WU8gqrgsQ",
+    "Ano": "48 a.C. - 642",
+    "Regiao": "Egito",
+    "Tema": "Biblioteca de Alexandria",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição lista os três culpados que o vídeo examina: Júlio César, uma turba cristã e os árabes invasores. A faixa vai do incêndio cesariano (48 a.C.) à conquista árabe (642), que são as pontas dos candidatos. Reaproveita o tema-raiz que o catálogo já tem com 2 linhas (283 a.C.-400); DIVERGE no fim, porque aquelas param antes da conquista árabe."
+  },
+  {
+    "video_id": "vNQfUv1nnLM",
+    "Ano": "325",
+    "Regiao": "Turquia",
+    "Tema": "Cristianismo Primitivo",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O assunto é o Concílio de Niceia, de 325, e a tese é que ele não foi ruptura súbita. As notas de rodapé nomeiam Ário. Reaproveita o tema-raiz com 41 linhas; Região 'Turquia' porque Niceia é a atual İznik."
+  },
+  {
+    "video_id": "BYTXtJxoDJA",
+    "Ano": "550 a.C. - 2022",
+    "Regiao": "Irã",
+    "Tema": "História do Irã",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição diz que o vídeo resume 'todas as grandes dinastias da história persa da Antiguidade até hoje'. A faixa vai dos aquemênidas à data de publicação. TEMA-RAIZ NOVO 'História do Irã' (revisar): o catálogo tem 'Império Aquemênida' (16 linhas) e 'Pérsia antiga' (550 a.C.-651), mas nenhum que chegue ao Irã moderno — e esticar 'Pérsia antiga' até 2022 faria o nome contradizer a faixa."
+  },
+  {
+    "video_id": "NVkVG5CL-Go",
+    "Ano": "395 - 1453",
+    "Regiao": "Mediterrâneo",
+    "Tema": "Império Romano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência, mas a tese está no título e na descrição: Roma caiu bem depois do que se costuma ensinar em inglês, porque a datação tradicional é anglocêntrica. A faixa vai da divisão do império à queda de Constantinopla, que é o marco que o vídeo defende. Fica em 'Império Romano' e não em 'Império Bizantino' (134 linhas, 330-1453) justamente porque o argumento é que os dois são o mesmo."
+  },
+  {
+    "video_id": "Te7bjlB69T8",
+    "Ano": "1206 - 1368",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "O vídeo audita a cifra de 40-60 milhões de mortos; os capítulos nomeiam 'Historical demography' e McEvedy. A faixa é a das conquistas mongóis, da eleição de Gêngis Cã ao fim dos Yuan. Reaproveita o tema-raiz com 53 linhas, que o catálogo mantém em Região 'Global'."
+  },
+  {
+    "video_id": "gGDKO5xuJow",
+    "Ano": "1220 - 1227",
+    "Regiao": "Ásia Central",
+    "Tema": "Império Mongol",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; as tags nomeiam Changchun (Qiu Chuji), o monge taoista que viajou para encontrar Gêngis Cã entre 1220 e 1223. A faixa vai do início da viagem à morte de Gêngis. Região 'Ásia Central', onde o encontro se deu — DIVERGE das outras 53 linhas do tema, que estão em 'Global'."
+  },
+  {
+    "video_id": "x3MoJTCWUHg",
+    "Ano": "1200 - 1380",
+    "Regiao": "Global",
+    "Tema": "Império Mongol",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A faixa está na descrição, ainda que em tom irônico: 'entre os anos de 1200 e 1380, todo mundo na Ásia foi pessoalmente assassinado por Gêngis Cã'. O vídeo satiriza justamente o exagero das cifras."
+  },
+  {
+    "video_id": "uWsY8HsuahY",
+    "Ano": "1962 - 2026",
+    "Regiao": "Ásia Central",
+    "Tema": "História dos Feriados",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência; os capítulos trazem 'Historical background' e 'Genghis Khan in the 20th c'. O assunto é o feriado nacional mongol e a reabilitação de Gêngis Cã na memória do país — 1962 é o aniversário de 800 anos, quando a disputa sobre essa memória veio à tona na Mongólia soviética. Ponta inicial arbitrada por mim, daí 'chute'. Reaproveita o tema-raiz usado no lote 293."
+  },
+  {
+    "video_id": "zdUnSENDUak",
+    "Ano": "1000",
+    "Regiao": "Leste Europeu",
+    "Tema": "Sacro Império Romano-Germânico",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Ano no título: a ida de Otto III à Polônia em 1000 — o Congresso de Gniezno — e o projeto de renovação do Império Romano. Reaproveita o tema-raiz com 6 linhas, cuja faixa registrada é 900-1000. Região 'Leste Europeu' e não 'Alemanha', porque o episódio se passa na Polônia."
+  },
+  {
+    "video_id": "-aSdFrPnlRg",
+    "Ano": "1000 - 1500",
+    "Regiao": "Europa",
+    "Tema": "Escolástica Medieval",
+    "Subtema": "Sociedade Medieval",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A faixa vem da leitura sugerida que a própria descrição cita: Epstein, 'An Economic and Social History of Later Medieval Europe, 1000-1500'. Reaproveita o par que o catálogo já tem com 8 linhas e exatamente esta faixa e Região — o nome da raiz é infeliz para um vídeo de vida cotidiana, mas é onde as 8 linhas de sociedade medieval moram."
+  },
+  {
+    "video_id": "_fWrJ4WHz_g",
+    "Ano": "1000 - 1500",
+    "Regiao": "Europa",
+    "Tema": "Escolástica Medieval",
+    "Subtema": "Sociedade Medieval",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Sequência de perguntas e respostas do vídeo anterior, mesmo assunto e mesma faixa. A descrição confirma que é continuação do 'briefing inicial'."
+  },
+  {
+    "video_id": "lrPnx5P7SsA",
+    "Ano": "1000 - 1500",
+    "Regiao": "Europa Ocidental",
+    "Tema": "História da Pimenta",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Desmonta o mito de que europeus medievais queriam especiarias asiáticas para disfarçar carne estragada — assunto é o comércio de especiarias na Idade Média, daí a faixa. Reaproveita o tema-raiz 'História da Pimenta', cuja única linha está em Região 'México' e faixa 4000 a.C.-1600: DIVERGE nas duas coisas, porque aquela trata da pimenta americana e esta das especiarias do Oriente."
+  },
+  {
+    "video_id": "mRTGIJAlqyE",
+    "Ano": "600 - 1500",
+    "Regiao": "Oriente Médio",
+    "Tema": "Línguas",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. O assunto é o sistema de cinco partes do nome árabe medieval, contrastado com o sobrenome ocidental moderno. A faixa cobre o período medieval islâmico. Reaproveita o tema-raiz 'Línguas' — mas DIVERGE do arranjo das 3 linhas existentes, todas em Ano '*' e Século/Período 'Extra': aquelas tratam de famílias linguísticas, que não têm data, e esta de uma prática datável."
+  },
+  {
+    "video_id": "9L-fANosu-E",
+    "Ano": "1453 - 1922",
+    "Regiao": "Turquia",
+    "Tema": "Império Otomano",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência; a descrição diz que os otomanos se consideravam continuação do Império Romano e que o vídeo nasceu de um debate nos comentários. A faixa vai da tomada de Constantinopla ao fim do sultanato, que é o tempo em que essa reivindicação existiu. Reaproveita o tema-raiz com 78 linhas."
+  },
+  {
+    "video_id": "hhGYr_awyYU",
+    "Ano": "1492 - 1600",
+    "Regiao": "Américas",
+    "Tema": "Colonização das Américas",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "Sem data na evidência. A tese da descrição é que a colonização europeia foi possível pela introdução involuntária de patógenos, não por tecnologia superior — o que situa o vídeo no primeiro século após 1492. TEMA-RAIZ NOVO 'Colonização das Américas' (revisar): não havia nada de colonização, conquista espanhola ou troca colombiana na planilha. Região 'Américas', o termo transcontinental da Lista B."
+  },
+  {
+    "video_id": "nGMCowI4exk",
+    "Ano": "1776",
+    "Regiao": "Global",
+    "Tema": "História global",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Ano no título. O vídeo é um corte transversal do mundo em 1776, montado contra a ideia de que o ano pertence só à Declaração de Independência. TEMA-RAIZ NOVO 'História global' (revisar): o catálogo não tem raiz para panorama de um recorte temporal mundial — 'Panorama' existe só como rótulo de Século/Período, calculado, não como tema."
+  },
+  {
+    "video_id": "nUYhbcNqDvU",
+    "Ano": "1787",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Eleições presidenciais",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "A descrição nomeia a fonte primária: 'The Records of the Federal Convention of 1787'. O assunto é a criação do Colégio Eleitoral naquela convenção. SUBTEMA NOVO 'Eleições presidenciais' (revisar), que cobre os quatro episódios deste canal sobre o tema."
+  },
+  {
+    "video_id": "DZO1O3CeW2w",
+    "Ano": "1789",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Eleições presidenciais",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data na descrição: a primeira eleição presidencial dos EUA, em 1789, sem campanha, partidos ou convenções."
+  },
+  {
+    "video_id": "NRH1O2TBhVM",
+    "Ano": "1789",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Eleições presidenciais",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data na descrição: Washington foi eleito em 1789 e quase ninguém votou nele, ele inclusive. Mesmo subtema novo."
+  },
+  {
+    "video_id": "1CSkUqMddgo",
+    "Ano": "1792",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "Subtema": "Eleições presidenciais",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data na descrição: Washington não queria ser reeleito em 1792 e foi. As notas de rodapé citam o relato de Madison."
+  },
+  {
+    "video_id": "c-IgG7iou94",
+    "Ano": "1777 - 2026",
+    "Regiao": "Estados Unidos",
+    "Tema": "Vexilologia",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Sem data na evidência. Defende as bandeiras estaduais dos EUA e ataca o manual 'Good Flag, Bad Flag' e os comitês de redesenho. A faixa vai da primeira bandeira nacional à publicação, porque o vídeo percorre a adoção histórica das bandeiras e o debate atual. TEMA-RAIZ NOVO 'Vexilologia' (revisar). Faixa arbitrada: 'chute'. Não é 'Extra' porque o protocolo manda pôr conteúdo conceitual na linha do tempo, pela faixa ampla do conceito."
+  },
+  {
+    "video_id": "G0uszrayst4",
+    "Ano": "*",
+    "periodo": "Extra",
+    "Regiao": "Global",
+    "Tema": "Historiografia",
+    "confianca": "n/a",
+    "status": "ok",
+    "notas": "Não trata de período nenhum: são reflexões sobre como acadêmicos devem falar com o público da pseudoarqueologia, a partir do episódio do Joe Rogan com Graham Hancock e Flint Dibble. A descrição traz uma correção do próprio autor. Vai para Ano '*' com Século/Período 'Extra' pelo precedente de 'Historiografia' — das 249 linhas do tema, as de Ano '*' são todas 'Extra'. Nasce travada por design."
+  }
+]

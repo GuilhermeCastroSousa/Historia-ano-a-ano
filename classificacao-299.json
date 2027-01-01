@@ -1,0 +1,29 @@
+[
+  {
+    "video_id": "poWNbKNSLSA",
+    "Ano": "500000 a.C. - 3300 a.C.",
+    "Regiao": "Global",
+    "Tema": "Pré-História",
+    "confianca": "chute",
+    "status": "revisar",
+    "notas": "Vídeo conceitual: o que foi a Idade da Pedra e por que a definição engana, já que as pessoas não usavam só pedra. TEMA-RAIZ NOVO 'Pré-História' (revisar): o catálogo não tem raiz de pré-história — só 'Colapso da Idade do Bronze' e um subtema 'Período Neolítico' dentro de 'Grécia antiga'. RESSALVA DE FAIXA: a Idade da Pedra começa de fato há ~3,3 milhões de anos; cortei em 500000 a.C. porque é o piso que o catálogo já comporta (a linha 'Origens da guerra'), e ir além faria esta linha flutuar sozinha na ponta da v3. Cabe à revisão decidir se o piso deve ser esticado."
+  },
+  {
+    "video_id": "I-GIPG08G54",
+    "Ano": "550 a.C. - 1935",
+    "Regiao": "Irã",
+    "Tema": "História do Irã",
+    "confianca": "média",
+    "status": "revisar",
+    "notas": "A descrição pergunta quem mudou o nome do país de Pérsia para Irã e de onde vêm as palavras 'Persian' e 'Farsi'. A faixa vai da Pérsia aquemênida, origem do exônimo, ao decreto de Reza Xá em 1935 que pediu o uso de 'Irã'. Reaproveita o tema-raiz criado no lote 295. Cabia também em 'Línguas', já que metade do vídeo é sobre o nome do idioma — pus aqui porque o assunto é a identidade do país."
+  },
+  {
+    "video_id": "vjlZsJaVptQ",
+    "Ano": "1867",
+    "Regiao": "Estados Unidos",
+    "Tema": "História dos Estados Unidos",
+    "confianca": "alta",
+    "status": "revisar",
+    "notas": "Data na descrição: a Compra do Alasca em 1867. O vídeo desmonta o mito de que a compra foi impopular e ridicularizada como 'Seward's Folly' — havia apoio amplo. Reaproveita o tema-raiz, que depois dos lotes 293 e 295 tem bastante linha."
+  }
+]
